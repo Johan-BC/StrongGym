@@ -1,7 +1,7 @@
 {
  "_meta": {
   "genereret_af": "analyse_holdtyper.py",
-  "kilde_snapshot": "2026-11-28T03:18:11",
+  "kilde_snapshot": "2026-11-29T03:17:56",
   "snapshot_kilde": "holdplan_meta.json",
   "ukendte_aktiviteter": [
    {
@@ -11,7 +11,7 @@
   ],
   "holdplan_vindue": [
    "2026-10-09T08:15:00",
-   "2027-01-22T16:30:00"
+   "2027-01-23T10:00:00"
   ],
   "grid_vindue": [
    "2026-11-02",
@@ -19,7 +19,7 @@
   ],
   "belastning_vindue": [
    "2026-11-01",
-   "2026-11-28T03:18:11"
+   "2026-11-29T03:17:56"
   ],
   "note": "Afledt af læsekald (kun GET). Trænernavne er offentlige. Ingen medlemsdata."
  },
@@ -30,21 +30,22 @@
    "beskrivelse": "Almindelig WOD med træner (60 min)",
    "farve": "9ccc65",
    "farver_set": {
-    "9ccc65": 191
+    "9ccc65": 193
    },
    "standard_kapacitet": 12,
    "kapaciteter_set": {
     "14": 6,
-    "12": 178,
+    "12": 179,
     "15": 3,
     "20": 1,
     "18": 1,
+    "13": 1,
     "0": 2
    },
    "tilmelding": true,
    "aktiviteter_i_alt": 18,
    "aktive_aktiviteter": 16,
-   "hold_i_vinduet": 191,
+   "hold_i_vinduet": 193,
    "slots_i_standarduge": [
     "Mandag 08:15",
     "Mandag 16:00",
@@ -126,17 +127,17 @@
    "beskrivelse": "HYROX-inspireret træning",
    "farve": "039be5",
    "farver_set": {
-    "039be5": 23
+    "039be5": 24
    },
    "standard_kapacitet": 12,
    "kapaciteter_set": {
-    "12": 21,
+    "12": 22,
     "16": 2
    },
    "tilmelding": true,
    "aktiviteter_i_alt": 2,
    "aktive_aktiviteter": 2,
-   "hold_i_vinduet": 23,
+   "hold_i_vinduet": 24,
    "slots_i_standarduge": [
     "Onsdag 17:00",
     "Lørdag 10:00"
@@ -224,6 +225,7 @@
    "aktive_aktiviteter": 1,
    "hold_i_vinduet": 12,
    "slots_i_standarduge": [
+    "Søndag 10:35",
     "Søndag 10:45"
    ],
    "usikker_mapping": []
@@ -275,16 +277,24 @@
    "id": "ukendt_opstart",
    "navn": "Ukendt engangs-aktivitet",
    "beskrivelse": "Aktivitet der kun findes i holdplanen, ikke i /api/activity",
-   "farve": null,
-   "farver_set": {},
-   "standard_kapacitet": null,
-   "kapaciteter_set": {},
-   "tilmelding": null,
-   "aktiviteter_i_alt": 0,
-   "aktive_aktiviteter": 0,
-   "hold_i_vinduet": 0,
-   "slots_i_standarduge": [],
-   "usikker_mapping": []
+   "farve": "e91e63",
+   "farver_set": {
+    "e91e63": 1
+   },
+   "standard_kapacitet": 0,
+   "kapaciteter_set": {
+    "0": 1
+   },
+   "tilmelding": true,
+   "aktiviteter_i_alt": 1,
+   "aktive_aktiviteter": 1,
+   "hold_i_vinduet": 1,
+   "slots_i_standarduge": [
+    "Søndag 11:30"
+   ],
+   "usikker_mapping": [
+    "Activity2516351285377140362"
+   ]
   },
   {
    "id": "test",
@@ -384,6 +394,11 @@
    "type": "hyrox",
    "sikkerhed": "sikker",
    "note": ""
+  },
+  "Activity2516351285377140362": {
+   "type": "ukendt_opstart",
+   "sikkerhed": "usikker",
+   "note": "Findes ikke i /api/activity; 6 hold 25.-27/9 med navnene WOD/MASH/LANG WOD - ligner en opstarts-/eventweekend"
   },
   "Activity2516363571799491831": {
    "type": "wod",
@@ -1011,7 +1026,7 @@
     "WOD Lørdag 0800"
    ],
    "foerste_dato": "2026-11-07",
-   "sidste_dato": "2027-01-16"
+   "sidste_dato": "2027-01-23"
   },
   {
    "ugedag": "Lørdag",
@@ -1029,7 +1044,7 @@
     "WOD Lørdag 0900"
    ],
    "foerste_dato": "2026-11-07",
-   "sidste_dato": "2027-01-16"
+   "sidste_dato": "2027-01-23"
   },
   {
    "ugedag": "Lørdag",
@@ -1047,7 +1062,7 @@
     "Hyrox"
    ],
    "foerste_dato": "2026-11-07",
-   "sidste_dato": "2027-01-16"
+   "sidste_dato": "2027-01-23"
   },
   {
    "ugedag": "Søndag",
@@ -1088,11 +1103,29 @@
   {
    "ugedag": "Søndag",
    "ugedag_nr": 6,
+   "start": "10:35",
+   "slut": "11:20",
+   "type": "boernehold",
+   "type_navn": "Børnehold 5-12 år",
+   "uger_med_hold": 1,
+   "uger_i_alt": 11,
+   "activityIds": [
+    "Activity2516270957033362421"
+   ],
+   "aktivitetsnavne": [
+    "Børne hold 5-12 år"
+   ],
+   "foerste_dato": "2026-11-29",
+   "sidste_dato": "2026-11-29"
+  },
+  {
+   "ugedag": "Søndag",
+   "ugedag_nr": 6,
    "start": "10:45",
    "slut": "11:45",
    "type": "boernehold",
    "type_navn": "Børnehold 5-12 år",
-   "uger_med_hold": 11,
+   "uger_med_hold": 10,
    "uger_i_alt": 11,
    "activityIds": [
     "Activity2516270957033362421"
@@ -1102,6 +1135,24 @@
    ],
    "foerste_dato": "2026-11-01",
    "sidste_dato": "2027-01-17"
+  },
+  {
+   "ugedag": "Søndag",
+   "ugedag_nr": 6,
+   "start": "11:30",
+   "slut": "12:30",
+   "type": "ukendt_opstart",
+   "type_navn": "Ukendt engangs-aktivitet",
+   "uger_med_hold": 1,
+   "uger_i_alt": 11,
+   "activityIds": [
+    "Activity2516351285377140362"
+   ],
+   "aktivitetsnavne": [
+    "POP UP WOD"
+   ],
+   "foerste_dato": "2026-11-29",
+   "sidste_dato": "2026-11-29"
   },
   {
    "ugedag": "Søndag",
@@ -1177,6 +1228,15 @@
    "Lørdag": "HYROX",
    "Søndag": null
   },
+  "10:35": {
+   "Mandag": null,
+   "Tirsdag": null,
+   "Onsdag": null,
+   "Torsdag": null,
+   "Fredag": null,
+   "Lørdag": null,
+   "Søndag": "Børnehold 5-12 år"
+  },
   "10:45": {
    "Mandag": null,
    "Tirsdag": null,
@@ -1185,6 +1245,15 @@
    "Fredag": null,
    "Lørdag": null,
    "Søndag": "Børnehold 5-12 år"
+  },
+  "11:30": {
+   "Mandag": null,
+   "Tirsdag": null,
+   "Onsdag": null,
+   "Torsdag": null,
+   "Fredag": null,
+   "Lørdag": null,
+   "Søndag": "Ukendt engangs-aktivitet"
   },
   "13:00": {
    "Mandag": null,
@@ -1365,6 +1434,12 @@
     "start": "16:30",
     "type": "MASH",
     "dato": "2027-01-01"
+   },
+   {
+    "ugedag": "Søndag",
+    "start": "10:45",
+    "type": "Børnehold 5-12 år",
+    "dato": "2026-11-29"
    }
   ],
   "hold_paa_helligdage": {
@@ -1430,9 +1505,9 @@
   "hold_uden_for_standard_slots": []
  },
  "statusser": {
-  "scheduled": 316,
+  "scheduled": 319,
   "cancelled": 5,
-  "booked": 19
+  "booked": 20
  },
  "tags": [
   {
@@ -1576,7 +1651,7 @@
    "oprettet": "2020-10-25",
    "er_produkt": false,
    "brugt_paa_aktiviteter": 3,
-   "brugt_paa_hold": 22
+   "brugt_paa_hold": 24
   },
   {
    "tagId": "Tag2517986616979897335",
@@ -1719,7 +1794,7 @@
    "oprettet": "2014-05-10",
    "er_produkt": false,
    "brugt_paa_aktiviteter": 30,
-   "brugt_paa_hold": 248
+   "brugt_paa_hold": 250
   },
   {
    "tagId": "Tag1",
@@ -1742,20 +1817,20 @@
  },
  "traenere": [
   {
+   "navn": "Thomas Ronne",
+   "hold": 18,
+   "pr_type": {
+    "WOD": 12,
+    "MASH": 4,
+    "HYROX": 2
+   }
+  },
+  {
    "navn": "Mathias Wachenschwanz",
    "hold": 17,
    "pr_type": {
     "WOD": 11,
     "Lang WOD": 6
-   }
-  },
-  {
-   "navn": "Thomas Ronne",
-   "hold": 16,
-   "pr_type": {
-    "WOD": 10,
-    "MASH": 4,
-    "HYROX": 2
    }
   },
   {
@@ -1776,18 +1851,18 @@
    }
   },
   {
-   "navn": "Sebastian Meier",
-   "hold": 12,
-   "pr_type": {
-    "WOD": 12
-   }
-  },
-  {
    "navn": "Silja Andersen",
    "hold": 10,
    "pr_type": {
     "WOD": 3,
     "Basis/teknik": 7
+   }
+  },
+  {
+   "navn": "Sebastian Meier",
+   "hold": 10,
+   "pr_type": {
+    "WOD": 10
    }
   },
   {
@@ -1808,9 +1883,9 @@
   },
   {
    "navn": "Christian Gøtzsche",
-   "hold": 6,
+   "hold": 7,
    "pr_type": {
-    "WOD": 6
+    "WOD": 7
    }
   },
   {
@@ -1842,6 +1917,14 @@
    }
   },
   {
+   "navn": "Mia Bertram",
+   "hold": 4,
+   "pr_type": {
+    "Børnehold 5-12 år": 3,
+    "Ukendt engangs-aktivitet": 1
+   }
+  },
+  {
    "navn": "Helena Levin Erting",
    "hold": 3,
    "pr_type": {
@@ -1850,13 +1933,6 @@
   },
   {
    "navn": "Maj Jeppesen",
-   "hold": 2,
-   "pr_type": {
-    "Børnehold 5-12 år": 2
-   }
-  },
-  {
-   "navn": "Mia Bertram",
    "hold": 2,
    "pr_type": {
     "Børnehold 5-12 år": 2
@@ -1872,8 +1948,8 @@
  ],
  "traener_daekning_pr_type": {
   "WOD": {
-   "med_navn": 82,
-   "uden_navn": 109
+   "med_navn": 83,
+   "uden_navn": 110
   },
   "WOD uden træner": {
    "med_navn": 17,
@@ -1885,7 +1961,7 @@
   },
   "HYROX": {
    "med_navn": 6,
-   "uden_navn": 17
+   "uden_navn": 18
   },
   "TONS": {
    "med_navn": 3,
@@ -1900,8 +1976,8 @@
    "uden_navn": 3
   },
   "Børnehold 5-12 år": {
-   "med_navn": 2,
-   "uden_navn": 10
+   "med_navn": 3,
+   "uden_navn": 9
   },
   "Rengøring": {
    "med_navn": 0,
@@ -1911,6 +1987,10 @@
    "med_navn": 0,
    "uden_navn": 12
   },
+  "Ukendt engangs-aktivitet": {
+   "med_navn": 1,
+   "uden_navn": 0
+  },
   "Ukendt (ny aktivitet)": {
    "med_navn": 0,
    "uden_navn": 6
@@ -1919,14 +1999,14 @@
  "belastning": {
   "pr_type": {
    "WOD": {
-    "hold": 60,
-    "kapacitet": 747,
-    "tilmeldt": 501,
-    "fyldning_pct": 67.1,
-    "venteliste_i_alt": 1,
-    "hold_med_venteliste": 1,
-    "fuldt_booket": 10,
-    "snit_tilmeldt": 8.3
+    "hold": 62,
+    "kapacitet": 772,
+    "tilmeldt": 522,
+    "fyldning_pct": 67.6,
+    "venteliste_i_alt": 2,
+    "hold_med_venteliste": 2,
+    "fuldt_booket": 11,
+    "snit_tilmeldt": 8.4
    },
    "WOD uden træner": {
     "hold": 8,
@@ -1949,14 +2029,14 @@
     "snit_tilmeldt": 8.5
    },
    "HYROX": {
-    "hold": 6,
-    "kapacitet": 80,
-    "tilmeldt": 58,
-    "fyldning_pct": 72.5,
+    "hold": 7,
+    "kapacitet": 92,
+    "tilmeldt": 60,
+    "fyldning_pct": 65.2,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 9.7
+    "snit_tilmeldt": 8.6
    },
    "TONS": {
     "hold": 4,
@@ -2000,13 +2080,13 @@
    }
   },
   "i_alt": {
-   "hold": 90,
-   "kapacitet": 1103,
-   "tilmeldt": 706,
-   "fyldning_pct": 64.0,
-   "venteliste_i_alt": 1,
-   "hold_med_venteliste": 1,
-   "fuldt_booket": 13,
+   "hold": 93,
+   "kapacitet": 1140,
+   "tilmeldt": 729,
+   "fyldning_pct": 63.9,
+   "venteliste_i_alt": 2,
+   "hold_med_venteliste": 2,
+   "fuldt_booket": 14,
    "snit_tilmeldt": 7.8
   },
   "pr_slot": [
@@ -2369,56 +2449,59 @@
     ]
    },
    {
-    "hold": 3,
-    "kapacitet": 38,
-    "tilmeldt": 27,
-    "fyldning_pct": 71.1,
+    "hold": 4,
+    "kapacitet": 50,
+    "tilmeldt": 35,
+    "fyldning_pct": 70.0,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 1,
-    "snit_tilmeldt": 9.0,
+    "snit_tilmeldt": 8.8,
     "ugedag": "Lørdag",
     "start": "08:00",
     "type": "WOD",
     "detaljer": [
      "2026-11-07: 5/12",
      "2026-11-14: 8/12",
-     "2026-11-21: 14/14"
+     "2026-11-21: 14/14",
+     "2026-11-28: 8/12"
     ]
    },
    {
-    "hold": 3,
-    "kapacitet": 36,
-    "tilmeldt": 22,
-    "fyldning_pct": 61.1,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 0,
-    "snit_tilmeldt": 7.3,
+    "hold": 4,
+    "kapacitet": 49,
+    "tilmeldt": 35,
+    "fyldning_pct": 71.4,
+    "venteliste_i_alt": 1,
+    "hold_med_venteliste": 1,
+    "fuldt_booket": 1,
+    "snit_tilmeldt": 8.8,
     "ugedag": "Lørdag",
     "start": "09:00",
     "type": "WOD",
     "detaljer": [
      "2026-11-07: 8/12",
      "2026-11-14: 5/12",
-     "2026-11-21: 9/12"
+     "2026-11-21: 9/12",
+     "2026-11-28: 13/13 (+1 vl)"
     ]
    },
    {
-    "hold": 2,
-    "kapacitet": 24,
-    "tilmeldt": 13,
-    "fyldning_pct": 54.2,
+    "hold": 3,
+    "kapacitet": 36,
+    "tilmeldt": 15,
+    "fyldning_pct": 41.7,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 6.5,
+    "snit_tilmeldt": 5.0,
     "ugedag": "Lørdag",
     "start": "10:00",
     "type": "HYROX",
     "detaljer": [
      "2026-11-14: 6/12",
-     "2026-11-21: 7/12"
+     "2026-11-21: 7/12",
+     "2026-11-28: 2/12"
     ]
    },
    {
@@ -2528,14 +2611,14 @@
     "snit_tilmeldt": 7.9
    },
    "Lørdag": {
-    "hold": 8,
-    "kapacitet": 98,
-    "tilmeldt": 62,
-    "fyldning_pct": 63.3,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 1,
-    "snit_tilmeldt": 7.8
+    "hold": 11,
+    "kapacitet": 135,
+    "tilmeldt": 85,
+    "fyldning_pct": 63.0,
+    "venteliste_i_alt": 1,
+    "hold_med_venteliste": 1,
+    "fuldt_booket": 2,
+    "snit_tilmeldt": 7.7
    },
    "Søndag": {
     "hold": 9,
@@ -2550,14 +2633,14 @@
   },
   "pr_tid_paa_dagen": {
    "morgen (<10)": {
-    "hold": 42,
-    "kapacitet": 525,
-    "tilmeldt": 326,
-    "fyldning_pct": 62.1,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 4,
-    "snit_tilmeldt": 7.8
+    "hold": 44,
+    "kapacitet": 550,
+    "tilmeldt": 347,
+    "fyldning_pct": 63.1,
+    "venteliste_i_alt": 1,
+    "hold_med_venteliste": 1,
+    "fuldt_booket": 5,
+    "snit_tilmeldt": 7.9
    },
    "eftermiddag/aften (≥15)": {
     "hold": 45,
@@ -2570,32 +2653,32 @@
     "snit_tilmeldt": 8.1
    },
    "formiddag (10-15)": {
-    "hold": 3,
-    "kapacitet": 36,
-    "tilmeldt": 14,
-    "fyldning_pct": 38.9,
+    "hold": 4,
+    "kapacitet": 48,
+    "tilmeldt": 16,
+    "fyldning_pct": 33.3,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 4.7
+    "snit_tilmeldt": 4.0
    }
   },
   "fyldning_efter_afstand": {
    "afholdt": {
-    "hold": 90,
-    "snit_fyldning_pct": 63.7
+    "hold": 93,
+    "snit_fyldning_pct": 63.6
    },
    "0-7 dage frem": {
     "hold": 26,
-    "snit_fyldning_pct": 45.2
+    "snit_fyldning_pct": 49.7
    },
    "8-14": {
     "hold": 26,
-    "snit_fyldning_pct": 17.9
+    "snit_fyldning_pct": 18.3
    },
    "15-28": {
     "hold": 48,
-    "snit_fyldning_pct": 2.5
+    "snit_fyldning_pct": 3.1
    },
    "29+": {
     "hold": 100,
@@ -2608,7 +2691,7 @@
     "kapacitet": 8,
     "tilmeldt": 8,
     "fyldning_pct": 100.0,
-    "venteliste_i_alt": 1,
+    "venteliste_i_alt": 2,
     "hold_med_venteliste": 1,
     "fuldt_booket": 1,
     "snit_tilmeldt": 8.0
@@ -2616,12 +2699,12 @@
    "Børnehold 5-12 år": {
     "hold": 1,
     "kapacitet": 12,
-    "tilmeldt": 1,
-    "fyldning_pct": 8.3,
+    "tilmeldt": 4,
+    "fyldning_pct": 33.3,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 1.0
+    "snit_tilmeldt": 4.0
    },
    "HYROX": {
     "hold": 2,
@@ -2636,12 +2719,12 @@
    "Lang WOD": {
     "hold": 1,
     "kapacitet": 12,
-    "tilmeldt": 7,
-    "fyldning_pct": 58.3,
+    "tilmeldt": 9,
+    "fyldning_pct": 75.0,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 7.0
+    "snit_tilmeldt": 9.0
    },
    "MASH": {
     "hold": 1,
@@ -2656,16 +2739,6 @@
    "TONS": {
     "hold": 1,
     "kapacitet": 12,
-    "tilmeldt": 3,
-    "fyldning_pct": 25.0,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 0,
-    "snit_tilmeldt": 3.0
-   },
-   "Ukendt (ny aktivitet)": {
-    "hold": 1,
-    "kapacitet": 12,
     "tilmeldt": 4,
     "fyldning_pct": 33.3,
     "venteliste_i_alt": 0,
@@ -2673,32 +2746,42 @@
     "fuldt_booket": 0,
     "snit_tilmeldt": 4.0
    },
+   "Ukendt (ny aktivitet)": {
+    "hold": 1,
+    "kapacitet": 12,
+    "tilmeldt": 5,
+    "fyldning_pct": 41.7,
+    "venteliste_i_alt": 0,
+    "hold_med_venteliste": 0,
+    "fuldt_booket": 0,
+    "snit_tilmeldt": 5.0
+   },
    "WOD": {
     "hold": 16,
     "kapacitet": 195,
-    "tilmeldt": 108,
-    "fyldning_pct": 55.4,
+    "tilmeldt": 112,
+    "fyldning_pct": 57.4,
     "venteliste_i_alt": 4,
-    "hold_med_venteliste": 3,
-    "fuldt_booket": 4,
-    "snit_tilmeldt": 6.8
+    "hold_med_venteliste": 2,
+    "fuldt_booket": 3,
+    "snit_tilmeldt": 7.0
    },
    "WOD uden træner": {
     "hold": 2,
     "kapacitet": 24,
-    "tilmeldt": 3,
-    "fyldning_pct": 12.5,
+    "tilmeldt": 6,
+    "fyldning_pct": 25.0,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 1.5
+    "snit_tilmeldt": 3.0
    }
   },
   "udeladt": {
    "før 1/11 (ufuldstændig holdplan)": 9,
    "aflyst": 5,
    "intet pladsloft (rengøring/ungeenhed)": 12,
-   "fremtidige (tilmelding ikke afsluttet)": 224
+   "fremtidige (tilmelding ikke afsluttet)": 225
   }
  },
  "datamodel": {
@@ -2774,14 +2857,14 @@
    "waitingList"
   ],
   "felter_der_varierer_pr_hold": {
-   "hasWaitingList": 16,
+   "maxAttendees": 10,
+   "attendanceMessage": 25,
+   "registerAttendance": 22,
    "responsible": 25,
    "rules": 25,
-   "registerAttendance": 22,
-   "locationName": 25,
-   "attendanceMessage": 25,
    "description": 5,
-   "maxAttendees": 9,
+   "locationName": 25,
+   "hasWaitingList": 17,
    "name": 6,
    "color": 10
   },
@@ -2817,97 +2900,97 @@
   "afvigelse_fra_aktivitet": {
    "name": {
     "genereret_afviger": 16,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 30,
-    "egen_record_i_alt": 130
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 31,
+    "egen_record_i_alt": 133
    },
    "color": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 1,
+    "egen_record_i_alt": 133
    },
    "maxAttendees": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 16,
-    "egen_record_i_alt": 130
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 17,
+    "egen_record_i_alt": 133
    },
    "hasWaitingList": {
-    "genereret_afviger": 103,
-    "genereret_i_alt": 210,
+    "genereret_afviger": 102,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 31,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "registerAttendance": {
-    "genereret_afviger": 89,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 44,
-    "egen_record_i_alt": 130
+    "genereret_afviger": 88,
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 40,
+    "egen_record_i_alt": 133
    },
    "onlineSignup": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 1,
+    "egen_record_i_alt": 133
    },
    "description": {
-    "genereret_afviger": 0,
-    "genereret_i_alt": 210,
-    "egen_record_afviger": 10,
-    "egen_record_i_alt": 130
+    "genereret_afviger": 6,
+    "genereret_i_alt": 211,
+    "egen_record_afviger": 11,
+    "egen_record_i_alt": 133
    },
    "tagsAssigned": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "onlyLoggedIn": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "allowNonMember": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "attendancePrivacy": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "maxGuestsPerMember": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "hideFromOverview": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "allowPartner": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    },
    "allowInvite": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 210,
+    "genereret_i_alt": 211,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 130
+    "egen_record_i_alt": 133
    }
   },
-  "hold_med_egen_record": 130,
-  "hold_genereret": 210
+  "hold_med_egen_record": 133,
+  "hold_genereret": 211
  },
  "aktiviteter": [
   {
@@ -2952,7 +3035,7 @@
     "scheduled": 6
    },
    "oprettet": "2026-11-26",
-   "sidst_aendret": "2026-11-26",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {}
@@ -3204,7 +3287,7 @@
     "booked": 1
    },
    "oprettet": "2026-09-01",
-   "sidst_aendret": "2026-11-26",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
@@ -3217,18 +3300,18 @@
    "navn": "Hyrox",
    "i_activity_listen": true,
    "holdnavne_i_planen": {
-    "Hyrox": 11
+    "Hyrox": 12
    },
    "type": "hyrox",
    "type_sikkerhed": "sikker",
    "note": "'Hyrox' lørdag - samme type som 'HYROX' onsdag, men andre indstillinger",
    "farve": "039be5",
    "farver_i_planen": {
-    "039be5": 11
+    "039be5": 12
    },
    "kapacitet": 12,
    "kapaciteter_i_planen": {
-    "12": 11
+    "12": 12
    },
    "venteliste": true,
    "onlineSignup": true,
@@ -3238,25 +3321,25 @@
    "activityMode": "event",
    "tags": [],
    "tags_i_planen": {
-    "(ingen)": 11
+    "(ingen)": 12
    },
    "antal_standard_ansvarlige": 2,
    "status": "aktiv",
-   "antal_hold": 11,
+   "antal_hold": 12,
    "foerste_hold": "2026-11-07T10:00:00",
-   "sidste_hold": "2027-01-16T10:00:00",
+   "sidste_hold": "2027-01-23T10:00:00",
    "ugedag_tid": [
-    "Lørdag 10:00-11:00 (11)"
+    "Lørdag 10:00-11:00 (12)"
    ],
    "traenere_navngivne": {
     "Thomas Ronne": 2,
     "Peter Alexander Schougaard": 1,
     "Christoffer Hviid": 1
    },
-   "hold_uden_navngiven_traener": 8,
+   "hold_uden_navngiven_traener": 9,
    "statusser": {
     "cancelled": 1,
-    "scheduled": 10
+    "scheduled": 11
    },
    "oprettet": "2026-08-24",
    "sidst_aendret": "2026-11-27",
@@ -3409,23 +3492,25 @@
    "foerste_hold": "2026-11-01T10:45:00",
    "sidste_hold": "2027-01-17T10:45:00",
    "ugedag_tid": [
-    "Søndag 10:45-11:45 (12)"
+    "Søndag 10:35-11:20 (1)",
+    "Søndag 10:45-11:45 (11)"
    ],
    "traenere_navngivne": {
-    "Maj Jeppesen": 2,
-    "Mia Bertram": 2
+    "Mia Bertram": 3,
+    "Maj Jeppesen": 2
    },
-   "hold_uden_navngiven_traener": 10,
+   "hold_uden_navngiven_traener": 9,
    "statusser": {
     "cancelled": 3,
     "scheduled": 9
    },
    "oprettet": "2026-04-03",
-   "sidst_aendret": "2026-11-20",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets slut": 2
+    "ved holdets slut": 2,
+    "ved holdets start": 1
    }
   },
   {
@@ -3480,6 +3565,57 @@
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
     "ved holdets slut": 3
+   }
+  },
+  {
+   "activityId": "Activity2516351285377140362",
+   "navn": "POP UP WOD",
+   "i_activity_listen": true,
+   "holdnavne_i_planen": {
+    "Børnefødselsdag": 1
+   },
+   "type": "ukendt_opstart",
+   "type_sikkerhed": "usikker",
+   "note": "Findes ikke i /api/activity; 6 hold 25.-27/9 med navnene WOD/MASH/LANG WOD - ligner en opstarts-/eventweekend",
+   "farve": "8bc34a",
+   "farver_i_planen": {
+    "e91e63": 1
+   },
+   "kapacitet": 0,
+   "kapaciteter_i_planen": {
+    "0": 1
+   },
+   "venteliste": false,
+   "onlineSignup": false,
+   "onlyLoggedIn": false,
+   "allowNonMember": false,
+   "registerAttendance": false,
+   "activityMode": "event",
+   "tags": [],
+   "tags_i_planen": {
+    "(ingen)": 1
+   },
+   "antal_standard_ansvarlige": 1,
+   "status": "aktiv",
+   "antal_hold": 1,
+   "foerste_hold": "2026-11-29T11:30:00",
+   "sidste_hold": "2026-11-29T11:30:00",
+   "ugedag_tid": [
+    "Søndag 11:30-12:30 (1)"
+   ],
+   "traenere_navngivne": {
+    "Mia Bertram": 1
+   },
+   "hold_uden_navngiven_traener": 0,
+   "statusser": {
+    "scheduled": 1
+   },
+   "oprettet": "2025-12-31",
+   "sidst_aendret": "2026-11-28",
+   "pris_klip": null,
+   "udeblivelsesgebyr": null,
+   "tilmeldingsfrist": {
+    "ved holdets slut": 1
    }
   },
   {
@@ -3639,8 +3775,8 @@
    },
    "hold_uden_navngiven_traener": 3,
    "statusser": {
-    "booked": 4,
-    "scheduled": 6
+    "booked": 5,
+    "scheduled": 5
    },
    "oprettet": "2025-10-11",
    "sidst_aendret": "2026-11-12",
@@ -3812,11 +3948,11 @@
     "scheduled": 12
    },
    "oprettet": "2025-06-13",
-   "sidst_aendret": "2026-11-15",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets slut": 3
+    "ved holdets slut": 4
    }
   },
   {
@@ -3958,19 +4094,20 @@
     "Mandag 19:45-20:45 (12)"
    ],
    "traenere_navngivne": {
-    "Christian Gøtzsche": 3
+    "Christian Gøtzsche": 4
    },
-   "hold_uden_navngiven_traener": 9,
+   "hold_uden_navngiven_traener": 8,
    "statusser": {
     "cancelled": 1,
     "scheduled": 11
    },
    "oprettet": "2024-01-17",
-   "sidst_aendret": "2026-11-23",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets start": 3
+    "ved holdets start": 3,
+    "ved holdets slut": 1
    }
   },
   {
@@ -4350,7 +4487,7 @@
     "booked": 1
    },
    "oprettet": "2021-08-03",
-   "sidst_aendret": "2026-11-26",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
@@ -4363,18 +4500,19 @@
    "navn": "WOD Lørdag 0900",
    "i_activity_listen": true,
    "holdnavne_i_planen": {
-    "WOD Lørdag 0900": 11
+    "WOD Lørdag 0900": 12
    },
    "type": "wod",
    "type_sikkerhed": "sikker",
    "note": "",
    "farve": "9ccc65",
    "farver_i_planen": {
-    "9ccc65": 11
+    "9ccc65": 12
    },
    "kapacitet": 12,
    "kapaciteter_i_planen": {
-    "12": 11
+    "12": 11,
+    "13": 1
    },
    "venteliste": true,
    "onlineSignup": true,
@@ -4387,28 +4525,29 @@
     "lørdag"
    ],
    "tags_i_planen": {
-    "Alle medlemmer, lørdag": 11
+    "Alle medlemmer, lørdag": 12
    },
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
-   "antal_hold": 11,
+   "antal_hold": 12,
    "foerste_hold": "2026-11-07T09:00:00",
-   "sidste_hold": "2027-01-16T09:00:00",
+   "sidste_hold": "2027-01-23T09:00:00",
    "ugedag_tid": [
-    "Lørdag 09:00-10:00 (11)"
+    "Lørdag 09:00-10:00 (12)"
    ],
    "traenere_navngivne": {
-    "Sebastian Meier": 3,
+    "Sebastian Meier": 2,
     "Jeppe Rasmussen": 2,
-    "Mick Nielsen": 1
+    "Mick Nielsen": 1,
+    "Thomas Ronne": 1
    },
-   "hold_uden_navngiven_traener": 5,
+   "hold_uden_navngiven_traener": 6,
    "statusser": {
-    "scheduled": 10,
+    "scheduled": 11,
     "booked": 1
    },
    "oprettet": "2021-08-03",
-   "sidst_aendret": "2026-11-20",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": "1 point pr. online-tilmelding (tag: Klippekort (10 klip))",
    "udeblivelsesgebyr": 25.0,
    "tilmeldingsfrist": {
@@ -4420,18 +4559,18 @@
    "navn": "WOD Lørdag 0800",
    "i_activity_listen": true,
    "holdnavne_i_planen": {
-    "WOD Lørdag 0800": 11
+    "WOD Lørdag 0800": 12
    },
    "type": "wod",
    "type_sikkerhed": "sikker",
    "note": "",
    "farve": "9ccc65",
    "farver_i_planen": {
-    "9ccc65": 11
+    "9ccc65": 12
    },
    "kapacitet": 12,
    "kapaciteter_i_planen": {
-    "12": 10,
+    "12": 11,
     "14": 1
    },
    "venteliste": true,
@@ -4445,28 +4584,29 @@
     "lørdag"
    ],
    "tags_i_planen": {
-    "Alle medlemmer, lørdag": 11
+    "Alle medlemmer, lørdag": 12
    },
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
-   "antal_hold": 11,
+   "antal_hold": 12,
    "foerste_hold": "2026-11-07T08:00:00",
-   "sidste_hold": "2027-01-16T08:00:00",
+   "sidste_hold": "2027-01-23T08:00:00",
    "ugedag_tid": [
-    "Lørdag 08:00-09:00 (11)"
+    "Lørdag 08:00-09:00 (12)"
    ],
    "traenere_navngivne": {
-    "Sebastian Meier": 3,
+    "Sebastian Meier": 2,
     "Jeppe Rasmussen": 2,
-    "Mick Nielsen": 1
+    "Mick Nielsen": 1,
+    "Thomas Ronne": 1
    },
-   "hold_uden_navngiven_traener": 5,
+   "hold_uden_navngiven_traener": 6,
    "statusser": {
-    "scheduled": 10,
+    "scheduled": 11,
     "booked": 1
    },
    "oprettet": "2021-08-03",
-   "sidst_aendret": "2026-11-21",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": "1 point pr. online-tilmelding (tag: Klippekort (10 klip))",
    "udeblivelsesgebyr": 25.0,
    "tilmeldingsfrist": {
@@ -4857,7 +4997,7 @@
     "booked": 1
    },
    "oprettet": "2021-08-03",
-   "sidst_aendret": "2026-11-22",
+   "sidst_aendret": "2026-11-28",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
@@ -4929,6 +5069,7 @@
     "#8bc34a": 9,
     "#9ccc65": 17,
     "#66bb6a": 5,
+    "#e91e63": 1,
     "#ffd54f": 1
    }
   },
@@ -4943,7 +5084,15 @@
   {
    "kategori": "farve",
    "tekst": "Aktivitetens farve bruges ikke på et eneste af dens hold",
-   "eksempler": []
+   "eksempler": [
+    [
+     "POP UP WOD",
+     "8bc34a",
+     [
+      "e91e63"
+     ]
+    ]
+   ]
   },
   {
    "kategori": "navn",
@@ -4990,6 +5139,7 @@
     "WOD Onsdag 0600 -> WOD uden træner": 8,
     "WOD -> WOD hold": 1,
     "WOD Onsdag 0600 -> WOD med gæste træner": 1,
+    "POP UP WOD -> Børnefødselsdag": 1,
     "WOD Torsdag 0815 -> JULEWOD": 1,
     "WOD Torsdag 0815 -> NYTÅRSWOD": 1,
     "WOD Fredag 0815 -> Dagen derpå WOD": 1,
@@ -5073,6 +5223,12 @@
      12
     ],
     [
+     "2026-11-28T09:00",
+     "WOD Lørdag 0900",
+     13,
+     12
+    ],
+    [
      "2026-12-03T16:30",
      "WOD Torsdag 1630",
      15,
@@ -5113,12 +5269,12 @@
   {
    "kategori": "indstilling",
    "tekst": "Aktive aktiviteter hvor hasWaitingList skifter fra hold til hold",
-   "eksempler": "16 af 29: ['Lang WOD', 'Hyrox', 'HYROX', 'WOD'] ..."
+   "eksempler": "17 af 30: ['Lang WOD', 'Hyrox', 'Børne hold 5-12 år', 'HYROX'] ..."
   },
   {
    "kategori": "indstilling",
    "tekst": "Aktive aktiviteter hvor registerAttendance skifter fra hold til hold",
-   "eksempler": "22 af 29: ['WOD', 'Lang WOD', 'Hyrox', 'TONS'] ..."
+   "eksempler": "22 af 30: ['WOD', 'Lang WOD', 'Hyrox', 'TONS'] ..."
   },
   {
    "kategori": "indstilling",
@@ -5149,6 +5305,7 @@
    "tekst": "Aktive hold uden tags (alle andre har 'Alle medlemmer')",
    "eksempler": [
     "Børne hold 5-12 år",
+    "Børnefødselsdag",
     "Hyrox",
     "TONS",
     "Vægtløftning/Barbell hold",
@@ -5160,8 +5317,8 @@
    "kategori": "tags",
    "tekst": "Ugedags-tags bruges ikke konsekvent",
    "eksempler": {
-    "passer": 179,
-    "ingen ugedags-tag": 161
+    "passer": 181,
+    "ingen ugedags-tag": 163
    }
   },
   {
@@ -5197,7 +5354,7 @@
   {
    "kategori": "trænere",
    "tekst": "Trænernavn ikke synligt på genererede hold (kun aktivitetens standard-ansvarlig, uden navn)",
-   "eksempler": "179 af 224 kommende hold"
+   "eksempler": "180 af 225 kommende hold"
   },
   {
    "kategori": "oprydning",
@@ -5223,13 +5380,15 @@
   {
    "kategori": "tidsstempler",
    "tekst": "createdTs på aktiviteter mangler 'Z' (lokal tid), modifiedTs har 'Z'",
-   "eksempler": 39
+   "eksempler": 40
   },
   {
    "kategori": "id",
    "tekst": "eventId svarer ikke altid til holdets lokale starttid (TONS: +60 min = UTC-tid; flyttet eller oprettet anderledes - uafklaret)",
    "eksempler": {
     "TONS: eventId +60 min fra starttid": 12,
+    "Børne hold 5-12 år: eventId -10 min fra starttid": 1,
+    "POP UP WOD: eventId med bogstav-suffiks, fx 202611291030LU": 1,
     "WOD Torsdag 0815: eventId +45 min fra starttid": 2,
     "WOD Fredag 0815: eventId +45 min fra starttid": 1,
     "WOD Fredag 1530: eventId -30 min fra starttid": 1,

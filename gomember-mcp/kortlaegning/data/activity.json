@@ -27,7 +27,7 @@
   "color": "8d6e63",
   "commentsAll": false,
   "commentsNoSend": false,
-  "description": "",
+  "description": "<p>Holdet fokuserer på de klassiske olympiske vægtløftningsøvelser, snatch og Clean/jerk, som både er selvstændige discipliner men som også optræder i vid udstrækning i crossfit. Holdets fokus er på teknik og teknisk forståelse fremfor styrke og kondition.</p>\n<p>Vi arbejder skiftevis med løftene uge for uge, og slutter månederne af med et forsøg på tungere løft.</p>\n<p>Alle på holdet arbejder ud fra eget udgangspunkt, og alle kan derfor være med, uanset om man er øvet eller aldrig har rørt en vægtstang før.</p>",
   "showDescription": false,
   "eventsCount": 0,
   "formDefinition": [],
@@ -61,7 +61,7 @@
   "resourceTypes": [],
   "createdTs": "2026-11-26T12:53:08.2212968",
   "entityId": "Activity2516066068117787031",
-  "modifiedTs": "2026-11-26T11:53:08.4556768Z",
+  "modifiedTs": "2026-11-28T15:33:51.0545446Z",
   "tagsAssigned": []
  },
  {
@@ -396,7 +396,7 @@
   "resourceTypes": [],
   "createdTs": "2026-09-01T17:32:05.9732945",
   "entityId": "Activity2516140240740267054",
-  "modifiedTs": "2026-11-26T21:07:12.4398631Z",
+  "modifiedTs": "2026-11-28T14:30:13.7690312Z",
   "tagsAssigned": [
    "Tag2"
   ]
@@ -673,7 +673,7 @@
   "resourceTypes": [],
   "createdTs": "2026-04-03T10:31:36.6637578",
   "entityId": "Activity2516270957033362421",
-  "modifiedTs": "2026-11-20T22:48:07.2777494Z",
+  "modifiedTs": "2026-11-28T17:22:22.6686727Z",
   "tagsAssigned": []
  },
  {
@@ -755,6 +755,70 @@
   "tagsAssigned": [
    "Tag2"
   ]
+ },
+ {
+  "activityMode": "event",
+  "allowActivityCode": false,
+  "allowBundle": false,
+  "allowPartner": false,
+  "allowNonMember": false,
+  "allowInvite": false,
+  "allowSingle": false,
+  "allowTags": false,
+  "allowRecurring": false,
+  "allowCourse": false,
+  "allowPromote": false,
+  "allowResponsible": false,
+  "allowColor": false,
+  "allowSeating": false,
+  "allowSeatingTemplate": false,
+  "allowForm": false,
+  "allowResourceBooking": false,
+  "allowRules": false,
+  "allowLocation": false,
+  "allowAddBooking": false,
+  "bookingPostStart": false,
+  "assignedTags": [],
+  "attendancePrivacy": 1,
+  "color": "8bc34a",
+  "commentsAll": false,
+  "commentsNoSend": false,
+  "description": "",
+  "showDescription": false,
+  "eventsCount": 0,
+  "formDefinition": [],
+  "invitationMedia": "sms",
+  "isSuperEvent": false,
+  "isGroup": true,
+  "isDayBooking": false,
+  "name": "POP UP WOD",
+  "onlineSignup": false,
+  "autoPromote": false,
+  "responsibleUsersIds": {
+   "_count": 1
+  },
+  "isFlexible": false,
+  "maxAttendees": 0,
+  "maxGuestsPerMember": 0,
+  "maxResourcesSimultaneous": 0,
+  "minSlots": 0,
+  "maxSlots": 0,
+  "minAttendees": 0,
+  "resourceIds": [],
+  "excludeResourceIds": [],
+  "viewOrder": 0,
+  "registerAttendance": false,
+  "hasWaitingList": false,
+  "hideFromOverview": false,
+  "onlyLoggedIn": false,
+  "allowedToCreate": [],
+  "allowAutonomous": false,
+  "requestMode": false,
+  "resourceTypes": [],
+  "createdTs": "2025-12-31T10:11:02.2859637",
+  "entityId": "Activity2516351285377140362",
+  "modifiedTs": "2026-11-28T14:29:06.2932523Z",
+  "tagsAssigned": []
  },
  {
   "activityMode": "event",
@@ -1386,7 +1450,7 @@
   "resourceTypes": [],
   "createdTs": "2025-06-13T18:29:14.7339589",
   "entityId": "Activity2516524686452660410",
-  "modifiedTs": "2026-11-15T21:39:09.1988783Z",
+  "modifiedTs": "2026-11-28T14:30:39.5444571Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986617920749834"
@@ -1678,7 +1742,7 @@
   "resourceTypes": [],
   "createdTs": "2024-01-17T12:41:45.1823842",
   "entityId": "Activity2516968090948176157",
-  "modifiedTs": "2026-11-23T14:18:06.2778886Z",
+  "modifiedTs": "2026-11-28T14:31:02.9696295Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986617920749834"
@@ -2422,7 +2486,7 @@
   "resourceTypes": [],
   "createdTs": "2021-08-03T13:34:30.2666395",
   "entityId": "Activity2517743103297333604",
-  "modifiedTs": "2026-11-26T21:06:55.9368925Z",
+  "modifiedTs": "2026-11-28T14:30:00.479235Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986616748194159"
@@ -2515,7 +2579,7 @@
   "resourceTypes": [],
   "createdTs": "2021-08-03T13:31:58.5955437",
   "entityId": "Activity2517743104814044562",
-  "modifiedTs": "2026-11-20T22:47:01.3355632Z",
+  "modifiedTs": "2026-11-28T18:20:09.4686159Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986616820290849"
@@ -2608,7 +2672,7 @@
   "resourceTypes": [],
   "createdTs": "2021-08-03T13:31:27.2216217",
   "entityId": "Activity2517743105127783782",
-  "modifiedTs": "2026-11-21T01:39:31.7924267Z",
+  "modifiedTs": "2026-11-28T18:19:53.8911649Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986616820290849"
@@ -3272,7 +3336,7 @@
   "resourceTypes": [],
   "createdTs": "2021-08-03T12:55:42.3845463",
   "entityId": "Activity2517743126576154536",
-  "modifiedTs": "2026-11-22T20:39:05.7286933Z",
+  "modifiedTs": "2026-11-28T14:29:46.8951Z",
   "tagsAssigned": [
    "Tag2",
    "Tag2517986617920749834"
