@@ -1,6 +1,6 @@
 {
  "_om": "Anonyme optællinger fra goMember (kun GET via GoMemberClient). Ingen navne, numre eller id'er på medlemmer. Tal for kombinationer vises som \"<3\", når de er 1 eller 2. Samlede tal er godkendt til offentliggørelse; filen må aldrig indeholde data om enkeltpersoner.",
- "hentet": "2026-11-30T03:18",
+ "hentet": "2026-12-01T03:18",
  "tidszone": "Europe/Copenhagen",
  "kilde": {
   "kald": [
@@ -9,14 +9,14 @@
    "GET /api/members?filter.isActive=true&filter.pageSize=1000",
    "GET /api/members?filter.isActive=false&filter.pageSize=1000",
    "GET /api/tag",
-   "GET /api/memberdata/{id} x 32"
+   "GET /api/memberdata/{id} x 30"
   ],
   "etiketnavne": "live (GET /api/tag)"
  },
- "total": 194,
+ "total": 193,
  "totalFraGoMember": null,
- "aktive": 163,
- "ikkeAktive": 31,
+ "aktive": 164,
+ "ikkeAktive": 29,
  "udelukket": {
   "testkonti": 6,
   "laesekonto": 1
@@ -25,7 +25,7 @@
   "aktiveUdenMedlemskab": 46,
   "aktiveMedFlereMedlemskaber": "<3",
   "udmeldteMedMedlemskab": 15,
-  "udmeldteMedOenskerUdmelding": 17,
+  "udmeldteMedOenskerUdmelding": 15,
   "udmeldteMedAndreStatusEtiketter": 0,
   "aktiveMedMaanedsEtiket": 0,
   "udmeldteUdenDato": 0,
@@ -46,11 +46,6 @@
  "betalendeHistorik": {
   "metode": "genskabt",
   "maaneder": [
-   {
-    "maaned": "2025-12",
-    "dato": "2025-12-31",
-    "antal": 93
-   },
    {
     "maaned": "2026-01",
     "dato": "2026-01-31",
@@ -104,7 +99,12 @@
    {
     "maaned": "2026-11",
     "dato": "2026-11-30",
-    "antal": 118
+    "antal": 119
+   },
+   {
+    "maaned": "2026-12",
+    "dato": "2026-12-01",
+    "antal": 119
    }
   ],
   "udmeldteUdenDato": 0
@@ -169,14 +169,19 @@
    "dato": "2026-11-30",
    "betalende": 118,
    "aktive": 163
+  },
+  {
+   "dato": "2026-12-01",
+   "betalende": 119,
+   "aktive": 164
   }
  ],
  "noegletal": {
-  "medlemmerIAlt": 194,
-  "aktiveMedlemmer": 163,
-  "ikkeAktive": 31,
+  "medlemmerIAlt": 193,
+  "aktiveMedlemmer": 164,
+  "ikkeAktive": 29,
   "betalendeMedlemskaber": {
-   "antal": 118,
+   "antal": 119,
    "summeret": [
     "Premium medlemskab",
     "Ung 15-24 år medlemskab",
@@ -188,13 +193,13 @@
   },
   "oenskerUdmelding": 1,
   "pause": 2,
-  "nyeSeneste30Dage": 10
+  "nyeSeneste30Dage": 11
  },
  "medlemskaber": [
   {
    "tagId": "Tag2517253147042177325",
    "navn": "Premium medlemskab",
-   "antal": 86
+   "antal": 87
   },
   {
    "tagId": "Tag2517869245434174618",
@@ -258,7 +263,7 @@
   {
    "tagId": "Tag2518007450850497760",
    "navn": "Oprettelse",
-   "antal": 38
+   "antal": 39
   },
   {
    "tagId": "Tag2516128188990002511",
@@ -310,10 +315,6 @@
  "udenBetalendeMedlemskab": null,
  "nyePrMaaned": [
   {
-   "maaned": "2025-12",
-   "antal": "<3"
-  },
-  {
    "maaned": "2026-01",
    "antal": 5
   },
@@ -355,31 +356,29 @@
   },
   {
    "maaned": "2026-11",
-   "antal": 10
+   "antal": 11
+  },
+  {
+   "maaned": "2026-12",
+   "antal": 0
   }
  ],
- "nyeFoerPerioden": null,
+ "nyeFoerPerioden": 139,
  "udenOprettelsesdato": 0,
  "udmeldinger": {
   "grundlag": "ikke aktive medlemmer + aktive med etiketten Ønsker udmelding",
   "etiket": "Ønsker udmelding",
-  "opslag": 32,
-  "ikkeAktive": 31,
+  "opslag": 30,
+  "ikkeAktive": 29,
   "aktiveMedEtiket": 1,
-  "hentet": 32,
+  "hentet": 30,
   "kunneIkkeHentes": 0,
-  "medDato": 31,
+  "medDato": 29,
   "udenDato": 1,
-  "passeret": 25,
-  "kommende": 6,
-  "denneMaaned": "2026-11",
+  "passeret": 29,
+  "kommende": 0,
+  "denneMaaned": "2026-12",
   "prMaaned": [
-   {
-    "maaned": "2025-11",
-    "antal": 2,
-    "passeret": 2,
-    "kommende": 0
-   },
    {
     "maaned": "2025-12",
     "antal": 2,
@@ -449,14 +448,14 @@
    {
     "maaned": "2026-11",
     "antal": 6,
-    "passeret": 0,
-    "kommende": 6
+    "passeret": 6,
+    "kommende": 0
    }
   ],
   "medlemstid": [
    {
     "gruppe": "under 6 mdr",
-    "antal": 9
+    "antal": 8
    },
    {
     "gruppe": "6-12 mdr",
@@ -472,7 +471,7 @@
    },
    {
     "gruppe": "ukendt",
-    "antal": 5
+    "antal": 4
    }
   ]
  },
@@ -484,11 +483,6 @@
   "beroGebyr": 0,
   "udmeldSlut": [
    {
-    "maaned": "november",
-    "etiket": null,
-    "antal": null
-   },
-   {
     "maaned": "december",
     "etiket": null,
     "antal": null
@@ -540,6 +534,11 @@
    },
    {
     "maaned": "oktober",
+    "etiket": null,
+    "antal": null
+   },
+   {
+    "maaned": "november",
     "etiket": null,
     "antal": null
    }
@@ -547,11 +546,6 @@
   "udmeldSlutIAlt": 0,
   "beroSlut": [
    {
-    "maaned": "november",
-    "etiket": null,
-    "antal": null
-   },
-   {
     "maaned": "december",
     "etiket": null,
     "antal": null
@@ -603,6 +597,11 @@
    },
    {
     "maaned": "oktober",
+    "etiket": null,
+    "antal": null
+   },
+   {
+    "maaned": "november",
     "etiket": null,
     "antal": null
    }

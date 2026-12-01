@@ -7160,7 +7160,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 0,
+    "waitingList": 1,
     "reservations": 0,
     "startTimeUtc": "2026-11-30T07:15:00Z",
     "endTimeUtc": "2026-11-30T08:15:00Z",
@@ -7188,7 +7188,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 12,
+    "booked": 10,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -7217,7 +7217,7 @@
     "signupOpen": false,
     "startTime": "2026-11-30T16:00:00",
     "formDefinition": [],
-    "status": "booked",
+    "status": "scheduled",
     "invitationMedia": "sms",
     "inviteMembers": {
      "_count": 0
@@ -7310,7 +7310,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 6,
+    "booked": 4,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
