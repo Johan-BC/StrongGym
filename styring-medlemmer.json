@@ -1,6 +1,6 @@
 {
  "_om": "Anonyme optællinger fra goMember (kun GET via GoMemberClient). Ingen navne, numre eller id'er på medlemmer. Tal for kombinationer vises som \"<3\", når de er 1 eller 2. Samlede tal er godkendt til offentliggørelse; filen må aldrig indeholde data om enkeltpersoner.",
- "hentet": "2026-12-01T03:18",
+ "hentet": "2026-12-02T03:18",
  "tidszone": "Europe/Copenhagen",
  "kilde": {
   "kald": [
@@ -103,7 +103,7 @@
    },
    {
     "maaned": "2026-12",
-    "dato": "2026-12-01",
+    "dato": "2026-12-02",
     "antal": 119
    }
   ],
@@ -174,6 +174,11 @@
    "dato": "2026-12-01",
    "betalende": 119,
    "aktive": 164
+  },
+  {
+   "dato": "2026-12-02",
+   "betalende": 119,
+   "aktive": 164
   }
  ],
  "noegletal": {
@@ -241,7 +246,7 @@
   {
    "tagId": "Tag2",
    "navn": "Alle medlemmer",
-   "antal": 151
+   "antal": 154
   },
   {
    "tagId": "Tag2518007428832244134",
