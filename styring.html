@@ -127,8 +127,7 @@ table.plain th{color:var(--muted);font-weight:400}
 .kv span{font-size:0.76rem;color:var(--muted)}
 .diffs{list-style:none;display:grid;gap:0.35rem;margin:0.4rem 0}
 .diffs li{font-size:0.86rem;background:rgba(245,158,11,0.07);border:1px solid rgba(245,158,11,0.25);border-radius:0.35rem;padding:0.4rem 0.6rem}
-.ubr{border-left:5px solid var(--warn)}
-.ubr h3{margin:0 0 0.3rem;font-size:1.6rem}
+.ubr{margin-top:0.5rem}
 .ubr .grp{margin-top:0.9rem}
 .ubr .grp h4{font-size:0.95rem;margin:0 0 0.35rem;display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center}
 .ubr ul{list-style:none;display:grid;gap:0.4rem}
@@ -820,7 +819,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
         '<div class="row"><button class="btn small" type="button" data-type="' + t.id + '">Se holdtypen</button></div></li>');
     });
 
-    // 6) hold der ikke er brugt i 2 måneder (se Holdtyper)
+    // 6) hold der ikke er brugt i 2 måneder (listen kan foldes ud her)
     var U = D.ubrugte_aktiviteter;
     if (U) {
       var aab = U.aktiviteter.filter(function (r) { return r.status === 'ubrugt' || r.status === 'fjernes'; });
@@ -830,7 +829,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
           (nF ? nF + ' hold venter på at blive fjernet i goMember' : '') + '</div>' +
           '<div class="d">' + esc(uniq(aab.map(function (r) { return r.typeNavn; })).join(', ')) + '. ' +
           (nU ? 'Tag stilling til, om de skal slettes, gøres inaktive i goMember eller beholdes.' : 'Du har besluttet at fjerne dem; det gøres i hånden i goMember.') + '</div>' +
-          '<div class="row"><button class="btn small" type="button" data-ubrugte="1">Se listen under Holdtyper</button></div></li>');
+          '<details id="ubrugte"><summary>Vis de ' + aab.length + ' hold og beslutningerne</summary>' + ubrugteBlock() + '</details></li>');
       }
     }
     // 7) oprydning (kun med ældre data uden listen ovenfor)
@@ -983,8 +982,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
   function ubrugteBlock() {
     var U = D.ubrugte_aktiviteter;
     if (!U) return '';
-    var h = '<section class="card ubr" id="ubrugte" aria-labelledby="h-ubrugte" tabindex="-1"><h3 id="h-ubrugte">Hold der ikke er brugt i 2 måneder</h3>' +
-      '<p class="small muted">Et hold (en aktivitet i goMember) står her, når det ikke har været afholdt siden ' + esc(fLong(U.graense)) +
+    var h = '<div class="ubr"><p class="small muted">Et hold (en aktivitet i goMember) står her, når det ikke har været afholdt siden ' + esc(fLong(U.graense)) +
       ', og der ikke er planlagt flere hold. Aflyste hold tæller ikke som brugt. Hold oprettet inden for de sidste 2 måneder er ikke med. ' +
       'Siden sletter intet: beslutningen træffes af klubben, og sletning eller inaktivering gøres i hånden i goMember.</p>';
     var rows = U.aktiviteter.filter(function (r) { return r.status !== 'findes_ikke'; });
@@ -1014,13 +1012,12 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
     }
     h += '<p class="small muted" style="margin-top:0.9rem">Sådan registreres en beslutning: sig til Claude, om holdet skal beholdes eller fjernes. Claude skriver det i <code>holdtype_beslutninger.json</code>. ' +
       'Beholdes det, nævnes det ikke igen, før det har været brugt og igen står ubrugt i 2 måneder. Skal det fjernes, mindes du om det, indtil det er væk fra goMember.</p>';
-    return h + '</section>';
+    return h + '</div>';
   }
   function renderHoldtyper() {
     var h = '<h2 id="h-holdtyper" tabindex="-1">Holdtyper</h2>';
     h += '<p class="lead">De ' + D.types.filter(function (t) { return t.real; }).length + ' reelle holdtyper. I goMember er de spredt på ' + D.activities.filter(function (a) { return a.inActivityList; }).length +
       ' “aktiviteter” – typisk én pr. fast tid. Her kan du se, hvor indstillingerne ikke er ens, og lægge én samlet rettelse i kladden for alle hold af en type.</p>';
-    h += ubrugteBlock();
     h += '<div class="types" style="margin-top:1rem">';
     D.types.filter(function (t) { return t.real; }).forEach(function (t) {
       var acts = D.activities.filter(function (a) { return a.typeId === t.id; });
@@ -1712,7 +1709,6 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
       if (d.view) { setView(d.view, true); return; }
       if (d.goto) { setView(d.goto, true); return; }
       if (d.open) { openDetail(d.open, b); return; }
-      if (d.ubrugte) { setView('holdtyper'); var ub = document.getElementById('ubrugte'); if (ub) { ub.scrollIntoView({ block: 'start' }); ub.focus(); } return; }
       if (d.type) { setView('holdtyper'); var el = document.getElementById('type-' + d.type); if (el) { el.scrollIntoView({ block: 'start' }); el.setAttribute('tabindex', '-1'); el.focus(); } return; }
       if (d.kind) { dlgState.kind = dlgState.kind === d.kind ? null : d.kind; renderDetail(); var first = $('#editor input:not([type=radio]), #editor select', $('#detail')) || $('#edSave'); if (first) first.focus(); return; }
       if (d.rm) { removeDrafts(function (x) { return x.id === d.rm; }); toast('Rettelsen er fjernet.'); return; }

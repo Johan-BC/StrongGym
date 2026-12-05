@@ -229,9 +229,9 @@ eller gøres inaktiv.*
     afholdt efter `sidst_afholdt`) og derefter igen står ubrugt i 2 måneder.
   - *fjernes:* ejeren sletter den eller gør den inaktiv i goMember i hånden.
     Indtil den er væk fra goMembers aktivitetsliste, mindes der om det.
-- **Hvor ses det:** Holdtyper-fanen, blokken "Hold der ikke er brugt i 2
-  måneder" (med beslutningen, når den er registreret; ellers "Alle hold er i
-  brug."), og ét punkt under Drift → "Kræver opmærksomhed".
+- **Hvor ses det:** som et punkt under Drift → "Kræver opmærksomhed". Punktet
+  kan foldes ud og viser holdene grupperet efter holdtype, med beslutningen,
+  når den er registreret. Er alle hold i brug, er punktet væk.
 - **Hvornår siges det:** den natlige kørsel skriver kun noget, når der er nyt
   eller en påmindelse. Til sidst i udskriften, under overskriften
   "Opmærksomhedspunkter", står én linje pr. punkt:

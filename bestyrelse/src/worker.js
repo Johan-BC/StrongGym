@@ -270,7 +270,7 @@ async function loadState(env, who) {
     env.DB.prepare("SELECT data FROM settings WHERE id = 1").first(),
   ]);
   return {
-    me: { email: who.email, canWrite: who.canWrite && who.economy },
+    me: { email: who.email, canWrite: who.canWrite && who.economy, rettelser: !!who.rettelser },
     settings: settings ? JSON.parse(settings.data) : null,
     months: months.results.map((r) => ({ ...JSON.parse(r.data), updatedBy: r.updated_by, updatedAt: r.updated_at })),
     wishlist: wish.results.map((r) => ({ ...JSON.parse(r.data), id: r.id })),
