@@ -13,7 +13,7 @@ Filer: `styring.html` (siden), `styring-data.json` (data),
 ## Til bestyrelsen: kort fortalt
 
 **Hvad er det?** En ny skærm, der viser vores hold, som vi selv tænker
-på dem: **10 holdtyper** og en **ugeplan**. I goMember er de samme hold
+på dem: **11 holdtyper** og en **ugeplan**. I goMember er de samme hold
 spredt ud på 39 "aktiviteter", fordi hvert fast tidspunkt er oprettet for
 sig (WOD alene 17 gange). Det gør det svært at få overblik og nemt at
 glemme noget.
@@ -47,9 +47,10 @@ glemme noget.
 - **Uge**-fanen (ugeplanen) er fjernet 15. nov. 2026 – bestyrelsen brugte
   den ikke, og holdplanen findes allerede på hjemmesiden. Enkelte hold kan
   stadig åbnes og rettes fra Drift.
-- **Holdtyper:** de 10 typer, deres faste tider, hvor mange
+- **Holdtyper:** de 11 typer, deres faste tider, hvor mange
   goMember-aktiviteter der ligger bag, og hvor indstillingerne er forskellige.
-  Med én knap kan man rette noget for alle hold af en type.
+  Med én knap kan man rette noget for alle hold af en type. Øverst står
+  "Hold der ikke er brugt i 2 måneder" (se afsnittet om reglen nedenfor).
 - **Statistik:** hvor mange der har været tilmeldt, på hvilke hold og på
   hvilke dage de sidste 6 måneder (14. maj – 14. nov. 2026): nøgletal,
   pr. ugedag, et varmekort over ugedag × tidspunkt, pr. holdtype, holdtype ×
@@ -195,12 +196,53 @@ Derefter regnes `styring-data.json`, `styring-medlemmer.json` og
   lige så mange som medlemslisten, hvis over 20 % af medlemskortene ikke kan
   hentes, eller hvis feltet `LeftDate` er forsvundet fra kortet.
 - En ny aktivitet, som holdtype-opdelingen ikke kender, stopper ikke
-  kørslen. Den vises som "Ukendt (ny aktivitet)" og nævnes i opsummeringen,
-  så nogen kan placere den i `analyse_holdtyper.py`.
+  kørslen. Den vises som "Ukendt (ny aktivitet)" og nævnes som
+  opmærksomhedspunkt (se nedenfor), så nogen kan placere den i
+  `analyse_holdtyper.py`.
 - Ingen navne, medlemsnumre, tokens eller adgangskoder skrives ud.
   Trænernavne på holdene er offentlige og gemmes kun som navn.
 
-## 2. Fra 39 aktiviteter til 10 holdtyper
+### Hold der ikke er brugt i 2 måneder
+
+Klubbens regel (5. dec. 2026): *hvis en holdtype ikke er brugt i 2 måneder,
+skal ejeren gøres opmærksom på det og tage stilling til, om den skal slettes
+eller gøres inaktiv.*
+
+- **Hvad tælles:** hver goMember-aktivitet for sig (det er den, der kan
+  slettes eller gøres inaktiv), vist samlet pr. holdtype. En aktivitet er
+  ubrugt, når intet hold er afholdt de seneste 60 dage (aflyste hold og datoer
+  taget ud af serien tæller ikke; hold med 0 tilmeldte tæller som afholdt), og
+  der ikke er planlagt hold fra i dag og frem. Aktiviteter oprettet for under
+  60 dage siden er ikke med. Rengøring, Ungeenheden og testaktiviteten er med,
+  men mærket "ikke træningshold". Er alle aktiviteter i en holdtype ubrugte,
+  står der "hele holdtypen er ubrugt". Beregningen ligger i
+  `gomember-mcp/kortlaegning/ubrugte.py` (`python3 ubrugte.py` viser listen
+  uden at kontakte goMember).
+- **Intet slettes af koden.** Siden og scriptet ændrer intet i goMember.
+  goMembers aktivitetsliste har intet felt for "aktiv/inaktiv", så en aktivitet
+  regnes som fjernet, når den ikke længere står i listen.
+- **Sådan registreres en beslutning:** sig det til Claude ("behold X" eller
+  "X skal fjernes"), som skriver det i
+  `gomember-mcp/kortlaegning/holdtype_beslutninger.json`:
+  `"<activityId>": {"beslutning": "behold" | "fjernes", "dato": "ÅÅÅÅ-MM-DD", "sidst_afholdt": "ÅÅÅÅ-MM-DD" | null, "note": "..."}`.
+  - *behold:* aktiviteten nævnes ikke igen, før den har været brugt (et hold
+    afholdt efter `sidst_afholdt`) og derefter igen står ubrugt i 2 måneder.
+  - *fjernes:* ejeren sletter den eller gør den inaktiv i goMember i hånden.
+    Indtil den er væk fra goMembers aktivitetsliste, mindes der om det.
+- **Hvor ses det:** Holdtyper-fanen, blokken "Hold der ikke er brugt i 2
+  måneder" (med beslutningen, når den er registreret; ellers "Alle hold er i
+  brug."), og ét punkt under Drift → "Kræver opmærksomhed".
+- **Hvornår siges det:** den natlige kørsel skriver kun noget, når der er nyt
+  eller en påmindelse. Til sidst i udskriften, under overskriften
+  "Opmærksomhedspunkter", står én linje pr. punkt:
+  `OPMÆRKSOMHED (ny): ...` første gang, og `OPMÆRKSOMHED (påmindelse): ...`
+  for uløste punkter højst hver 30. dag. Det samme gælder "Ny aktivitet uden
+  holdtype". Aktiviteter, der kun findes i gamle data og ikke længere i
+  goMember, nævnes én gang til orientering. Hvornår hvert punkt sidst er
+  nævnt, gemmes i `gomember-mcp/kortlaegning/opmaerksomhed_tilstand.json`
+  (skrives kun, når hele kørslen lykkes; ret den ikke i hånden).
+
+## 2. Fra 39 aktiviteter til 11 holdtyper
 
 Mappingen kommer fra kortlægningen (`HOLDTYPER.md`, `holdtyper.json` →
 `mapping`) og ændres ikke af prototypen.
@@ -214,6 +256,7 @@ Mappingen kommer fra kortlægningen (`HOLDTYPER.md`, `holdtyper.json` →
 | TONS | 1 / 3 | 1 |
 | MASH | 1 / 2 | 1 |
 | Basis/teknik | 1 / 1 | 1 |
+| Vægtløftning/Barbell | 1 / 1 | 1 (tor. kl. 19, fra december 2026) |
 | Børnehold 5-12 år | 1 / 1 | 1 |
 | Rengøring | 2 / 4 | 2 |
 | Ungeenheden (ekstern) | 1 / 1 | 1 |

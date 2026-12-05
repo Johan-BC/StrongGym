@@ -14,6 +14,15 @@ Trin (alle kald er GET gennem GoMemberClient.get(); se ../CLAUDE.md):
   4. Medlemstal  byg_medlemsstatistik.py (ca. 23 kald: liste, etiketter, udmeldingsdato) -> styring-medlemmer.json
   5. Deltagelse  deltagelse.py med cache (typisk 50-100 kald) -> deltagelse.json
   6. Statistik   byg_statistikdata.py (offline) -> styring-statistik.json
+  7. Opmærksomhed  byg_styringsdata.py igen med den friske deltagelse (hold der ikke er
+                 brugt i 2 måneder, ubrugte.py) og rytmen for opmærksomhedspunkter
+                 (opmaerksomhed_tilstand.json). Ingen kald.
+
+Opmærksomhedspunkter (fx en aktivitet uden holdtype eller et hold, der ikke er
+brugt i 2 måneder) skrives til sidst under en overskrift, hver på én linje:
+  OPMÆRKSOMHED (ny): ...          første gang punktet nævnes
+  OPMÆRKSOMHED (påmindelse): ...  uløst punkt, højst hver 30. dag
+Punkter, der ikke skal nævnes i dag, skrives slet ikke.
 
 Alt bygges i en midlertidig mappe. Først når ALLE trin og kontroller er gået
 igennem, erstattes styring-*.json og mellemfilerne. Fejler noget, røres ingen
@@ -43,6 +52,8 @@ LOFT = 600
 STYRING_FILER = ("styring-data.json", "styring-medlemmer.json", "styring-statistik.json")
 MELLEM_FILER = ("holdtyper.json", "deltagelse.json", "deltagelse_cache.json")
 HOLDPLAN_DATA = ("activity.json", "tag.json", "product.json", "holdplan_meta.json")
+# Beslutninger (læses kun) og tilstand for opmærksomhedspunkter (skrives) - også kun ved fuld succes
+OPMAERK_FILER = ("holdtype_beslutninger.json", "opmaerksomhed_tilstand.json")
 TIDSFELTER = {"snapshot", "hentet", "bygget", "generated"}
 WD = ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag", "Søndag"]
 
@@ -162,7 +173,7 @@ def main(argv=None):
     UD = os.path.join(arbejd, "ud")
     os.makedirs(UD)
     shutil.copytree(os.path.join(HERE, "data"), os.path.join(W, "data"))
-    for f in ("adgang.json",) + MELLEM_FILER:
+    for f in ("adgang.json",) + MELLEM_FILER + OPMAERK_FILER:
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy2(os.path.join(HERE, f), os.path.join(W, f))
     os.environ["KORTLAEG_DIR"] = W
@@ -175,45 +186,59 @@ def main(argv=None):
     import holdplan
     import byg_medlemsstatistik
     import deltagelse
+    import ubrugte
 
     hent = netlag.Hentning(loft=a.loft)
     force = ["--force"] if a.force else []
     res = {}
     noter = []
+    udskrift = []
     trin = "Start"
     try:
-        trin = "1/6 Holdplan"
+        trin = "1/7 Holdplan"
         res["holdplan"] = holdplan.hent_holdplan(hent, os.path.join(W, "data"), idag, nu)
 
-        trin = "2/6 Holdtyper"
+        trin = "2/7 Holdtyper"
         koer_script("analyse_holdtyper.py", "--quiet")
+        # Nævnes som opmærksomhedspunkt (trin 7) med samme rytme som de ubrugte hold
         ukendte = load(os.path.join(W, "holdtyper.json"))["_meta"].get("ukendte_aktiviteter") or []
-        for u in ukendte:
-            noter.append(f"Ny aktivitet uden holdtype: '{u.get('navn') or u['activityId']}' -> vist som "
-                         "'Ukendt (ny aktivitet)'. Placér den i MAPPING i analyse_holdtyper.py.")
 
-        trin = "3/6 Ugeplan"
+        trin = "3/7 Ugeplan"
         koer_script("byg_styringsdata.py", *force)
 
         if hent.anonym:
             noter.append("Intet login sat (GOMEMBER_USERNAME/PASSWORD): medlemstal og statistik er IKKE "
                          "opdateret - de gamle filer er beholdt.")
         else:
-            trin = "4/6 Medlemstal"
+            trin = "4/7 Medlemstal"
             n_foer = hent.n
             res["medlemmer"] = byg_medlemsstatistik.byg(
                 hent, now=dt.datetime.combine(idag, nu.time(), tzinfo=TZ),
                 ud=os.path.join(UD, "styring-medlemmer.json"), force=a.force)
             res["medlemmer"]["http"] = hent.n - n_foer
 
-            trin = "5/6 Deltagelse"
+            trin = "5/7 Deltagelse"
             n_foer = hent.n
             deltagelse.configure(idag, nu, hent=hent, mappe=W)
             res["deltagelse"] = deltagelse.koer()
             res["deltagelse"]["http"] = hent.n - n_foer
 
-            trin = "6/6 Statistik"
+            trin = "6/7 Statistik"
             koer_script("byg_statistikdata.py", *force)
+
+        trin = "7/7 Opmærksomhed"
+        if not hent.anonym:
+            # styring-data.json igen, nu med den friske deltagelse (hold der ikke er brugt i 2 måneder)
+            koer_script("byg_styringsdata.py", *force)
+        sd_ny = load(os.path.join(UD, "styring-data.json"))
+        ub = sd_ny.get("ubrugte_aktiviteter") or {}
+        noter.extend(ub.get("fejl") or [])
+        tilstand_sti = os.path.join(W, ubrugte.TILSTAND_FIL)
+        tilstand = load(tilstand_sti) if os.path.exists(tilstand_sti) else {}
+        udskrift, ny_tilstand = ubrugte.planlaeg(ubrugte.opmaerksomhedspunkter(ub, ukendte), tilstand, idag)
+        with open(tilstand_sti, "w", encoding="utf-8") as f:
+            json.dump(ny_tilstand, f, ensure_ascii=False, indent=1)
+            f.write("\n")
     except (netlag.NetFejl, deltagelse.CapReached, TrinFejl) as e:
         return fejl(trin, maskér(e), hent, arbejd)
     except subprocess.TimeoutExpired:
@@ -229,6 +254,7 @@ def main(argv=None):
     nye_sched = sorted(glob.glob(os.path.join(W, "data", "schedule_*.json")))
     par += [(p, os.path.join(HERE, "data", os.path.basename(p))) for p in nye_sched]
     par += [(os.path.join(W, "data", f), os.path.join(HERE, "data", f)) for f in HOLDPLAN_DATA]
+    par += [(os.path.join(W, f), os.path.join(HERE, f)) for f in OPMAERK_FILER if os.path.exists(os.path.join(W, f))]
     status = [(os.path.relpath(m, REPO), sammenlign(n, m)) for n, m in par]
     for n, m in par:
         erstat(n, m)
@@ -273,6 +299,8 @@ def main(argv=None):
             print(f"  {s:16s} {f}")
     for f in fjernet:
         print(f"  {'fjernet':16s} {f}")
+    for linje in ubrugte.formater(udskrift):
+        print(linje)
     return 0
 
 

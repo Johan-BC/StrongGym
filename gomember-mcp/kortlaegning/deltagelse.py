@@ -67,6 +67,8 @@ def name_to_type(name):
     n = (name or "").lower()
     if "fodbold" in n:
         return "andet"
+    if "vægtløft" in n or "barbell" in n:
+        return "vaegtloeftning"
     if "hyrox" in n:
         return "hyrox"
     if "mash" in n:

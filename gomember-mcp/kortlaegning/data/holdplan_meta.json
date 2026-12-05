@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:18:13",
+ "generated": "2026-12-05T10:42:17",
  "genereret_af": "holdplan.py",
  "mode": "login",
  "requests_made": 7,
@@ -23,7 +23,7 @@
     "from": "2026-12-01T00:00:00",
     "to": "2027-01-01T00:00:00",
     "days": 31,
-    "events": 120
+    "events": 119
    },
    {
     "from": "2027-01-01T00:00:00",
@@ -32,7 +32,7 @@
     "events": 117
    }
   ],
-  "events_total": 365
+  "events_total": 364
  },
  "events_with_named_trainer": 149,
  "activities": 39,

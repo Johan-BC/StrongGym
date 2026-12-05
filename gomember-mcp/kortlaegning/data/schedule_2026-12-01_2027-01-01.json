@@ -1039,7 +1039,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 8,
+    "booked": 9,
     "color": "#9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -1102,7 +1102,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 10,
+    "booked": 9,
     "color": "#9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -1158,62 +1158,6 @@
      "Tag2",
      "Tag2517986616820290849"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516147394819805210",
-    "paymentRules": 0,
-    "attendancePrivacy": 1,
-    "booked": 3,
-    "color": "039be5",
-    "description": "",
-    "isSuperEvent": false,
-    "endTime": "2026-12-05T11:00:00",
-    "entityId": "Activity2516147394819805210-202612051000",
-    "eventId": "202612051000",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxAttendees": 12,
-    "maxGuestsPerMember": 0,
-    "name": "Hyrox",
-    "onlineSignup": true,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     },
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-12-05T10:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-12-05T09:00:00Z",
-    "endTimeUtc": "2026-12-05T10:00:00Z",
-    "registerAttendance": true,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516147394819805210",
-    "createdTs": "2026-08-24T08:48:38.0507387Z",
-    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -1261,7 +1205,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 0,
+    "waitingList": 1,
     "reservations": 0,
     "startTimeUtc": "2026-12-06T07:00:00Z",
     "endTimeUtc": "2026-12-06T08:00:00Z",
@@ -1324,7 +1268,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 0,
+    "waitingList": 2,
     "reservations": 0,
     "startTimeUtc": "2026-12-06T08:00:00Z",
     "endTimeUtc": "2026-12-06T09:30:00Z",
@@ -1986,7 +1930,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 3,
+    "booked": 4,
     "color": "#8bc34a",
     "description": "<p>Træning for de morgen friske</p>",
     "isSuperEvent": false,

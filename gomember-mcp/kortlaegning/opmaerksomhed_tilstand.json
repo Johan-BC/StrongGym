@@ -1,0 +1,65 @@
+{
+ "_forklaring": "Skrives af opdater.py - ret ikke i hånden. Pr. opmærksomhedspunkt: hvornår det første gang blev nævnt (foerst) og sidst nævnt (sidst). Nye punkter nævnes én gang; uløste punkter højst hver 30. dag. Et punkt, der er løst, fjernes herfra.",
+ "punkter": {
+  "forsvundet:Activity2516147395982174455": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "WOD: WOD"
+  },
+  "forsvundet:Activity2516351285377140362": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "Ukendt engangs-aktivitet: POP UP WOD"
+  },
+  "ubrugt:Activity2516450766430710625": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "Rengøring: Rengøring - begrænset træning muligt"
+  },
+  "ubrugt:Activity2516450767014171449": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "Rengøring: Rengøring - Begrænset træning muligt"
+  },
+  "ubrugt:Activity2516464197876025217": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "WOD uden træner: MIKKO - uden træner"
+  },
+  "ubrugt:Activity2516936776804134130": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "WOD: WOD"
+  },
+  "ubrugt:Activity2517147997087724635": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "TONS: Tons"
+  },
+  "ubrugt:Activity2517743036073189885": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "MASH: Mash"
+  },
+  "ubrugt:Activity2517743036997736134": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "TONS: TONS"
+  },
+  "ubrugt:Activity2517743102480462084": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "Lang WOD: WOD (Laaang workout)"
+  },
+  "ubrugt:Activity2517743119206731663": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "WOD: WOD"
+  },
+  "ubrugt:Activity2517989352260288292": {
+   "foerst": "2026-12-05",
+   "sidst": "2026-12-05",
+   "emne": "Test (slet): Test booking"
+  }
+ }
+}

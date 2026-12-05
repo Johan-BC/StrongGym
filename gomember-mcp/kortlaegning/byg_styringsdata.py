@@ -23,6 +23,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import stier  # noqa: E402
+import ubrugte  # noqa: E402
 
 DATA = stier.DATA_DIR
 OUT = os.path.join(stier.STYRING_UD, "styring-data.json")
@@ -301,6 +302,10 @@ if not uge_frem and not FORCE:
     sys.exit("FEJL: holdplanen har 0 hold de næste 7 dage - det ligner en fejl hos goMember eller i "
              "hentningen. Ingen fil skrevet (brug --force for at skrive alligevel).")
 
+# ------------------------------------------------------------------ hold der ikke er brugt i 2 måneder
+# Bruger deltagelse.json fra samme mappe (opdater.py kører dette script igen efter deltagelsen).
+ubrugte_akt = ubrugte.fra_filer(stier.KORTLAEG_DIR, snap_dt.date(), snapshot, NON_TRAINING)
+
 out = {
     "_om": ("Afledt af læsekald mod goMember (kun GET, " + ("med det skrivebeskyttede login" if mode == "login" else "uden login")
             + "). Trænernavne er offentlige; medlemsnumre/-id'er er fjernet. "
@@ -322,6 +327,7 @@ out = {
     "holidays": holidays,
     "scopeUpdate": scope_update,
     "editTargets": edit_targets,
+    "ubrugte_aktiviteter": ubrugte_akt,
 }
 
 with open(OUT, "w", encoding="utf-8") as f:
