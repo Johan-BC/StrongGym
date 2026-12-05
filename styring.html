@@ -26,22 +26,24 @@ h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:0.04
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- kladde-banner (permanent) ---------- */
-.draft-banner{position:sticky;top:0;z-index:50;background:repeating-linear-gradient(135deg,#2a2111 0 14px,#231c0e 14px 28px);border-bottom:2px solid var(--primary);color:var(--fg)}
-.draft-banner .in{max-width:1280px;margin:0 auto;padding:0.5rem 1rem;display:flex;flex-wrap:wrap;gap:0.25rem 1rem;align-items:center;justify-content:space-between}
-.draft-banner strong{font-family:'Bebas Neue',sans-serif;font-size:1.15rem;letter-spacing:0.08em;color:var(--primary2)}
-.draft-banner .meta{font-size:0.8rem;color:#d9d3c7}
 
-header.top{max-width:1280px;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.75rem}
-header.top h1{font-size:clamp(2rem,6vw,2.8rem);color:var(--fg)}
-header.top h1 span{color:var(--primary)}
-header.top p{color:var(--muted);font-size:0.85rem;max-width:40rem}
 
-nav.tabs{max-width:1280px;margin:0.75rem auto 0;padding:0 1rem;display:flex;gap:0.35rem;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid var(--border)}
-nav.tabs button{background:none;border:none;border-bottom:3px solid transparent;padding:0.55rem 0.8rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:var(--muted);white-space:nowrap}
-nav.tabs button[aria-current="page"]{color:var(--primary2);border-bottom-color:var(--primary)}
-nav.tabs button:hover{color:var(--fg)}
-nav.tabs a.navlink{padding:0.55rem 0.8rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:var(--muted);text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
-nav.tabs a.navlink:hover{color:var(--fg)}
+/* === Fælles top (overskrift, log ud og faner). Står ENS i styring.html og bestyrelse/public/bestyrelse/okonomi/index.html - ret begge steder. === */
+.sg-head{max-width:1280px;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.5rem 1rem}
+.sg-head .brand{margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;letter-spacing:0.04em;color:#f0ede8;text-decoration:none}
+.sg-head .brand span{color:#D4A843}
+.sg-head .who{display:flex;gap:0.9rem;align-items:center;min-width:0;padding-bottom:0.4rem;font-family:'DM Sans',system-ui,sans-serif;font-size:0.8rem;font-weight:400;color:#a19c94}
+.sg-head .who span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg-head .who a{color:#f0ede8;text-decoration:none;border:1px solid #333;border-radius:0.4rem;padding:0.3rem 0.8rem;white-space:nowrap}
+.sg-head .who a:hover{border-color:#D4A843;color:#D4A843}
+.sg-bar{position:sticky;top:0;z-index:40;margin-top:0.75rem;background:rgba(17,17,17,0.97);border-bottom:1px solid #2a2a2a}
+.sg-bar nav.tabs{max-width:1280px;margin:0 auto;padding:0 1rem;display:flex;gap:0.35rem;overflow-x:auto;scrollbar-width:thin}
+.sg-bar nav.tabs > *{background:none;border:none;border-bottom:3px solid transparent;border-radius:0;padding:0.55rem 0.8rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;font-weight:400;letter-spacing:0.08em;line-height:1.5;color:#a19c94;white-space:nowrap;text-decoration:none;cursor:pointer}
+.sg-bar nav.tabs > [aria-current="page"]{color:#e8bc55;border-bottom-color:#D4A843}
+.sg-bar nav.tabs > *:hover{color:#f0ede8}
+@media (max-width:520px){.sg-head .who span{display:none}.sg-bar nav.tabs{gap:0 0.1rem}.sg-bar nav.tabs > *{padding:0.5rem 0.45rem;font-size:1rem;letter-spacing:0.05em}}
+@media print{.sg-bar,.sg-head .who{display:none!important}}
+/* === slut på fælles top === */
 .count-pill{display:inline-block;min-width:1.4rem;padding:0 0.35rem;margin-left:0.3rem;border-radius:1rem;background:var(--primary);color:#111;font-family:'DM Sans',sans-serif;font-size:0.75rem;font-weight:500;line-height:1.4rem;text-align:center;letter-spacing:0}
 
 main{max-width:1280px;margin:0 auto;padding:1.25rem 1rem 3rem}
@@ -342,8 +344,6 @@ legend{font-size:0.8rem;color:var(--muted);margin-bottom:0.2rem}
 footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted);font-size:0.8rem;border-top:1px solid var(--border)}
 .loading{padding:3rem 1rem;text-align:center;color:var(--muted)}
 @media (max-width:520px){
-  nav.tabs{flex-wrap:wrap;gap:0 0.1rem;overflow-x:visible}
-  nav.tabs button{padding:0.5rem 0.45rem;font-size:1rem;letter-spacing:0.05em}
   main{padding:1rem 0.75rem 3rem}
   .card{padding:0.8rem}
   .stat .v{font-size:2rem}
@@ -352,7 +352,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
 @media print{
   :root{--bg:#fff;--bg2:#f3f3f3;--card:#fff;--border:#ccc;--border2:#bbb;--fg:#111;--muted:#555;--primary:#9a7420;--primary2:#7a5a12;--gold-wash:rgba(0,0,0,0.04)}
   body{background:#fff}
-  .draft-banner,nav.tabs,footer,header.top p,.noprint,#toast{display:none!important}
+  .noprint,footer,#toast{display:none!important}
   main{padding:0.5rem 0}
   .bar{background:#ddd}
   .nucol .dn span{color:#b91c1c}
@@ -362,20 +362,12 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
 </head>
 <body>
 
-<div class="draft-banner" role="region" aria-label="Status">
-  <div class="in">
-    <strong>Kladde — intet er sendt til goMember</strong>
-    <span class="meta" id="dataStamp">Indlæser data …</span>
-  </div>
-</div>
-
-<header class="top">
-  <div>
-    <h1>Strong Gym <span>i tal</span></h1>
-    <p class="small" id="cfWho" hidden></p>
-  </div>
+<header class="sg-head">
+  <h1 class="brand">Strong Gym <span>i tal</span></h1>
+  <div class="who" id="cfWho" hidden><span id="whoEmail"></span><a href="/cdn-cgi/access/logout">Log ud</a></div>
 </header>
 
+<div class="sg-bar">
 <nav class="tabs" aria-label="Visninger">
   <button type="button" data-view="overblik">Overblik</button>
   <button type="button" data-view="drift">Drift</button>
@@ -386,6 +378,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
   <a class="navlink" id="okoLink" href="okonomi/" hidden>Økonomi</a>
   <button type="button" data-view="rettelser">Rettelser<span class="count-pill" id="draftCount">0</span></button>
 </nav>
+</div>
 
 <main id="main">
   <div class="loading" id="loading">Indlæser holdplan …</div>
@@ -399,6 +392,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
 </main>
 
 <footer>
+  <p id="dataStamp">Indlæser data …</p>
   <p><strong>Adgang:</strong> Holdplan og trænernavne er offentlige (de står også på hjemmesiden). Medlemstallene i <code>styring-medlemmer.json</code> er samlede optællinger uden navne, og klubben har godkendt, at de må være offentlige. Siden må aldrig vise data om enkelte medlemmer; skal den det, kræver det først rigtig adgangskontrol (login).</p>
   <p><strong>Bestyrelse:</strong> Møder, referater og opgaver ligger i sidens database og kan kun læses af dem, siden er delt med som bidragydere. Del aldrig siden med et offentligt link.</p>
   <p>Rettelser gemmes kun lokalt i din browser. Siden sender intet til goMember eller andre steder.</p>
@@ -1765,7 +1759,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
     D.activities.forEach(function (a) { ACTS[a.id] = a; });
     D.events.forEach(function (e) { EVS[e.id] = e; });
     drafts = loadDrafts();
-    $('#dataStamp').textContent = 'Data fra ' + fDayY(SNAP) + ' kl. ' + hm(SNAP) + ' · prototypen regner den dato som “i dag”';
+    $('#dataStamp').textContent = 'Data fra ' + fDayY(SNAP) + ' kl. ' + hm(SNAP) + '. Siden er en kladde: intet sendes til goMember.';
     $('#loading').remove();
     renderMedlemmer();
     renderStatistik();
@@ -2057,7 +2051,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
       var m = {}, o = {};
       (st.moeder || []).forEach(function (x) { m[x.dato] = x; });
       (st.opgaver || []).forEach(function (x) { o[x.id] = x; if (x.opdateretAf) B.names[x.opdateretAf] = navnAfEmail(x.opdateretAf); });
-      B.moeder = m; B.opgaver = o; B.canWrite = !!(st.me && st.me.canWrite); B.me = (st.me && st.me.email) || '';
+      B.moeder = m; B.opgaver = o; B.canWrite = !!(st.me && st.me.canWrite); B.me = (st.me && st.me.email) || ''; var we = $('#whoEmail'); if (we) we.textContent = B.me;
       var dOk = !!(st.me && st.me.rettelser);
       if (dOk !== DRAFTS_OK) { DRAFTS_OK = dOk; applyDraftAccess(); if (D) renderAll(); }
       B.loaded = true; B.note = ''; renderBoard(); renderBestyrelse();
@@ -2069,7 +2063,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
     bindBoard(); renderBoard();
     if (CF) {
       var ol = $('#okoLink'); if (ol) ol.hidden = false;
-      var cw = $('#cfWho'); if (cw) { cw.hidden = false; cw.innerHTML = '<a href="/cdn-cgi/access/logout">Log ud</a>'; }
+      var cw = $('#cfWho'); if (cw) cw.hidden = false;
       B.store = { update: function (id, st) { return cfFetch('/board/opgaver/' + encodeURIComponent(id), { method: 'PATCH', body: { status: st } }).then(cfLoad); } };
       cfLoad();
       setInterval(function () { if (!document.hidden) cfLoad(); }, 60000);

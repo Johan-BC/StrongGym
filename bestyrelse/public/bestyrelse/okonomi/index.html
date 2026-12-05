@@ -24,8 +24,6 @@ html { -webkit-text-size-adjust: 100%; }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-b); font-size: 15px; line-height: 1.5; }
-.topbar { position: sticky; top: 0; z-index: 20; background: rgba(17,17,17,.97); border-bottom: 1px solid var(--line); }
-#who-email { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wrap { max-width: 1280px; margin-inline: auto; padding-block: 24px 64px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; flex-direction: column; gap: 20px; }
@@ -110,23 +108,23 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
 .import { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 6px; background: var(--soft); }
 .fixed-list { display: flex; flex-direction: column; gap: 8px; }
 .fixed-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
-@media (max-width: 520px) { .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } #who-email { display: none; } }
-/* Samme fanebjælke som "Strong Gym i tal" (styring.html), så man kan skifte fane herfra. */
-/* Samme overskrift som på "Strong Gym i tal", så man kan se, at økonomien er en fane af samme side. */
-.sg-head { max-width: 1280px; margin-inline: auto; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px;
-  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 4px max(16px, env(safe-area-inset-left, 0px)); }
-.sg-head .brand { font-family: var(--font-d); font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; letter-spacing: .03em; color: var(--fg); text-decoration: none; }
-.sg-head .brand span { color: var(--accent); }
-.sg-head .who { font-size: .8rem; color: var(--muted); display: flex; gap: 14px; align-items: center; min-width: 0; padding-bottom: 4px; }
-.sg-head .who a { color: var(--muted); text-decoration: none; letter-spacing: .1em; text-transform: uppercase; font-size: .72rem; white-space: nowrap; }
-.sg-head .who a:hover { color: var(--fg); }
-nav.tabs { max-width: 1280px; margin: 0 auto; display: flex; gap: .35rem; overflow-x: auto; scrollbar-width: thin;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-nav.tabs a { padding: .55rem .8rem; font-family: var(--font-d); font-size: 1.1rem; letter-spacing: .08em; color: var(--muted);
-  text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent; }
-nav.tabs a:hover { color: var(--fg); }
-nav.tabs a[aria-current="page"] { color: #e8bc55; border-bottom-color: var(--accent); }
-@media (max-width: 520px) { nav.tabs { gap: 0 .1rem; } nav.tabs a { padding: .5rem .45rem; font-size: 1rem; letter-spacing: .05em; } }
+@media (max-width: 520px) { .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } }
+/* === Fælles top (overskrift, log ud og faner). Står ENS i styring.html og bestyrelse/public/bestyrelse/okonomi/index.html - ret begge steder. === */
+.sg-head{max-width:1280px;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.5rem 1rem}
+.sg-head .brand{margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;letter-spacing:0.04em;color:#f0ede8;text-decoration:none}
+.sg-head .brand span{color:#D4A843}
+.sg-head .who{display:flex;gap:0.9rem;align-items:center;min-width:0;padding-bottom:0.4rem;font-family:'DM Sans',system-ui,sans-serif;font-size:0.8rem;font-weight:400;color:#a19c94}
+.sg-head .who span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg-head .who a{color:#f0ede8;text-decoration:none;border:1px solid #333;border-radius:0.4rem;padding:0.3rem 0.8rem;white-space:nowrap}
+.sg-head .who a:hover{border-color:#D4A843;color:#D4A843}
+.sg-bar{position:sticky;top:0;z-index:40;margin-top:0.75rem;background:rgba(17,17,17,0.97);border-bottom:1px solid #2a2a2a}
+.sg-bar nav.tabs{max-width:1280px;margin:0 auto;padding:0 1rem;display:flex;gap:0.35rem;overflow-x:auto;scrollbar-width:thin}
+.sg-bar nav.tabs > *{background:none;border:none;border-bottom:3px solid transparent;border-radius:0;padding:0.55rem 0.8rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;font-weight:400;letter-spacing:0.08em;line-height:1.5;color:#a19c94;white-space:nowrap;text-decoration:none;cursor:pointer}
+.sg-bar nav.tabs > [aria-current="page"]{color:#e8bc55;border-bottom-color:#D4A843}
+.sg-bar nav.tabs > *:hover{color:#f0ede8}
+@media (max-width:520px){.sg-head .who span{display:none}.sg-bar nav.tabs{gap:0 0.1rem}.sg-bar nav.tabs > *{padding:0.5rem 0.45rem;font-size:1rem;letter-spacing:0.05em}}
+@media print{.sg-bar,.sg-head .who{display:none!important}}
+/* === slut på fælles top === */
 .notice { padding: 16px; border-radius: var(--r); border: 1px solid var(--line); background: var(--panel); }
 </style>
 
@@ -136,7 +134,7 @@ nav.tabs a[aria-current="page"] { color: #e8bc55; border-bottom-color: var(--acc
   <a class="brand" href="../#overblik">Strong Gym <span>i tal</span></a>
   <div class="who"><span id="who-email"></span><a href="/cdn-cgi/access/logout">Log ud</a></div>
 </header>
-<div class="topbar">
+<div class="sg-bar">
 <nav class="tabs" aria-label="Visninger">
   <a href="../#overblik">Overblik</a>
   <a href="../#drift">Drift</a>
@@ -329,7 +327,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const DEFAULTS = { avg_fee: 350, buffer_months: 1, growth: 1, opening_cash: 0, categories: ['El', 'Vand', 'Andet'], fixed: [] };
 const S = { settings: null, months: [], wish: [], db: false, me: null, canWrite: null, range: 12, editWish: null };
 const API = '/bestyrelse/api';
-try { document.querySelector('nav.tabs a[aria-current]').scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) { /* kun pynt */ }
+try { var cur = document.querySelector('.sg-bar nav.tabs > [aria-current]'); if (cur) cur.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) { }
 async function api(method, path, body) {
   let res;
   try {
