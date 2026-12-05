@@ -99,6 +99,15 @@ medlemmer - heller ikke i fejlbeskeder eller under fejlsøgning. Grupper på
 1-2 personer vises som "<3", undtagen udmeldinger pr. måned, som klubben har
 godkendt med præcise antal.
 
+## Sådan virker goMember
+
+`gomember-mcp/kortlaegning/GOMEMBER_SAADAN_VIRKER_DET.md` beskriver ud fra goMembers
+hjælpeside, hvordan hold, etiketter og medlemsstatus oprettes, slettes og gøres
+inaktive - og hvad det betyder for Strong Gym. Læs den, før du foreslår klubben at
+slette eller rydde op i goMember. Vigtigst: sletning af et hold sletter også dets
+tilmeldinger; sletning af en etiket fjernes fra alle medlemmer og sletter
+automatiseringer, der bruger den. Anbefal aflysning/deaktivering frem for sletning.
+
 ## Bestyrelsens side og e-mails
 
 Bestyrelsens side (Strong Gym i tal, møder, referater, økonomi) ligger på Cloudflare bag

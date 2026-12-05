@@ -742,7 +742,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
         }).join('') + '</tbody></table></div>';
     });
     var ub = M.ubrugteEtiketter || [];
-    if (ub.length) h += '<p class="small muted">Etiketter uden aktive medlemmer: ' + esc(ub.join(', ')) + '. Slet dem, der ikke længere bruges, eller giv dem en klar regel.</p>';
+    if (ub.length) h += '<p class="small muted">Etiketter uden aktive medlemmer: ' + esc(ub.join(', ')) + '. Deaktivér dem, der ikke længere bruges (fjern “Aktiv” på etiketten). Slet ikke: sletning kan ikke fortrydes og fjerner også automatiseringer, der bruger etiketten.</p>';
     if (M.udelukket) h += '<p class="small muted" style="margin-top:0.4rem">Ikke talt med: ' + num(M.udelukket.testkonti) + ' testkonti (dummy, demo, prøve eller test i navnet) og læse-kontoen.</p>';
     return h;
   }
@@ -822,7 +822,7 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
         items.push('<li><div class="t">' + (nU ? nU + ' hold er ikke brugt i 2 måneder' : '') + (nU && nF ? ', og ' : '') +
           (nF ? nF + ' hold venter på at blive fjernet i goMember' : '') + '</div>' +
           '<div class="d">' + esc(uniq(aab.map(function (r) { return r.typeNavn; })).join(', ')) + '. ' +
-          (nU ? 'Tag stilling til, om de skal slettes, gøres inaktive i goMember eller beholdes.' : 'Du har besluttet at fjerne dem; det gøres i hånden i goMember.') + '</div>' +
+          (nU ? 'Tag stilling til, om de skal slettes, gøres inaktive i goMember eller beholdes. Bemærk: sletning i goMember fjerner også alle tidligere tilmeldinger og kan ikke fortrydes – slet kun fejloprettelser.' : 'Du har besluttet at fjerne dem; det gøres i hånden i goMember.') + '</div>' +
           '<details id="ubrugte"><summary>Vis de ' + aab.length + ' hold og beslutningerne</summary>' + ubrugteBlock() + '</details></li>');
       }
     }
