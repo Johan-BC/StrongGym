@@ -25,15 +25,8 @@ html { -webkit-text-size-adjust: 100%; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-b); font-size: 15px; line-height: 1.5; }
 .topbar { position: sticky; top: 0; z-index: 20; background: rgba(17,17,17,.97); border-bottom: 1px solid var(--line); }
-.topbar-inner { max-width: 72rem; margin-inline: auto; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.wordmark { font-family: var(--font-d); font-size: 1.35rem; letter-spacing: .08em; color: var(--accent); text-decoration: none; }
-.wordmark span { color: var(--muted); }
-.topbar .who { font-size: .8rem; color: var(--muted); display: flex; gap: 14px; align-items: center; min-width: 0; }
-.topbar .who a { color: var(--muted); text-decoration: none; letter-spacing: .1em; text-transform: uppercase; font-size: .72rem; white-space: nowrap; }
-.topbar .who a:hover { color: var(--fg); }
 #who-email { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.wrap { max-width: 72rem; margin-inline: auto; padding-block: 24px 64px;
+.wrap { max-width: 1280px; margin-inline: auto; padding-block: 24px 64px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; flex-direction: column; gap: 20px; }
 h1, h2, h3 { margin: 0; text-wrap: balance; }
@@ -117,9 +110,17 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
 .import { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 6px; background: var(--soft); }
 .fixed-list { display: flex; flex-direction: column; gap: 8px; }
 .fixed-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
-@media (max-width: 520px) { .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } .topbar .who #who-email, .wordmark span, .topbar .who a.home { display: none; } }
+@media (max-width: 520px) { .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } #who-email { display: none; } }
 /* Samme fanebjælke som "Strong Gym i tal" (styring.html), så man kan skifte fane herfra. */
-nav.tabs { max-width: 72rem; margin: 0 auto; display: flex; gap: .35rem; overflow-x: auto; scrollbar-width: thin;
+/* Samme overskrift som på "Strong Gym i tal", så man kan se, at økonomien er en fane af samme side. */
+.sg-head { max-width: 1280px; margin-inline: auto; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px;
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 4px max(16px, env(safe-area-inset-left, 0px)); }
+.sg-head .brand { font-family: var(--font-d); font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; letter-spacing: .03em; color: var(--fg); text-decoration: none; }
+.sg-head .brand span { color: var(--accent); }
+.sg-head .who { font-size: .8rem; color: var(--muted); display: flex; gap: 14px; align-items: center; min-width: 0; padding-bottom: 4px; }
+.sg-head .who a { color: var(--muted); text-decoration: none; letter-spacing: .1em; text-transform: uppercase; font-size: .72rem; white-space: nowrap; }
+.sg-head .who a:hover { color: var(--fg); }
+nav.tabs { max-width: 1280px; margin: 0 auto; display: flex; gap: .35rem; overflow-x: auto; scrollbar-width: thin;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 nav.tabs a { padding: .55rem .8rem; font-family: var(--font-d); font-size: 1.1rem; letter-spacing: .08em; color: var(--muted);
   text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent; }
@@ -131,10 +132,11 @@ nav.tabs a[aria-current="page"] { color: #e8bc55; border-bottom-color: var(--acc
 
 </head>
 <body>
-<div class="topbar"><div class="topbar-inner">
-  <a class="wordmark" href="../">STRONG GYM <span>· BESTYRELSE</span></a>
+<header class="sg-head">
+  <a class="brand" href="../#overblik">Strong Gym <span>i tal</span></a>
   <div class="who"><span id="who-email"></span><a href="/cdn-cgi/access/logout">Log ud</a></div>
-</div>
+</header>
+<div class="topbar">
 <nav class="tabs" aria-label="Visninger">
   <a href="../#overblik">Overblik</a>
   <a href="../#drift">Drift</a>
