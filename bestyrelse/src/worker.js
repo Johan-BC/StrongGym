@@ -10,6 +10,12 @@
  *      og tjekker e-mailen mod BOARD_EMAILS / VIEW_EMAILS. Så er data også
  *      beskyttet hvis Access-reglen ved en fejl bliver for bred.
  *
+ *   3. Claude (opgavelisten): en Access-servicenøgle, som Johan kan slette i
+ *      Zero Trust. Tokenet har ingen e-mail, men common_name = nøglens
+ *      Client ID, som skal stå i CLAUDE_CLIENT_ID. Nøglen kan KUN læse og
+ *      skrive opgaver under /api/board/opgaver - ikke møder, økonomi,
+ *      tal eller siderne.
+ *
  * Fail closed: mangler ACCESS_TEAM_DOMAIN eller ACCESS_AUD, svarer API'et 500,
  * medmindre DEV_MODE="1" (kun i .dev.vars til lokal udvikling).
  */
@@ -32,6 +38,8 @@ const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
 const ID_RE = /^[A-Za-z0-9_-]{1,64}$/;
 const TASK_RE = /^\d{4}-\d{2}-\d{2}-\d{2,3}$/;
 const TASK_STATUS = ["Åben", "I gang", "Løst", "Bortfaldet"];
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const CLAUDE_EMAIL = "claude (servicenøgle)";
 // De natlige, samlede tal (godkendt til offentliggørelse) hentes fra projektets
 // offentlige repo. Kun data, aldrig kode: siden selv ligger i worker'ens filer.
 const DATA_FILES = new Set(["styring-data.json", "styring-medlemmer.json", "styring-statistik.json"]);
@@ -57,7 +65,8 @@ export default {
     const file = url.pathname.slice(BASE.length + 1);
     if (DATA_FILES.has(file)) {
       try {
-        await identify(request, env);
+        const who = await identify(request, env);
+        if (who.tasksOnly) throw new HttpError(403, "Kun adgang til opgaver");
         return await dataFile(file);
       } catch (err) {
         if (err instanceof HttpError) return json({ error: err.message }, err.status);
@@ -105,6 +114,12 @@ async function identify(request, env) {
     const token = request.headers.get("Cf-Access-Jwt-Assertion");
     if (!token) throw new HttpError(401, "Ikke logget ind");
     const claims = await verifyAccessJwt(token, env.ACCESS_TEAM_DOMAIN, env.ACCESS_AUD);
+    // Claudes servicenøgle: ingen e-mail, kun nøglens Client ID. Mangler
+    // CLAUDE_CLIENT_ID, er der ingen servicenøgle-adgang.
+    if (!claims.email && claims.common_name && env.CLAUDE_CLIENT_ID &&
+        claims.common_name === String(env.CLAUDE_CLIENT_ID).trim()) {
+      return { email: CLAUDE_EMAIL, canWrite: true, tasksOnly: true, economy: false, rettelser: false };
+    }
     email = String(claims.email || "").toLowerCase();
     if (!email) throw new HttpError(403, "Ingen e-mail i login");
   }
@@ -178,6 +193,9 @@ async function handleApi(request, env, url) {
     if (method !== "DELETE" && !(request.headers.get("Content-Type") || "").includes("application/json")) throw new HttpError(415, "Forventede JSON");
   }
 
+  // Servicenøglen må kun læse og skrive opgaver.
+  if (who.tasksOnly && !/^\/board\/opgaver(\/[^/]+)?$/.test(path)) throw new HttpError(403, "Kun adgang til opgaver");
+
   if (path === "/state" && method === "GET") return json(await loadState(env, who));
 
   // Økonomien må kun ændres af dem i ECONOMY_EMAILS; alle i bestyrelsen kan se den.
@@ -187,16 +205,29 @@ async function handleApi(request, env, url) {
   // Bestyrelsens møder og opgaver
   if (path === "/board" && method === "GET") return json(await loadBoard(env, who));
   let t;
+  if (path === "/board/opgaver" && method === "GET") return json({ opgaver: (await loadTasks(env)) });
+  if (path === "/board/opgaver" && method === "POST") {
+    const b = await body(request);
+    const id = String(b.id || "");
+    if (!TASK_RE.test(id)) throw new HttpError(400, "Ugyldigt opgave-id");
+    const doc = cleanTask(b, true);
+    if (doc.moede !== id.slice(0, 10)) throw new HttpError(400, "Mødedato skal passe med opgave-id");
+    const res = await env.DB.prepare("INSERT OR IGNORE INTO tasks (id, data, updated_by, updated_at) VALUES (?, ?, ?, ?)")
+      .bind(id, JSON.stringify(doc), who.email, new Date().toISOString()).run();
+    if (!res.meta || !res.meta.changes) throw new HttpError(409, "Opgaven findes allerede");
+    await audit(env, who.email, "task.add", id, doc);
+    return json({ ok: true, id });
+  }
   if ((t = path.match(/^\/board\/opgaver\/([^/]+)$/)) && method === "PATCH") {
     const id = t[1];
     if (!TASK_RE.test(id)) throw new HttpError(400, "Ugyldigt opgave-id");
     const row = await env.DB.prepare("SELECT data FROM tasks WHERE id = ?").bind(id).first();
     if (!row) throw new HttpError(404, "Opgaven findes ikke");
-    const b = await body(request);
-    if (!TASK_STATUS.includes(b.status)) throw new HttpError(400, "Ugyldig status");
-    const doc = Object.assign(JSON.parse(row.data), { status: b.status });
+    const changes = cleanTask(await body(request), false);
+    if (!Object.keys(changes).length) throw new HttpError(400, "Intet at ændre");
+    const doc = Object.assign(JSON.parse(row.data), changes);
     await upsert(env, "tasks", "id", id, doc, who.email);
-    await audit(env, who.email, "task.status", id, { status: b.status });
+    await audit(env, who.email, Object.keys(changes).length === 1 && changes.status ? "task.status" : "task.update", id, changes);
     return json({ ok: true });
   }
 
@@ -275,6 +306,11 @@ async function loadState(env, who) {
     months: months.results.map((r) => ({ ...JSON.parse(r.data), updatedBy: r.updated_by, updatedAt: r.updated_at })),
     wishlist: wish.results.map((r) => ({ ...JSON.parse(r.data), id: r.id })),
   };
+}
+
+async function loadTasks(env) {
+  const t = await env.DB.prepare("SELECT id, data, updated_by, updated_at FROM tasks ORDER BY id").all();
+  return t.results.map((r) => ({ ...JSON.parse(r.data), id: r.id, opdateretAf: r.updated_by || "", opdateret: r.updated_at || "" }));
 }
 
 async function loadBoard(env, who) {
@@ -376,6 +412,26 @@ function cleanWish(b, create) {
   if (create || "bought" in b) out.bought = b.bought === true;
   if ("boughtAt" in b) out.boughtAt = text(b.boughtAt, 40);
   if (create) out.sample = false;
+  return out;
+}
+
+// Opgave fra referatets handlingsliste. Ved ændring (create=false) tages kun de felter med,
+// der er sendt. Ingen tom ansvarlig/deadline gættes: mangler de, står de tomme.
+function cleanTask(b, create) {
+  const out = {};
+  if (create || "tekst" in b) { out.tekst = text(b.tekst, 500); if (!out.tekst) throw new HttpError(400, "Mangler opgavetekst"); }
+  if (create || "ansvarlig" in b) out.ansvarlig = text(b.ansvarlig, 120) || "";
+  if (create || "deadline" in b) {
+    out.deadline = text(b.deadline, 10) || "";
+    if (out.deadline && !DATE_RE.test(out.deadline)) throw new HttpError(400, "Ugyldig deadline (brug ÅÅÅÅ-MM-DD)");
+  }
+  if (create || "deadlineTekst" in b) out.deadlineTekst = text(b.deadlineTekst, 120) || "";
+  if (create || "punkt" in b) out.punkt = text(b.punkt, 20) || "";
+  if (create || "status" in b) {
+    out.status = create && !b.status ? "Åben" : b.status;
+    if (!TASK_STATUS.includes(out.status)) throw new HttpError(400, "Ugyldig status");
+  }
+  if (create) out.moede = text(b.moede, 10) || "";
   return out;
 }
 

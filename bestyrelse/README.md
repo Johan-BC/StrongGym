@@ -72,6 +72,23 @@ wrangler secret put VIEW_EMAILS      # kan være tom
 Roller sættes som secrets: `ECONOMY_EMAILS` (må ændre økonomien; alle i bestyrelsen kan se
 den) og `RETTELSER_EMAILS` (ser fanen Rettelser). Mangler en liste, har ingen rollen.
 
+### Claudes adgang til opgavelisten
+
+Claude bruger en Access-servicenøgle (ikke et personligt login). Nøglen kan kun læse,
+oprette og rette opgaver under `/bestyrelse/api/board/opgaver` - ikke møder, referater,
+økonomi, tal eller siderne. Ændringer står i `audit` som `claude (servicenøgle)`.
+
+1. Zero Trust > **Access > Service credentials > Service Tokens > Create** - navn fx
+   `Claude opgaver`. Kopiér Client ID og Client Secret (secret vises kun én gang).
+2. Access-appen for bestyrelsessiden > **Policies > Add policy**: Action *Service Auth*,
+   Include *Service Token* = `Claude opgaver`.
+3. `wrangler secret put CLAUDE_CLIENT_ID` (Client ID'et) og `./byg.sh && wrangler deploy`.
+
+Luk adgangen igen ved at slette servicenøglen i Zero Trust eller fjerne secret'en.
+
+Kald: `GET` / `POST /bestyrelse/api/board/opgaver` og `PATCH /bestyrelse/api/board/opgaver/<id>`
+med headerne `CF-Access-Client-Id` og `CF-Access-Client-Secret`.
+
 ### Hvor siden ligger
 
 - **På stronggym.dk/bestyrelse** (anbefalet): kræver at domænet bruger Cloudflare DNS.
