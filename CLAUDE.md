@@ -118,10 +118,15 @@ i `bestyrelse/`). Læg dem ALDRIG i repoet - det er offentligt. Adgang kræver, 
 står tre steder: `board_members`, secret'en `BOARD_EMAILS` og Access-politikken
 "Bestyrelsen" (den sidste kan kun rettes i Cloudflare-dashboardet).
 
-Roller (secrets i worker'en, besluttet af Johan 25. november 2026): `ECONOMY_EMAILS` må
-ændre økonomien (Johan og Trine) - alle andre ser den kun. `RETTELSER_EMAILS` ser fanen
-Rettelser og knapperne, der laver rettelser (kun Johan). Worker'en håndhæver
-økonomireglen; Rettelser er kun kladder i browseren og skjules for andre.
+Roller (besluttet af Johan 25. november 2026): økonomien må kun ændres af Johan og Trine -
+alle andre ser den kun. Fanen Rettelser og knapperne, der laver rettelser, ses kun af Johan.
+Worker'en håndhæver økonomireglen; Rettelser er kun kladder i browseren og skjules for andre.
+
+Fra 7. december 2026 står rollerne i feltet `rolle` i tabellen `board_members`, ikke i
+secrets - ordene `økonomi`, `rettelser` og `kun læsning` i feltet giver rettighederne (se
+`bestyrelse/README.md`). Secrets'ene bruges kun som reserve for e-mails, der endnu ikke står
+i tabellen. Baggrund: listerne lå to steder og var drevet fra hinanden, så andre end Johan
+kunne se fanen Rettelser.
 
 ## Status
 
