@@ -2073,6 +2073,7 @@
    {
     "activityHasPrice": false,
     "activityId": "Activity2517743114820337813",
+    "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
     "booked": 10,
@@ -2087,16 +2088,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2026-12-09T07:15:00Z",
     "name": "WOD Onsdag 0815",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Silja Andersen"
      }
     ],
+    "signUpDeadline": "2026-12-09T08:15:00Z",
     "signupOpen": false,
     "startTime": "2026-12-09T08:15:00",
     "formDefinition": [],
@@ -2110,7 +2115,9 @@
     "reservations": 0,
     "startTimeUtc": "2026-12-09T07:15:00Z",
     "endTimeUtc": "2026-12-09T08:15:00Z",
-    "registerAttendance": true,
+    "meetTimeUtc": "2026-12-09T07:15:00Z",
+    "signUpDeadlineUtc": "2026-12-09T08:15:00Z",
+    "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
     "disableComments": true,
@@ -2120,7 +2127,7 @@
     "isParent": false,
     "sequence": "Activity2517743114820337813",
     "createdTs": "2025-12-17T03:47:14.725538Z",
-    "modifiedTs": "2026-05-04T11:48:05.6906849Z",
+    "modifiedTs": "2026-12-09T08:02:06.3683189Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617667087038"
@@ -2129,9 +2136,10 @@
    {
     "activityHasPrice": false,
     "activityId": "Activity2517682293521157937",
+    "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 8,
+    "booked": 6,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -2172,7 +2180,7 @@
     "endTimeUtc": "2026-12-09T16:00:00Z",
     "meetTimeUtc": "2026-12-09T15:00:00Z",
     "signUpDeadlineUtc": "2026-12-09T16:00:00Z",
-    "registerAttendance": true,
+    "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
     "disableComments": true,
@@ -2182,7 +2190,7 @@
     "isParent": false,
     "sequence": "Activity2517682293521157937",
     "createdTs": "2025-12-17T03:48:33.3574787Z",
-    "modifiedTs": "2026-12-08T10:31:07.5436882Z",
+    "modifiedTs": "2026-12-09T08:02:25.5408905Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617667087038"
@@ -2193,7 +2201,7 @@
     "activityId": "Activity2516277445812201999",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 9,
+    "booked": 10,
     "color": "039be5",
     "description": "<p>HYROX inspireret træning med krævende og udfordrende øvelser som ikke er teknisk svære eller tunge. </p>\n<p>Træningen er 40 min. </p>",
     "isSuperEvent": false,
@@ -2242,58 +2250,6 @@
     "tagsAssigned": [
      "Tag2"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098608171825494",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk: der skal være plads til rengøringen. Man kan godt selvtræne imens💪</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-12-09T21:00:00",
-    "entityId": "Activity2516098608171825494-202612091830",
-    "eventId": "202612091830",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-12-09T18:30:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-12-09T17:30:00Z",
-    "endTimeUtc": "2026-12-09T20:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098608171825494",
-    "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -2305,7 +2261,7 @@
     "activityId": "Activity2516659546312284291",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 11,
+    "booked": 10,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -2475,7 +2431,7 @@
     "activityId": "Activity2516421299835599010",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 6,
+    "booked": 5,
     "color": "ffd54f",
     "description": "<p><strong>Formålet med Basic/teknik holdet er:</strong><br />- Fokus på teknik frem for præstation.<br />- Give en god introduktion til basale løft og teknikker i funktionel fitness<br />- Mulighed for at forfine teknikker og gå mere i dybden med bevægelserne</p>",
     "isSuperEvent": false,
@@ -2569,7 +2525,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 1,
+    "waitingList": 0,
     "reservations": 0,
     "startTimeUtc": "2026-12-10T18:00:00Z",
     "endTimeUtc": "2026-12-10T19:00:00Z",
@@ -2596,7 +2552,7 @@
     "activityId": "Activity2517743106713615054",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 9,
+    "booked": 11,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -2658,7 +2614,7 @@
     "activityId": "Activity2517743105546903012",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 6,
+    "booked": 8,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -2836,7 +2792,7 @@
     "activityId": "Activity2517743104814044562",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 7,
+    "booked": 8,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -2995,7 +2951,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 1,
+    "waitingList": 3,
     "reservations": 0,
     "startTimeUtc": "2026-12-13T07:00:00Z",
     "endTimeUtc": "2026-12-13T08:00:00Z",
@@ -3152,13 +3108,17 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
+    "maxAttendees": 0,
     "maxGuestsPerMember": 0,
-    "name": "Rengøring",
+    "meetTime": "2026-12-13T12:00:00Z",
+    "name": "Rengøring - træning kun muligt i begrænset omfang. ",
     "onlineSignup": false,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Kristina Husum"
      }
     ],
     "signupOpen": false,
@@ -3174,6 +3134,7 @@
     "reservations": 0,
     "startTimeUtc": "2026-12-13T12:00:00Z",
     "endTimeUtc": "2026-12-13T14:30:00Z",
+    "meetTimeUtc": "2026-12-13T12:00:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -3184,7 +3145,7 @@
     "isParent": false,
     "sequence": "Activity2516098606059431091",
     "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
+    "modifiedTs": "2026-12-09T19:48:07.1916532Z",
     "tagsAssigned": []
    }
   ]
@@ -3258,7 +3219,7 @@
     "activityId": "Activity2517743126576154536",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 5,
+    "booked": 7,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -3314,7 +3275,7 @@
     "activityId": "Activity2516363572535700946",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 5,
+    "booked": 6,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -3369,7 +3330,7 @@
     "activityId": "Activity2516363571799491831",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 5,
+    "booked": 6,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -3485,7 +3446,7 @@
     "activityId": "Activity2516088149026514920",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 3,
+    "booked": 4,
     "color": "9ccc65",
     "description": "<p>Dagens WOD</p>",
     "isSuperEvent": false,
@@ -3594,7 +3555,7 @@
     "activityId": "Activity2516233711301680950",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 1,
+    "booked": 2,
     "color": "bdbdbd",
     "description": "<p>Holdet er for folk som ser crossfit som en sport og ikke som en motionsform. Deltagelse kræver at du har et tilpas højt niveau, da der forekommer skills og træningsvolumen er høj. Skaleringer vil kun være muligt i meget begrænset omfang. Det forventes at du kan tage 100% ansvar for egen træning da der ikke er en træner tilrådighed.<br /><br />Ved holdstart har man varmet op, så kun træningsspecifikt opvarmningen foregår i den angivne træningstid.</p>",
     "isSuperEvent": false,
@@ -3769,7 +3730,7 @@
     "activityId": "Activity2517743114820337813",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 2,
+    "booked": 3,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -3980,7 +3941,7 @@
     "isParent": false,
     "sequence": "Activity2516098608171825494",
     "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
+    "modifiedTs": "2026-12-09T19:49:20.2905855Z",
     "tagsAssigned": []
    }
   ]
@@ -4102,7 +4063,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 10,
+    "booked": 13,
     "color": "#9ccc65",
     "description": "<p><strong>2-Personers WOD</strong></p>",
     "isSuperEvent": false,
@@ -4286,7 +4247,7 @@
     "activityId": "Activity2517743106713615054",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 3,
+    "booked": 5,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -4646,7 +4607,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 2,
+    "booked": 4,
     "color": "#9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -4870,7 +4831,7 @@
     "isParent": false,
     "sequence": "Activity2516098606059431091",
     "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
+    "modifiedTs": "2026-12-09T19:48:07.1916532Z",
     "tagsAssigned": []
    }
   ]
@@ -4939,7 +4900,7 @@
     "activityId": "Activity2517743126576154536",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 0,
+    "booked": 1,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -4995,7 +4956,7 @@
     "activityId": "Activity2516363572535700946",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 1,
+    "booked": 2,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -5050,7 +5011,7 @@
     "activityId": "Activity2516363571799491831",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 0,
+    "booked": 1,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -5166,7 +5127,7 @@
     "activityId": "Activity2516088149026514920",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 1,
+    "booked": 4,
     "color": "9ccc65",
     "description": "<p>Dagens WOD</p>",
     "isSuperEvent": false,
@@ -5667,7 +5628,7 @@
     "isParent": false,
     "sequence": "Activity2516098608171825494",
     "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
+    "modifiedTs": "2026-12-09T19:49:20.2905855Z",
     "tagsAssigned": []
    }
   ]
@@ -6231,7 +6192,7 @@
     "isParent": false,
     "sequence": "Activity2516098606059431091",
     "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
+    "modifiedTs": "2026-12-09T19:48:07.1916532Z",
     "tagsAssigned": []
    }
   ]
@@ -6532,7 +6493,7 @@
     "activityId": "Activity2516088149026514920",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 1,
+    "booked": 2,
     "color": "9ccc65",
     "description": "<p>Dagens WOD</p>",
     "isSuperEvent": false,
@@ -7027,7 +6988,7 @@
     "isParent": false,
     "sequence": "Activity2516098608171825494",
     "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
+    "modifiedTs": "2026-12-09T19:49:20.2905855Z",
     "tagsAssigned": []
    }
   ]
