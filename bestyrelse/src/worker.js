@@ -108,6 +108,11 @@ async function identify(request, env) {
     email = String(claims.email || "").toLowerCase();
     if (!email) throw new HttpError(403, "Ingen e-mail i login");
   }
+  // Adgang og roller står i bestyrelsestabellen, så der kun er ét sted at
+  // vedligeholde dem. Listerne nedenfor er reserve - se rollerFraTabel.
+  const fraTabel = await rollerFraTabel(env, email);
+  if (fraTabel) return { email, ...fraTabel };
+
   const writers = emailList(env.BOARD_EMAILS);
   const viewers = emailList(env.VIEW_EMAILS);
   // Ekstra roller (secrets, så e-mails ikke ligger i repoet). Mangler en liste, har ingen rollen.
@@ -118,6 +123,36 @@ async function identify(request, env) {
   if (writers.includes(email)) return { email, canWrite: true, ...roles };
   if (viewers.includes(email)) return { email, canWrite: false, ...roles, economy: false };
   throw new HttpError(403, "Din e-mail har ikke adgang til bestyrelsessiden");
+}
+
+/*
+ * Roller ud fra board_members.rolle - ét sted at vedligeholde dem.
+ * Feltet er fritekst; disse ord i det giver rettigheder (store/små bogstaver
+ * er lige gyldige, og rækkefølgen er ligegyldig):
+ *   "økonomi"     - må rette i økonomien
+ *   "rettelser"   - ser fanen Rettelser
+ *   "kun læsning" - kan se siden, men ikke ændre noget (også "læseadgang", "kun se")
+ * Alt andet i feltet, fx "Formand", betyder ingenting for adgangen.
+ *
+ * Returnerer null, hvis e-mailen ikke står i tabellen, eller hvis databasen
+ * ikke svarer. Så falder identify tilbage til de gamle lister (secrets), og
+ * ingen mister adgang, fordi en e-mail endnu ikke er skrevet ind i tabellen.
+ */
+async function rollerFraTabel(env, email) {
+  let row;
+  try {
+    row = await env.DB.prepare("SELECT rolle FROM board_members WHERE lower(email) = ?").bind(email).first();
+  } catch (e) {
+    return null;
+  }
+  if (!row) return null;
+  const r = String(row.rolle || "").toLowerCase();
+  const kunLaese = /kun læsning|kun laesning|læseadgang|laeseadgang|kun se/.test(r);
+  return {
+    canWrite: !kunLaese,
+    economy: !kunLaese && /økonomi|okonomi/.test(r),
+    rettelser: /rettelser/.test(r),
+  };
 }
 
 let certCache = { at: 0, keys: null, team: null };
@@ -180,7 +215,7 @@ async function handleApi(request, env, url) {
 
   if (path === "/state" && method === "GET") return json(await loadState(env, who));
 
-  // Økonomien må kun ændres af dem i ECONOMY_EMAILS; alle i bestyrelsen kan se den.
+  // Økonomien må kun ændres af dem med økonomi-rollen; alle i bestyrelsen kan se den.
   const economyWrite = method !== "GET" && (path === "/settings" || path === "/sample" || /^\/(months|wishlist)(\/|$)/.test(path));
   if (economyWrite && !who.economy) throw new HttpError(403, "Kun økonomiansvarlige kan ændre økonomien");
 

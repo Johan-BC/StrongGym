@@ -9,7 +9,12 @@
   "forsvundet:Activity2516351285377140362": {
    "foerst": "2026-12-05",
    "sidst": "2026-12-05",
-   "emne": "Ukendt engangs-aktivitet: POP UP WOD"
+   "emne": "Ukendt engangs-aktivitet: WOD"
+  },
+  "forsvundet:Activity2517720330627592446": {
+   "foerst": "2026-12-10",
+   "sidst": "2026-12-10",
+   "emne": "Ukendt (ny aktivitet): Mathias - klient"
   },
   "ubrugt:Activity2516450766430710625": {
    "foerst": "2026-12-05",
@@ -60,6 +65,11 @@
    "foerst": "2026-12-05",
    "sidst": "2026-12-05",
    "emne": "Test (slet): Test booking"
+  },
+  "ukendt:Activity2517720330627592446": {
+   "foerst": "2026-12-08",
+   "sidst": "2026-12-08",
+   "emne": "Uden holdtype: Mathias - klient "
   }
  }
 }

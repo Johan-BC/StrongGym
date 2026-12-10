@@ -1833,7 +1833,8 @@ footer{max-width:1280px;margin:0 auto;padding:1rem 1rem 2.5rem;color:var(--muted
       '<div class="when">' + esc(bLong(n.dato)) + (n.tid ? ' kl. ' + esc(n.tid.replace(':', '.')) : '') + '</div>' +
       '<div class="small muted">' + esc(n.sted || 'Sted ikke fastlagt') + '</div></div>' +
       '<div class="row">' + (VIS_OPGAVER ? '<span class="badge b-warn">' + aab.length + ' åbne opgaver</span>' + (sen.length ? '<span class="badge b-cancel">' + sen.length + ' over frist</span>' : '') : '') +
-      '<button class="btn small" type="button" data-bact="open" data-bm="' + esc(n.dato) + '">Se mødet</button></div></div>';
+      (n.dagsorden ? '' : '<span class="badge b-past">Dagsorden mangler</span>') +
+      '<button class="btn small" type="button" data-bact="open" data-bm="' + esc(n.dato) + '">' + (n.dagsorden ? 'Se dagsordenen' : 'Se mødet') + '</button></div></div>';
   }
 
   function renderBoard() {

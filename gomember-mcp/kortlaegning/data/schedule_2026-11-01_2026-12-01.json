@@ -181,58 +181,6 @@
     "createdTs": "2026-04-03T08:31:37.0926983Z",
     "modifiedTs": "2026-04-03T08:31:37.0926983Z",
     "tagsAssigned": []
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098606059431091",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk at der skal være plads til rengøring. Man kan godt selvtræne </p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-01T15:30:00",
-    "entityId": "Activity2516098606059431091-202611011300",
-    "eventId": "202611011300",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-01T13:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-01T12:00:00Z",
-    "endTimeUtc": "2026-11-01T14:30:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098606059431091",
-    "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -1028,58 +976,6 @@
     "tagsAssigned": [
      "Tag2"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098608171825494",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk: der skal være plads til rengøringen. Man kan godt selvtræne imens💪</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-04T21:00:00",
-    "entityId": "Activity2516098608171825494-202611041830",
-    "eventId": "202611041830",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-04T18:30:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-04T17:30:00Z",
-    "endTimeUtc": "2026-11-04T20:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098608171825494",
-    "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -1774,58 +1670,6 @@
     "sequence": "Activity2516270957033362421",
     "createdTs": "2026-04-03T08:31:37.0926983Z",
     "modifiedTs": "2026-11-06T19:49:20.5105159Z",
-    "tagsAssigned": []
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098606059431091",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk at der skal være plads til rengøring. Man kan godt selvtræne </p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-08T15:30:00",
-    "entityId": "Activity2516098606059431091-202611081300",
-    "eventId": "202611081300",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-08T13:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-08T12:00:00Z",
-    "endTimeUtc": "2026-11-08T14:30:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098606059431091",
-    "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
     "tagsAssigned": []
    }
   ]
@@ -2645,58 +2489,6 @@
     "tagsAssigned": [
      "Tag2"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098608171825494",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk: der skal være plads til rengøringen. Man kan godt selvtræne imens💪</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-11T21:00:00",
-    "entityId": "Activity2516098608171825494-202611111830",
-    "eventId": "202611111830",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-11T18:30:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-11T17:30:00Z",
-    "endTimeUtc": "2026-11-11T20:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098608171825494",
-    "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -3504,58 +3296,6 @@
     "createdTs": "2026-04-03T08:31:37.0926983Z",
     "modifiedTs": "2026-04-03T08:31:37.0926983Z",
     "tagsAssigned": []
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098606059431091",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk at der skal være plads til rengøring. Man kan godt selvtræne </p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-15T15:30:00",
-    "entityId": "Activity2516098606059431091-202611151300",
-    "eventId": "202611151300",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-15T13:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-15T12:00:00Z",
-    "endTimeUtc": "2026-11-15T14:30:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098606059431091",
-    "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -4355,58 +4095,6 @@
     "tagsAssigned": [
      "Tag2"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098608171825494",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk: der skal være plads til rengøringen. Man kan godt selvtræne imens💪</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-18T21:00:00",
-    "entityId": "Activity2516098608171825494-202611181830",
-    "eventId": "202611181830",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-18T18:30:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-18T17:30:00Z",
-    "endTimeUtc": "2026-11-18T20:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098608171825494",
-    "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -5226,58 +4914,6 @@
     "createdTs": "2026-04-03T08:31:37.0926983Z",
     "modifiedTs": "2026-11-20T22:48:07.2777494Z",
     "tagsAssigned": []
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098606059431091",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk at der skal være plads til rengøring. Man kan godt selvtræne </p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-22T15:30:00",
-    "entityId": "Activity2516098606059431091-202611221300",
-    "eventId": "202611221300",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-22T13:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-22T12:00:00Z",
-    "endTimeUtc": "2026-11-22T14:30:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098606059431091",
-    "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -6078,58 +5714,6 @@
     "tagsAssigned": [
      "Tag2"
     ]
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098608171825494",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk: der skal være plads til rengøringen. Man kan godt selvtræne imens💪</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-25T21:00:00",
-    "entityId": "Activity2516098608171825494-202611251830",
-    "eventId": "202611251830",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-25T18:30:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-25T17:30:00Z",
-    "endTimeUtc": "2026-11-25T20:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098608171825494",
-    "createdTs": "2026-10-19T19:59:43.3955697Z",
-    "modifiedTs": "2026-10-19T19:59:43.3955697Z",
-    "tagsAssigned": []
    }
   ]
  },
@@ -6997,58 +6581,6 @@
     "isParent": false,
     "createdTs": "2026-11-28T14:29:06.2463776Z",
     "modifiedTs": "2026-11-28T14:29:06.3088782Z",
-    "tagsAssigned": []
-   },
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2516098606059431091",
-    "paymentRules": 0,
-    "attendancePrivacy": 0,
-    "booked": 0,
-    "color": "f8bbd0",
-    "description": "<p>Husk at der skal være plads til rengøring. Man kan godt selvtræne </p>",
-    "isSuperEvent": false,
-    "endTime": "2026-11-29T15:30:00",
-    "entityId": "Activity2516098606059431091-202611291300",
-    "eventId": "202611291300",
-    "hasPrice": false,
-    "hasWaitingList": false,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "maxGuestsPerMember": 0,
-    "name": "Rengøring",
-    "onlineSignup": false,
-    "price": 0.0,
-    "responsible": [
-     {
-      "displayName": null
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-11-29T13:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-11-29T12:00:00Z",
-    "endTimeUtc": "2026-11-29T14:30:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516098606059431091",
-    "createdTs": "2026-10-19T20:03:14.6037648Z",
-    "modifiedTs": "2026-10-19T20:03:14.6037648Z",
     "tagsAssigned": []
    }
   ]

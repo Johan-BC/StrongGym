@@ -28,8 +28,9 @@ Adgang sker i to lag:
 
 1. **Cloudflare Access** ligger foran `/bestyrelse/*`. Man logger ind med en engangskode
    sendt til sin e-mail - ingen kodeord at administrere.
-2. **Worker'en** verificerer selv Access-tokenet og tjekker e-mailen mod `BOARD_EMAILS`
-   (kan registrere) og `VIEW_EMAILS` (kan kun se). Mangler opsætningen, afviser den alt.
+2. **Worker'en** verificerer selv Access-tokenet og slår e-mailen op i tabellen
+   `board_members`. Står den ikke der, prøves de gamle lister `BOARD_EMAILS` /
+   `VIEW_EMAILS` som reserve. Findes e-mailen ingen af stederne, afvises den.
 
 Hver ændring skrives i tabellen `audit` med e-mail og tidspunkt.
 
@@ -69,8 +70,26 @@ wrangler secret put VIEW_EMAILS      # kan være tom
 Ændres bestyrelsen, opdateres tre steder: Access-policyen "Bestyrelsen" (dashboardet), secret'en
 `BOARD_EMAILS` og tabellen `board_members` (navn, e-mail, rolle - kun i D1, aldrig i repoet).
 
-Roller sættes som secrets: `ECONOMY_EMAILS` (må ændre økonomien; alle i bestyrelsen kan se
-den) og `RETTELSER_EMAILS` (ser fanen Rettelser). Mangler en liste, har ingen rollen.
+### Roller
+
+Adgang og roller står i tabellen `board_members` - ét sted at vedligeholde dem. Feltet
+`rolle` er fritekst, og disse ord i det giver rettigheder (store og små bogstaver er lige
+gyldige, rækkefølgen er ligegyldig):
+
+| Ord i `rolle` | Betyder |
+|---|---|
+| `økonomi` | Må ændre økonomien. Alle i bestyrelsen kan se den. |
+| `rettelser` | Ser fanen Rettelser (kladder i browseren, sendes aldrig til goMember). |
+| `kun læsning` | Kan se siden, men ikke ændre noget. Også `læseadgang` eller `kun se`. |
+
+Alt andet i feltet, fx `Formand`, betyder ingenting for adgangen. Står der ingen af ordene,
+kan man se og skrive, men ikke røre økonomien.
+
+Secrets'ene `BOARD_EMAILS`, `VIEW_EMAILS`, `ECONOMY_EMAILS` og `RETTELSER_EMAILS` bruges kun
+som reserve, hvis e-mailen ikke står i tabellen, eller hvis databasen ikke svarer. De kan
+slettes, når alle i bestyrelsen står i `board_members` - adgangen afhænger så kun af tabellen
+og af Access-politikken. Så længe de findes, kan de give adgang til nogen, der ikke står i
+tabellen; det er med vilje, så ingen bliver låst ude under overgangen.
 
 ### Hvor siden ligger
 
