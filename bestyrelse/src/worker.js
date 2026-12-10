@@ -389,6 +389,7 @@ function cleanMonth(b, month) {
     variable,
     contingent: num(b.contingent, { min: 0 }, "kontingent"),
     kiosk: num(b.kiosk, { min: 0 }, "kioskindtægter"),
+    kiosk_purchases: num(b.kiosk_purchases, { min: 0 }, "kioskindkøb"),
     other_items: otherItems,
     // Samlede tal gemmes stadig, så ældre visninger og beregninger virker.
     other_income: Object.keys(otherItems).length ? sumItems(otherItems) : num(b.other_income, { min: 0 }, "øvrige indtægter"),

@@ -108,7 +108,7 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
 .import { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 6px; background: var(--soft); }
 .fixed-list { display: flex; flex-direction: column; gap: 8px; }
 .fixed-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
-@media (max-width: 520px) { .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } }
+@media (max-width: 520px) { #card-kiosk th:nth-child(5), #kiosk-body td:nth-child(5) { display: none; } .fixed-row { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.3rem; } }
 /* === Fælles top (overskrift, log ud og faner). Står ENS i styring.html og bestyrelse/public/bestyrelse/okonomi/index.html - ret begge steder. === */
 .sg-head{max-width:1280px;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.5rem 1rem}
 .sg-head .brand{margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;letter-spacing:0.04em;color:#f0ede8;text-decoration:none}
@@ -223,6 +223,7 @@ tbody tr.pick { cursor: pointer; } tbody tr.pick:hover td { background: var(--so
         <div class="fields">
           <div class="field"><label for="f-contingent">Kontingent</label><input type="number" id="f-contingent" min="0" step="1" inputmode="numeric"><span class="hint" id="f-contingent-hint">Månedens Nets-udbetalinger fra kontoudtoget</span></div>
           <div class="field"><label for="f-kiosk">Kioskindtægter</label><input type="number" id="f-kiosk" min="0" step="1" inputmode="numeric"><span class="hint">Salg i kiosken/caféen</span></div>
+          <div class="field"><label for="f-kiosk-buy">Kioskindkøb</label><input type="number" id="f-kiosk-buy" min="0" step="1" inputmode="numeric"><span class="hint">Varer købt ind til kiosken. Tæller under Andre udgifter</span></div>
         </div>
         <p class="sub">Diverse indtægter</p>
         <p class="hint small muted" style="margin:0">Fx tilskud, puljer, events og drop-in. Én linje pr. post.</p>
@@ -268,6 +269,22 @@ tbody tr.pick { cursor: pointer; } tbody tr.pick:hover td { background: var(--so
       <p class="muted small" style="flex-basis:100%">Klik på en gruppe for at se posterne.</p>
     </div>
     <div id="bd"></div>
+  </section>
+
+  <section class="card" id="card-kiosk">
+    <div class="card-head"><div><h2>Kiosk</h2><p class="muted small" id="kiosk-note">Salg og indkøb pr. måned</p></div></div>
+    <section class="kpis" id="kiosk-kpis" style="margin-bottom:16px"></section>
+    <div class="chart" id="ch-kiosk"></div>
+    <div class="legend">
+      <span style="--sw: var(--c-var)">Indkøb</span>
+      <span class="ln" style="--sw: var(--c-inc)">Salg</span>
+    </div>
+    <div class="tbl-wrap" style="margin-top:12px">
+      <table>
+        <thead><tr><th>Måned</th><th class="r">Salg</th><th class="r">Indkøb</th><th class="r">Resultat</th><th class="r">Indkøb i % af salg</th></tr></thead>
+        <tbody id="kiosk-body"></tbody>
+      </table>
+    </div>
   </section>
 
   <section class="card" id="card-result">
@@ -445,8 +462,13 @@ const sumFixed = (s, type) => (s.fixed || []).filter((f) => f.type === type).red
 const sumObj = (o) => Object.values(o || {}).reduce((a, v) => a + (Number(v) || 0), 0);
 const hasItems = (o) => !!(o && typeof o === 'object' && Object.keys(o).length);
 const fixedItemsOf = (s, type) => Object.fromEntries((s.fixed || []).filter((f) => f.type === type).map((f) => [f.name, Number(f.amount) || 0]));
+// Kioskindkøb gemmes som eget tal. Ældre måneder har dem som en variabel udgift ("Café-indkøb").
+const KIOSK_BUY_RE = /^(caf[eé]|kiosk)[\s-]*indk[øo]b$/i;
 function calcMonth(m, s) {
-  const variable = m.variable || {};
+  const variable = {};
+  let kioskBuyOld = 0;
+  Object.entries(m.variable || {}).forEach(([k, v]) => { if (m.kiosk_purchases == null && KIOSK_BUY_RE.test(k)) kioskBuyOld += Number(v) || 0; else variable[k] = v; });
+  const kioskBuy = m.kiosk_purchases != null ? Number(m.kiosk_purchases) || 0 : kioskBuyOld;
   const varTotal = sumObj(variable);
   const fk = m.contingent != null ? null : forrigeKont(m.month);
   const contingent = m.contingent != null ? m.contingent : (fk ? fk.contingent : kontForslag());
@@ -459,10 +481,10 @@ function calcMonth(m, s) {
   const other = sumObj(otherItems), equipment = sumObj(equipItems);
   const payroll = m.payroll || 0;
   const income = contingent + fixedInc + kiosk + other;
-  const fixedTotal = payroll + fixedExp, otherExp = varTotal + equipment;
+  const fixedTotal = payroll + fixedExp, otherExp = varTotal + kioskBuy + equipment;
   const expenses = fixedTotal + otherExp;
-  const opsExpenses = payroll + varTotal + fixedExp;
-  return { month: m.month, members: m.members || 0, contingent, contingentActual: m.contingent != null, other, otherItems, kiosk, fixedInc, fixedExp, payroll,
+  const opsExpenses = payroll + varTotal + kioskBuy + fixedExp;
+  return { month: m.month, members: m.members || 0, contingent, contingentActual: m.contingent != null, other, otherItems, kiosk, kioskBuy, fixedInc, fixedExp, payroll,
     fixedItems: hasItems(m.fixed_items) ? m.fixed_items : null, fixedTotal, otherExp, opsExpenses,
     hours: m.hours || null, variable, varTotal, income, expenses, net: income - expenses, netOps: income - opsExpenses, equipment, equipItems,
     sample: !!m.sample, note: m.note || '', updatedBy: m.updatedBy || null, cashIn: m.cash };
@@ -483,7 +505,7 @@ function forecast(hist) {
   const last = hist[hist.length - 1];
   const rec = hist.slice(-3);
   const avg = (f) => rec.reduce((a, r) => a + f(r), 0) / rec.length;
-  const payroll = avg((r) => r.payroll), other = avg((r) => r.other + r.kiosk), varAvg = avg((r) => r.varTotal);
+  const payroll = avg((r) => r.payroll), other = avg((r) => r.other + r.kiosk), varAvg = avg((r) => r.varTotal), kioskBuyAvg = avg((r) => r.kioskBuy);
   const fixedInc = sumFixed(s, 'Indtægt'), fixedExp = sumFixed(s, 'Udgift');
   const byMonth = new Map(hist.map((r) => [r.month, r]));
   const buffer = (Number(s.buffer_months) || 0) * avg((r) => r.opsExpenses);
@@ -495,7 +517,7 @@ function forecast(hist) {
     const v = ly ? ly.varTotal : varAvg;
     const members = Math.max(0, Math.round(last.members + (Number(s.growth) || 0) * i));
     const income = (last.contingent || kontForslag()) + other + fixedInc;
-    const expenses = payroll + v + fixedExp;
+    const expenses = payroll + v + kioskBuyAvg + fixedExp;
     cash += income - expenses;
     rows.push({ month, members, income, expenses, net: income - expenses, cash, buffer, free: cash - buffer, actual: false, varFromLastYear: !!ly });
   }
@@ -692,12 +714,45 @@ function render() {
     : 'Kasse minus buffer de næste 12 måneder, før køb fra ønskelisten';
 
   renderBreakdown(hist);
+  renderKiosk(hist);
   renderHistory(hist);
   renderWish(wp);
   applyWriteGate();
 }
 
 const who = (email) => (email ? String(email).split('@')[0] : '—');
+function renderKiosk(hist) {
+  const rows = hist.filter((r) => r.kiosk || r.kioskBuy);
+  const kp = $('#kiosk-kpis'), body = $('#kiosk-body'); kp.replaceChildren(); body.replaceChildren();
+  const kpi = (label, v, sub, cls) => { const c = el('div', 'card kpi'); c.append(el('span', 'eyebrow', label), el('span', 'v' + (cls ? ' ' + cls : ''), v), el('span', 's', sub || ' ')); kp.appendChild(c); };
+  const pct = (buy, sale) => (sale ? nf.format(Math.round((buy / sale) * 100)) + ' %' : '—');
+  if (!rows.length) {
+    kp.hidden = true;
+    const tr = el('tr'); const td = el('td', 'muted', 'Ingen kioskindtægter eller -indkøb registreret endnu.'); td.colSpan = 5; tr.appendChild(td); body.appendChild(tr);
+  } else {
+    kp.hidden = false;
+    const sale = rows.reduce((a, r) => a + r.kiosk, 0), buy = rows.reduce((a, r) => a + r.kioskBuy, 0), res = sale - buy;
+    const per = rows.length === 1 ? monLong(rows[0].month) : monLong(rows[0].month) + ' – ' + monLong(rows[rows.length - 1].month);
+    kpi('Salg i alt', kr(sale), per);
+    kpi('Indkøb i alt', kr(buy), pct(buy, sale) + ' af salget');
+    kpi('Resultat i alt', signedKr(res), res < 0 ? 'Kiosken har kostet penge' : 'Kiosken har givet overskud', res < 0 ? 'neg' : 'pos');
+    [...rows].reverse().forEach((r) => {
+      const tr = el('tr'); const net = r.kiosk - r.kioskBuy;
+      tr.append(el('td', null, monLong(r.month)), el('td', 'r', nf.format(r.kiosk)), el('td', 'r', nf.format(r.kioskBuy)),
+        el('td', 'r ' + (net < 0 ? 'neg' : 'pos'), signed(net)), el('td', 'r', pct(r.kioskBuy, r.kiosk)));
+      body.appendChild(tr);
+    });
+  }
+  $('#kiosk-note').textContent = 'Salg og indkøb pr. måned. Indkøb kan ligge i en anden måned end salget, fx når der købes ind til lager.';
+  const shown = S.range ? hist.slice(-S.range) : hist;
+  chart($('#ch-kiosk'), {
+    keys: shown.map((r) => r.month), stacked: true, label: 'Kiosk: salg og indkøb pr. måned', emptyText: 'Ingen måneder registreret endnu',
+    series: [{ name: 'Indkøb', color: 'var(--c-var)', values: shown.map((r) => r.kioskBuy) }],
+    line: { color: 'var(--c-inc)', values: shown.map((r) => r.kiosk) },
+    fmtY: kfmt,
+    tip: (i) => { const r = shown[i], net = r.kiosk - r.kioskBuy; return [['Salg', kr(r.kiosk)], ['Indkøb', kr(r.kioskBuy)], ['Resultat', signedKr(net), net < 0 ? 'neg' : 'pos']]; },
+  });
+}
 function renderBreakdown(hist) {
   S.bdOpen = S.bdOpen || new Set();
   const box = $('#bd'), sel = $('#bd-month'); box.replaceChildren();
@@ -728,7 +783,7 @@ function renderBreakdown(hist) {
     const diff = r.fixedExp - sumObj(fi);
     if (Math.round(diff) !== 0) fastUd.push(['Afvigelse fra posterne', signedKr(diff)]);
   } else fastUd.push(['Husleje, forsikring, abonnementer m.m.', r.fixedExp, 'ikke fordelt på poster for denne måned']);
-  const andre = Object.entries(r.variable).map(([n, v]) => [n, v]).concat(Object.entries(r.equipItems).map(([n, v]) => [n, v, 'engangsudgift']));
+  const andre = (r.kioskBuy ? [['Kioskindkøb', r.kioskBuy]] : []).concat(Object.entries(r.variable).map(([n, v]) => [n, v])).concat(Object.entries(r.equipItems).map(([n, v]) => [n, v, 'engangsudgift']));
   const exp = el('div'); const h2 = el('h3'); h2.append(el('span', null, 'Udgifter'), amount(r.expenses)); exp.appendChild(h2);
   exp.append(line('Faste udgifter', r.fixedTotal, fastUd), line('Andre udgifter', r.otherExp, andre));
   const grid = el('div', 'bd'); grid.append(inc, exp); box.appendChild(grid);
@@ -856,12 +911,14 @@ function openEntry(month) {
   setMembersSuggestion(def, ex);
   set('#f-cash', ex && ex.cash); set('#f-payroll', ex && ex.payroll); set('#f-hours', ex && ex.hours);
   set('#f-kiosk', ex && ex.kiosk); set('#f-note', ex && ex.note);
+  const exCalc = ex ? calcMonth(ex, st()) : null;
+  set('#f-kiosk-buy', exCalc ? (ex.kiosk_purchases != null ? ex.kiosk_purchases : (exCalc.kioskBuy || null)) : null);
   buildItems('#f-other-items', ex ? (hasItems(ex.other_items) ? ex.other_items : (ex.other_income ? { 'Øvrige indtægter': ex.other_income } : {})) : {});
   buildItems('#f-equip-items', ex ? (hasItems(ex.equipment_items) ? ex.equipment_items : (ex.equipment ? { 'Engangsudgifter': ex.equipment } : {})) : {});
   const kh = $('#f-contingent-hint');
   setKontSuggestion(def, ex);
   $('#f-file').value = ''; $('#import').hidden = true;
-  buildVarFields(ex && ex.variable);
+  buildVarFields(ex ? exCalc.variable : null);
   $('#entry-delete').hidden = !ex; $('#entry-delete').textContent = 'Slet måned'; delete $('#entry-delete').dataset.armed;
   showErr('#entry-err');
   $('#entry').hidden = false; $('#card-settings').hidden = true;
@@ -905,7 +962,7 @@ $('#entry-form').addEventListener('submit', async (ev) => {
   const members = val('#f-members'), payroll = val('#f-payroll');
   if (members == null || !Number.isInteger(members) || members < 0) return showErr('#entry-err', 'Skriv antal aktive medlemmer som et helt tal.');
   if (payroll == null || Number.isNaN(payroll) || payroll < 0) return showErr('#entry-err', 'Skriv den samlede lønudgift. Skriv 0, hvis der ikke er udbetalt løn.');
-  const opt = ['#f-cash', '#f-hours', '#f-kiosk', '#f-contingent'].map(val);
+  const opt = ['#f-cash', '#f-hours', '#f-kiosk', '#f-contingent', '#f-kiosk-buy'].map(val);
   if (opt.some((v) => Number.isNaN(v))) return showErr('#entry-err', 'Et af felterne indeholder ikke et tal.');
   const oi = collectItems('#f-other-items'), ei = collectItems('#f-equip-items');
   if (oi.bad || ei.bad) return showErr('#entry-err', oi.bad || ei.bad);
@@ -916,7 +973,7 @@ $('#entry-form').addEventListener('submit', async (ev) => {
   const ex = S.months.find((m) => m.month === month);
   const s = st();
   const doc = {
-    month, members, payroll, hours: opt[1], variable, kiosk: opt[2], contingent: opt[3], cash: opt[0],
+    month, members, payroll, hours: opt[1], variable, kiosk: opt[2], kiosk_purchases: opt[4], contingent: opt[3], cash: opt[0],
     other_items: oi.out, other_income: sumObj(oi.out), equipment_items: ei.out, equipment: sumObj(ei.out),
     fixed_items: ex && !ex.sample && ex.fixed_expenses != null ? (hasItems(ex.fixed_items) ? ex.fixed_items : null) : fixedItemsOf(s, 'Udgift'),
     note: $('#f-note').value.trim() || null,
