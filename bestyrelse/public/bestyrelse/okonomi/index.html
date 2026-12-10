@@ -125,6 +125,28 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
 @media (max-width:520px){.sg-head .who span{display:none}.sg-bar nav.tabs{gap:0 0.1rem}.sg-bar nav.tabs > *{padding:0.5rem 0.45rem;font-size:1rem;letter-spacing:0.05em}}
 @media print{.sg-bar,.sg-head .who{display:none!important}}
 /* === slut på fælles top === */
+/* Overblik over indtægter og udgifter: grupper, der kan foldes ud */
+.bd-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.bd-head select { width: auto; }
+.bd { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 12px 32px; }
+.bd h3 { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-d); font-weight: 400; font-size: 1.35rem; letter-spacing: .04em;
+  padding-bottom: 6px; border-bottom: 2px solid var(--line); font-variant-numeric: tabular-nums; }
+.bd-line, .bd summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.bd-line > span:first-child { padding-left: 18px; }
+.bd summary { cursor: pointer; list-style: none; }
+.bd summary::-webkit-details-marker { display: none; }
+.bd summary > span:first-child::before { content: "▸"; display: inline-block; width: 18px; color: var(--muted); transition: transform .15s; }
+.bd details[open] > summary > span:first-child::before { transform: rotate(90deg); }
+.bd summary:hover { color: var(--accent); }
+.bd ul { list-style: none; margin: 0; padding: 4px 0 8px 18px; border-bottom: 1px solid var(--line); }
+.bd li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; font-size: .86rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bd li .tag { font-size: .75rem; margin-left: 6px; color: var(--warn); }
+.bd-sum { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 14px; padding-top: 10px; border-top: 2px solid var(--line); }
+.bd-sum .big { font-family: var(--font-d); font-size: 1.6rem; letter-spacing: .03em; }
+.items { display: flex; flex-direction: column; gap: 8px; }
+.item-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.sub { font-size: .8rem; font-weight: 500; margin: 6px 0 0; }
+tbody tr.pick { cursor: pointer; } tbody tr.pick:hover td { background: var(--soft); } tbody tr.sel td { background: var(--soft); }
 .notice { padding: 16px; border-radius: var(--r); border: 1px solid var(--line); background: var(--panel); }
 </style>
 
@@ -197,18 +219,30 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
       </fieldset>
 
       <fieldset>
-        <legend>Variable udgifter</legend>
-        <div class="fields" id="f-vars"></div>
+        <legend>Indtægter</legend>
+        <div class="fields">
+          <div class="field"><label for="f-contingent">Kontingent</label><input type="number" id="f-contingent" min="0" step="1" inputmode="numeric"><span class="hint" id="f-contingent-hint">Månedens Nets-udbetalinger fra kontoudtoget</span></div>
+          <div class="field"><label for="f-kiosk">Kioskindtægter</label><input type="number" id="f-kiosk" min="0" step="1" inputmode="numeric"><span class="hint">Salg i kiosken/caféen</span></div>
+        </div>
+        <p class="sub">Diverse indtægter</p>
+        <p class="hint small muted" style="margin:0">Fx tilskud, puljer, events og drop-in. Én linje pr. post.</p>
+        <div class="items" id="f-other-items"></div>
+        <div class="row"><button type="button" id="f-other-add">Tilføj indtægt</button></div>
       </fieldset>
 
       <fieldset>
-        <legend>Øvrigt</legend>
-        <div class="fields">
-          <div class="field"><label for="f-other">Øvrige indtægter</label><input type="number" id="f-other" min="0" step="1" inputmode="numeric"><span class="hint">Drop-in, events, salg</span></div>
-          <div class="field"><label for="f-contingent">Kontingentindtægt</label><input type="number" id="f-contingent" min="0" step="1" inputmode="numeric"><span class="hint" id="f-contingent-hint">Månedens Nets-udbetalinger fra kontoudtoget</span></div>
-          <div class="field"><label for="f-equip">Udstyrskøb</label><input type="number" id="f-equip" min="0" step="1" inputmode="numeric"><span class="hint">Tæller i kassen, ikke i driften</span></div>
-          <div class="field"><label for="f-note">Note</label><input type="text" id="f-note" maxlength="200"></div>
-        </div>
+        <legend>Andre udgifter</legend>
+        <p class="sub" style="margin-top:0">Løbende</p>
+        <div class="fields" id="f-vars"></div>
+        <p class="sub">Engangsudgifter</p>
+        <p class="hint small muted" style="margin:0">Fx udstyr, varmepumper og istandsættelse. Trækkes fra kassen og rådighedsbeløbet.</p>
+        <div class="items" id="f-equip-items"></div>
+        <div class="row"><button type="button" id="f-equip-add">Tilføj engangsudgift</button></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Note</legend>
+        <div class="field"><label for="f-note">Note til måneden</label><input type="text" id="f-note" maxlength="300"></div>
       </fieldset>
 
       <p class="err" id="entry-err" hidden></p>
@@ -224,12 +258,21 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
     <div class="card kpi"><span class="eyebrow" id="k-members-l">Aktive medlemmer</span><span class="v" id="k-members">—</span><span class="s" id="k-members-s">&nbsp;</span></div>
     <div class="card kpi"><span class="eyebrow" id="k-net-l">Resultat, seneste måned</span><span class="v" id="k-net">—</span><span class="s" id="k-net-s">&nbsp;</span></div>
     <div class="card kpi"><span class="eyebrow">Kassebeholdning</span><span class="v" id="k-cash">—</span><span class="s" id="k-cash-s">&nbsp;</span></div>
-    <div class="card kpi"><span class="eyebrow">Fri til udstyr</span><span class="v" id="k-free">—</span><span class="s" id="k-free-s">&nbsp;</span></div>
+    <div class="card kpi"><span class="eyebrow">Rådighedsbeløb</span><span class="v" id="k-free">—</span><span class="s" id="k-free-s">&nbsp;</span></div>
+  </section>
+
+  <section class="card" id="card-breakdown">
+    <div class="card-head">
+      <div class="bd-head"><h2>Indtægter og udgifter</h2>
+        <label class="small muted" for="bd-month">Måned</label><select id="bd-month"></select></div>
+      <p class="muted small" style="flex-basis:100%">Klik på en gruppe for at se posterne.</p>
+    </div>
+    <div id="bd"></div>
   </section>
 
   <section class="card" id="card-result">
     <div class="card-head">
-      <div><h2>Indtægter og udgifter pr. måned</h2><p class="muted small">Udgifter stablet efter type, indtægter som linje. Udstyrskøb er ikke med.</p></div>
+      <div><h2>Indtægter og udgifter pr. måned</h2><p class="muted small">Udgifter stablet efter gruppe, indtægter som linje. Engangsudgifter er med under Andre udgifter.</p></div>
       <div class="seg" role="group" aria-label="Periode">
         <button type="button" data-range="12" aria-pressed="true">12 mdr</button>
         <button type="button" data-range="0" aria-pressed="false">Alt</button>
@@ -238,8 +281,8 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
     <div class="chart" id="ch-result"></div>
     <div class="legend">
       <span style="--sw: var(--c-pay)">Løn</span>
-      <span style="--sw: var(--c-var)">Variable udgifter</span>
-      <span style="--sw: var(--c-fix)">Faste udgifter</span>
+      <span style="--sw: var(--c-fix)">Faste poster</span>
+      <span style="--sw: var(--c-var)">Andre udgifter</span>
       <span class="ln" style="--sw: var(--c-inc)">Indtægter</span>
     </div>
   </section>
@@ -250,18 +293,18 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
       <div class="chart" id="ch-members"></div>
     </div>
     <div class="card" id="card-forecast">
-      <div class="card-head"><div><h2>Prognose: fri kasse til udstyr</h2><p class="muted small" id="fc-note">Kasse minus buffer de næste 12 måneder, før køb fra ønskelisten</p></div></div>
+      <div class="card-head"><div><h2>Prognose: rådighedsbeløb</h2><p class="muted small" id="fc-note">Kasse minus buffer de næste 12 måneder, før køb fra ønskelisten</p></div></div>
       <div class="chart" id="ch-forecast"></div>
     </div>
   </section>
 
   <section class="card" id="card-history">
-    <div class="card-head"><div><h2>Månedsoversigt</h2><p class="muted small">Nyeste først. Kasse i grå er beregnet, ikke indtastet.</p></div></div>
+    <div class="card-head"><div><h2>Månedsoversigt</h2><p class="muted small">Nyeste først. Kasse i grå er beregnet, ikke indtastet. Klik på en måned for at se den i overblikket ovenfor.</p></div></div>
     <div class="tbl-wrap">
       <table>
         <thead><tr>
-          <th>Måned</th><th class="r">Medlemmer</th><th class="r">Kontingent</th><th class="r">Øvr. indt.</th><th class="r">Løn</th><th class="r">Kr/time</th>
-          <th class="r">Variable</th><th class="r">Faste</th><th class="r">Resultat</th><th class="r">Kasse</th><th>Registreret af</th><th class="needs-write"></th>
+          <th>Måned</th><th class="r">Medlemmer</th><th class="r">Indtægter</th><th class="r">Faste udgifter</th><th class="r">Andre udgifter</th>
+          <th class="r">Resultat</th><th class="r">Kasse</th><th>Registreret af</th><th class="needs-write"></th>
         </tr></thead>
         <tbody id="hist-body"></tbody>
       </table>
@@ -269,7 +312,7 @@ legend { font-size: .8rem; font-weight: 600; padding: 0 6px; }
   </section>
 
   <section class="card" id="card-wish">
-    <div class="card-head"><div><h2>Ønskeliste til udstyr</h2><p class="muted small">Købes i prioriteret rækkefølge fra den fri kasse. Ønsker der søges fondsmidler til, tæller ikke med.</p></div></div>
+    <div class="card-head"><div><h2>Ønskeliste til udstyr</h2><p class="muted small">Købes i prioriteret rækkefølge fra rådighedsbeløbet. Ønsker der søges fondsmidler til, tæller ikke med.</p></div></div>
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>Prio</th><th>Udstyr</th><th class="r">Pris</th><th class="r">Akkumuleret</th><th>Muligt fra</th><th>Status</th><th class="needs-write"></th></tr></thead>
@@ -399,19 +442,29 @@ const kontTekst = () => (S.kont ? S.kont.dele.map((x) => x.antal + ' × ' + nf.f
 const sumFixed = (s, type) => (s.fixed || []).filter((f) => f.type === type).reduce((a, f) => a + (Number(f.amount) || 0), 0);
 
 /* ---------- beregninger ---------- */
+const sumObj = (o) => Object.values(o || {}).reduce((a, v) => a + (Number(v) || 0), 0);
+const hasItems = (o) => !!(o && typeof o === 'object' && Object.keys(o).length);
+const fixedItemsOf = (s, type) => Object.fromEntries((s.fixed || []).filter((f) => f.type === type).map((f) => [f.name, Number(f.amount) || 0]));
 function calcMonth(m, s) {
   const variable = m.variable || {};
-  const varTotal = Object.values(variable).reduce((a, v) => a + (Number(v) || 0), 0);
+  const varTotal = sumObj(variable);
   const fk = m.contingent != null ? null : forrigeKont(m.month);
   const contingent = m.contingent != null ? m.contingent : (fk ? fk.contingent : kontForslag());
   const fixedInc = m.fixed_income != null ? m.fixed_income : sumFixed(s, 'Indtægt');
   const fixedExp = m.fixed_expenses != null ? m.fixed_expenses : sumFixed(s, 'Udgift');
-  const other = m.other_income || 0;
+  const kiosk = Number(m.kiosk) || 0;
+  // Ældre måneder har kun samlede tal; de vises som én post.
+  const otherItems = hasItems(m.other_items) ? m.other_items : (m.other_income ? { 'Øvrige indtægter': m.other_income } : {});
+  const equipItems = hasItems(m.equipment_items) ? m.equipment_items : (m.equipment ? { 'Engangsudgifter': m.equipment } : {});
+  const other = sumObj(otherItems), equipment = sumObj(equipItems);
   const payroll = m.payroll || 0;
-  const income = contingent + other + fixedInc;
-  const expenses = payroll + varTotal + fixedExp;
-  return { month: m.month, members: m.members || 0, contingent, contingentActual: m.contingent != null, other, fixedInc, fixedExp, payroll,
-    hours: m.hours || null, variable, varTotal, income, expenses, net: income - expenses, equipment: m.equipment || 0,
+  const income = contingent + fixedInc + kiosk + other;
+  const fixedTotal = payroll + fixedExp, otherExp = varTotal + equipment;
+  const expenses = fixedTotal + otherExp;
+  const opsExpenses = payroll + varTotal + fixedExp;
+  return { month: m.month, members: m.members || 0, contingent, contingentActual: m.contingent != null, other, otherItems, kiosk, fixedInc, fixedExp, payroll,
+    fixedItems: hasItems(m.fixed_items) ? m.fixed_items : null, fixedTotal, otherExp, opsExpenses,
+    hours: m.hours || null, variable, varTotal, income, expenses, net: income - expenses, netOps: income - opsExpenses, equipment, equipItems,
     sample: !!m.sample, note: m.note || '', updatedBy: m.updatedBy || null, cashIn: m.cash };
 }
 function history() {
@@ -419,7 +472,7 @@ function history() {
   let cash = Number(s.opening_cash) || 0;
   return S.months.map((m) => {
     const c = calcMonth(m, s);
-    if (c.cashIn != null) { cash = c.cashIn; c.cashEst = false; } else { cash = cash + c.net - c.equipment; c.cashEst = true; }
+    if (c.cashIn != null) { cash = c.cashIn; c.cashEst = false; } else { cash = cash + c.net; c.cashEst = true; }
     c.cash = cash;
     return c;
   });
@@ -430,10 +483,10 @@ function forecast(hist) {
   const last = hist[hist.length - 1];
   const rec = hist.slice(-3);
   const avg = (f) => rec.reduce((a, r) => a + f(r), 0) / rec.length;
-  const payroll = avg((r) => r.payroll), other = avg((r) => r.other), varAvg = avg((r) => r.varTotal);
+  const payroll = avg((r) => r.payroll), other = avg((r) => r.other + r.kiosk), varAvg = avg((r) => r.varTotal);
   const fixedInc = sumFixed(s, 'Indtægt'), fixedExp = sumFixed(s, 'Udgift');
   const byMonth = new Map(hist.map((r) => [r.month, r]));
-  const buffer = (Number(s.buffer_months) || 0) * avg((r) => r.expenses);
+  const buffer = (Number(s.buffer_months) || 0) * avg((r) => r.opsExpenses);
   const rows = [{ month: last.month, members: last.members, income: last.income, expenses: last.expenses, net: last.net, cash: last.cash, buffer, free: last.cash - buffer, actual: true }];
   let cash = last.cash;
   for (let i = 1; i <= 12; i++) {
@@ -567,7 +620,7 @@ function render() {
     setT('#k-members-s', prev ? signed(last.members - prev.members) + ' siden ' + monLong(prev.month) : ' ', prev ? (last.members >= prev.members ? 'pos' : 'neg') : null);
     $('#k-net-l').textContent = 'Resultat, ' + monLong(last.month);
     setT('#k-net', signedKr(last.net), last.net < 0 ? 'neg' : null);
-    setT('#k-net-s', 'Indtægter ' + kr(last.income) + ' · udgifter ' + kr(last.expenses));
+    setT('#k-net-s', 'Indtægter ' + kr(last.income) + ' · udgifter ' + kr(last.expenses) + (last.equipment ? ' (heraf engangs ' + kr(last.equipment) + ')' : ''));
     setT('#k-cash', kr(last.cash));
     setT('#k-cash-s', (last.cashEst ? 'Beregnet' : 'Fra banken') + ', ultimo ' + monLong(last.month));
     setT('#k-free', kr(fc[0].free), fc[0].free < 0 ? 'neg' : null);
@@ -605,12 +658,12 @@ function render() {
     keys, stacked: true, label: 'Indtægter og udgifter pr. måned', emptyText,
     series: [
       { name: 'Løn', color: 'var(--c-pay)', values: shown.map((r) => r.payroll) },
-      { name: 'Variable', color: 'var(--c-var)', values: shown.map((r) => r.varTotal) },
-      { name: 'Faste', color: 'var(--c-fix)', values: shown.map((r) => r.fixedExp) },
+      { name: 'Faste poster', color: 'var(--c-fix)', values: shown.map((r) => r.fixedExp) },
+      { name: 'Andre udgifter', color: 'var(--c-var)', values: shown.map((r) => r.otherExp) },
     ],
     line: { color: 'var(--c-inc)', values: shown.map((r) => r.income) },
     fmtY: kfmt,
-    tip: (i) => { const r = shown[i]; return [['Indtægter', kr(r.income)], ['Løn', kr(r.payroll)], ['Variable', kr(r.varTotal)], ['Faste', kr(r.fixedExp)], ['Resultat', signedKr(r.net), r.net < 0 ? 'neg' : 'pos']]; },
+    tip: (i) => { const r = shown[i]; return [['Indtægter', kr(r.income)], ['Løn', kr(r.payroll)], ['Faste poster', kr(r.fixedExp)], ['Andre udgifter', kr(r.otherExp)], ['Resultat', signedKr(r.net), r.net < 0 ? 'neg' : 'pos']]; },
   });
   chart($('#ch-members'), {
     keys, stacked: false, label: 'Medlemmer pr. måned', emptyText,
@@ -620,7 +673,7 @@ function render() {
     tip: (i) => { const r = shown[i], p = hist[hist.indexOf(r) - 1]; return [['Medlemmer', nf.format(r.members)]].concat(p ? [['Ændring', signed(r.members - p.members), r.members >= p.members ? 'pos' : 'neg']] : []); },
   });
   chart($('#ch-forecast'), {
-    keys: fc.map((r) => r.month), stacked: false, label: 'Prognose for fri kasse', emptyText: 'Prognosen kræver mindst én registreret måned',
+    keys: fc.map((r) => r.month), stacked: false, label: 'Prognose for rådighedsbeløb', emptyText: 'Prognosen kræver mindst én registreret måned',
     series: [{ values: fc.map((r) => r.free) }],
     colorFn: (i, v) => (v < 0 ? 'var(--bad)' : 'var(--accent)'),
     opacityFn: (i) => (i === 0 ? 1 : 0.6),
@@ -628,38 +681,76 @@ function render() {
     fmtY: kfmt,
     tip: (i) => {
       const r = fc[i];
-      const rows = [[r.actual ? 'Faktisk' : 'Prognose', ''], ['Kasse', kr(r.cash)], ['Buffer', kr(r.buffer)], ['Fri til udstyr', kr(r.free), r.free < 0 ? 'neg' : null], ['Medlemmer', nf.format(r.members)]];
+      const rows = [[r.actual ? 'Faktisk' : 'Prognose', ''], ['Kasse', kr(r.cash)], ['Buffer', kr(r.buffer)], ['Rådighedsbeløb', kr(r.free), r.free < 0 ? 'neg' : null], ['Medlemmer', nf.format(r.members)]];
       const un = wp.plan.filter((w) => w.month === r.month && w.status !== 'fond').map((w) => w.item);
       if (un.length) rows.push(['Muligt nu', un.join(', ')]);
       return rows;
     },
   });
   $('#fc-note').textContent = fc.length
-    ? `Kasse minus buffer, ${monLong(fc[0].month)} faktisk og 12 måneder frem. Løn og øvrige indtægter er gns. af de seneste 3 måneder; variable udgifter tager samme måned sidste år, når den findes.`
+    ? `Rådighedsbeløb = kasse minus buffer, ${monLong(fc[0].month)} faktisk og 12 måneder frem. Løn, kiosk og diverse indtægter er gns. af de seneste 3 måneder; variable udgifter tager samme måned sidste år, når den findes.`
     : 'Kasse minus buffer de næste 12 måneder, før køb fra ønskelisten';
 
+  renderBreakdown(hist);
   renderHistory(hist);
   renderWish(wp);
   applyWriteGate();
 }
 
 const who = (email) => (email ? String(email).split('@')[0] : '—');
+function renderBreakdown(hist) {
+  const box = $('#bd'), sel = $('#bd-month'); box.replaceChildren();
+  if (!hist.length) { sel.hidden = true; box.appendChild(el('p', 'muted', S.db ? 'Ingen måneder registreret endnu.' : 'Henter data …')); return; }
+  sel.hidden = false;
+  const cur = hist.some((x) => x.month === S.bdMonth) ? S.bdMonth : hist[hist.length - 1].month;
+  S.bdMonthShown = cur;
+  sel.replaceChildren(...[...hist].reverse().map((x) => { const o = el('option', null, monLong(x.month)); o.value = x.month; o.selected = x.month === cur; return o; }));
+  const r = hist.find((x) => x.month === cur), s = st();
+  const amount = (v) => el('span', null, kr(v));
+  const items = (list) => { const ul = el('ul'); list.forEach(([n, v, tag]) => { const li = el('li'); const a = el('span', null, n); if (tag) a.appendChild(el('span', 'tag', tag)); li.append(a, el('span', null, typeof v === 'string' ? v : kr(v))); ul.appendChild(li); }); return ul; };
+  const line = (name, total, list) => {
+    if (!list || !list.length) { const d = el('div', 'bd-line'); d.append(el('span', null, name), amount(total)); return d; }
+    const det = el('details'); const sum = el('summary'); sum.append(el('span', null, name), amount(total)); det.append(sum, items(list)); return det;
+  };
+  // Indtægter
+  const fastInd = [['Kontingent', r.contingent, r.contingentActual ? '' : 'forslag']];
+  if (r.fixedInc) { const fi = fixedItemsOf(s, 'Indtægt'); const l = Object.entries(fi); if (l.length && sumObj(fi) === r.fixedInc) l.forEach(([n, v]) => fastInd.push([n, v])); else fastInd.push(['Faste indtægtsposter', r.fixedInc]); }
+  const inc = el('div'); const h1 = el('h3'); h1.append(el('span', null, 'Indtægter'), amount(r.income)); inc.appendChild(h1);
+  inc.append(line('Faste indtægter', r.contingent + r.fixedInc, fastInd), line('Kioskindtægter', r.kiosk), line('Diverse', r.other, Object.entries(r.otherItems)));
+  // Udgifter
+  const fastUd = [['Løn (Danløn)', r.payroll, r.hours ? nf.format(Math.round(r.payroll / r.hours)) + ' kr/time' : '']];
+  // Fordelingen pr. post gemmes med måneden. Ældre måneder har kun det samlede beløb.
+  const fi = r.fixedItems || (Math.round(sumObj(fixedItemsOf(s, 'Udgift'))) === Math.round(r.fixedExp) ? fixedItemsOf(s, 'Udgift') : null);
+  if (fi) {
+    Object.entries(fi).forEach(([n, v]) => fastUd.push([n, v]));
+    const diff = r.fixedExp - sumObj(fi);
+    if (Math.round(diff) !== 0) fastUd.push(['Afvigelse fra posterne', signedKr(diff)]);
+  } else fastUd.push(['Husleje, forsikring, abonnementer m.m.', r.fixedExp, 'ikke fordelt på poster for denne måned']);
+  const andre = Object.entries(r.variable).map(([n, v]) => [n, v]).concat(Object.entries(r.equipItems).map(([n, v]) => [n, v, 'engangsudgift']));
+  const exp = el('div'); const h2 = el('h3'); h2.append(el('span', null, 'Udgifter'), amount(r.expenses)); exp.appendChild(h2);
+  exp.append(line('Faste udgifter', r.fixedTotal, fastUd), line('Andre udgifter', r.otherExp, andre));
+  const grid = el('div', 'bd'); grid.append(inc, exp); box.appendChild(grid);
+  const foot = el('div', 'bd-sum');
+  const res = el('div'); res.append(el('span', 'eyebrow', 'Resultat ' + monLong(r.month) + ' '), el('div', 'big ' + (r.net < 0 ? 'neg' : 'pos'), signedKr(r.net)));
+  foot.appendChild(res);
+  if (r.equipment) foot.appendChild(el('p', 'small muted', 'Uden engangsudgifter: ' + signedKr(r.netOps)));
+  box.appendChild(foot);
+  if (r.note) box.appendChild(el('p', 'small muted', 'Note: ' + r.note));
+}
 function renderHistory(hist) {
   const body = $('#hist-body'); body.replaceChildren();
   if (!hist.length) {
-    const tr = el('tr'); const td = el('td', 'muted', 'Ingen måneder registreret endnu.'); td.colSpan = 12; tr.appendChild(td); body.appendChild(tr); return;
+    const tr = el('tr'); const td = el('td', 'muted', 'Ingen måneder registreret endnu.'); td.colSpan = 9; tr.appendChild(td); body.appendChild(tr); return;
   }
   [...hist].reverse().forEach((r) => {
-    const tr = el('tr', r.sample ? 'sample' : null);
+    const tr = el('tr', 'pick' + (r.sample ? ' sample' : '') + (r.month === S.bdMonthShown ? ' sel' : ''));
+    tr.addEventListener('click', (ev) => { if (ev.target.closest('button')) return; S.bdMonth = r.month; render(); $('#card-breakdown').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     const cell = (t, cls) => { const td = el('td', cls, t); tr.appendChild(td); return td; };
     const mtd = cell(monLong(r.month)); if (r.note) mtd.title = r.note;
     cell(nf.format(r.members), 'r');
-    cell(nf.format(r.contingent), 'r' + (r.contingentActual ? '' : ' est'));
-    cell(nf.format(r.other), 'r');
-    cell(nf.format(r.payroll), 'r');
-    cell(r.hours ? nf.format(r.payroll / r.hours) : '—', 'r');
-    cell(nf.format(r.varTotal), 'r');
-    cell(nf.format(r.fixedExp), 'r');
+    cell(nf.format(r.income), 'r' + (r.contingentActual ? '' : ' est'));
+    cell(nf.format(r.fixedTotal), 'r');
+    cell(nf.format(r.otherExp), 'r');
     cell(signed(r.net), 'r ' + (r.net < 0 ? 'neg' : 'pos'));
     cell(nf.format(r.cash), 'r' + (r.cashEst ? ' est' : ''));
     const wtd = cell(r.sample ? 'Eksempel' : who(r.updatedBy), 'muted'); if (r.updatedBy && !r.sample) wtd.title = r.updatedBy;
@@ -730,6 +821,30 @@ function buildVarFields(existing) {
     f.append(lab, inp); box.appendChild(f);
   });
 }
+function buildItems(boxId, obj) {
+  const box = $(boxId); box.replaceChildren();
+  Object.entries(obj || {}).forEach(([n, v]) => addItemRow(boxId, n, v));
+}
+function addItemRow(boxId, name, amount) {
+  const row = el('div', 'item-row');
+  const n = el('input'); n.type = 'text'; n.maxLength = 60; n.placeholder = 'Post'; n.setAttribute('aria-label', 'Post'); n.value = name || '';
+  const a = el('input'); a.type = 'number'; a.min = '0'; a.step = '1'; a.inputMode = 'numeric'; a.placeholder = 'kr'; a.setAttribute('aria-label', 'Beløb'); if (amount != null) a.value = amount;
+  const x = el('button', 'link danger', 'Fjern'); x.type = 'button'; x.addEventListener('click', () => row.remove());
+  row.append(n, a, x); $(boxId).appendChild(row); return n;
+}
+function collectItems(boxId) {
+  const out = {}; let bad = null;
+  $(boxId).querySelectorAll('.item-row').forEach((r) => {
+    const [n, a] = r.querySelectorAll('input'); const name = n.value.trim(), v = a.value.trim();
+    if (!name && !v) return;
+    const num = Number(v);
+    if (!name) bad = 'Giv hver post et navn.'; else if (v === '' || !Number.isFinite(num) || num < 0) bad = 'Beløbet for “' + name + '” skal være et tal på 0 eller derover.';
+    else out[name] = (out[name] || 0) + num;
+  });
+  return { out, bad };
+}
+$('#f-other-add').addEventListener('click', () => addItemRow('#f-other-items').focus());
+$('#f-equip-add').addEventListener('click', () => addItemRow('#f-equip-items').focus());
 function openEntry(month) {
   const ex = month ? S.months.find((m) => m.month === month) : null;
   const def = month || (() => { const now = new Date(); return new Date(Date.UTC(now.getFullYear(), now.getMonth() - 1, 1)).toISOString().slice(0, 7); })();
@@ -738,7 +853,9 @@ function openEntry(month) {
   const set = (id, v) => { $(id).value = v == null ? '' : v; };
   setMembersSuggestion(def, ex);
   set('#f-cash', ex && ex.cash); set('#f-payroll', ex && ex.payroll); set('#f-hours', ex && ex.hours);
-  set('#f-other', ex && ex.other_income); set('#f-equip', ex && ex.equipment); set('#f-note', ex && ex.note);
+  set('#f-kiosk', ex && ex.kiosk); set('#f-note', ex && ex.note);
+  buildItems('#f-other-items', ex ? (hasItems(ex.other_items) ? ex.other_items : (ex.other_income ? { 'Øvrige indtægter': ex.other_income } : {})) : {});
+  buildItems('#f-equip-items', ex ? (hasItems(ex.equipment_items) ? ex.equipment_items : (ex.equipment ? { 'Engangsudgifter': ex.equipment } : {})) : {});
   const kh = $('#f-contingent-hint');
   setKontSuggestion(def, ex);
   $('#f-file').value = ''; $('#import').hidden = true;
@@ -786,8 +903,10 @@ $('#entry-form').addEventListener('submit', async (ev) => {
   const members = val('#f-members'), payroll = val('#f-payroll');
   if (members == null || !Number.isInteger(members) || members < 0) return showErr('#entry-err', 'Skriv antal aktive medlemmer som et helt tal.');
   if (payroll == null || Number.isNaN(payroll) || payroll < 0) return showErr('#entry-err', 'Skriv den samlede lønudgift. Skriv 0, hvis der ikke er udbetalt løn.');
-  const opt = ['#f-cash', '#f-hours', '#f-other', '#f-contingent', '#f-equip'].map(val);
+  const opt = ['#f-cash', '#f-hours', '#f-kiosk', '#f-contingent'].map(val);
   if (opt.some((v) => Number.isNaN(v))) return showErr('#entry-err', 'Et af felterne indeholder ikke et tal.');
+  const oi = collectItems('#f-other-items'), ei = collectItems('#f-equip-items');
+  if (oi.bad || ei.bad) return showErr('#entry-err', oi.bad || ei.bad);
   const variable = {};
   let bad = false;
   document.querySelectorAll('#f-vars input').forEach((i) => { const v = i.value.trim(); if (v === '') return; const n = Number(v); if (!Number.isFinite(n) || n < 0) bad = true; else variable[i.dataset.cat] = n; });
@@ -795,7 +914,9 @@ $('#entry-form').addEventListener('submit', async (ev) => {
   const ex = S.months.find((m) => m.month === month);
   const s = st();
   const doc = {
-    month, members, payroll, hours: opt[1], variable, other_income: opt[2], contingent: opt[3], equipment: opt[4], cash: opt[0],
+    month, members, payroll, hours: opt[1], variable, kiosk: opt[2], contingent: opt[3], cash: opt[0],
+    other_items: oi.out, other_income: sumObj(oi.out), equipment_items: ei.out, equipment: sumObj(ei.out),
+    fixed_items: ex && !ex.sample && ex.fixed_expenses != null ? (hasItems(ex.fixed_items) ? ex.fixed_items : null) : fixedItemsOf(s, 'Udgift'),
     note: $('#f-note').value.trim() || null,
     fixed_income: ex && ex.fixed_income != null && !ex.sample ? ex.fixed_income : sumFixed(s, 'Indtægt'),
     fixed_expenses: ex && ex.fixed_expenses != null && !ex.sample ? ex.fixed_expenses : sumFixed(s, 'Udgift'),
@@ -966,6 +1087,7 @@ $('#btn-clear-sample').addEventListener('click', (ev) => confirmBtn(ev.currentTa
 }));
 
 /* ---------- periode ---------- */
+$('#bd-month').addEventListener('change', (ev) => { S.bdMonth = ev.target.value; render(); });
 document.querySelectorAll('[data-range]').forEach((b) => b.addEventListener('click', () => {
   S.range = Number(b.dataset.range);
   document.querySelectorAll('[data-range]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));

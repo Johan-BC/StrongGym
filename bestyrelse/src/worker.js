@@ -322,6 +322,19 @@ const num = (v, { min = -1e9, max = 1e9, int = false, optional = true } = {}, la
 };
 const text = (v, max) => (v == null ? null : String(v).slice(0, max).trim() || null);
 
+function cleanItems(o, label) {
+  const out = {};
+  if (o && typeof o === "object" && !Array.isArray(o)) {
+    for (const [k, v] of Object.entries(o).slice(0, 30)) {
+      const name = String(k).slice(0, 60).trim();
+      const n = num(v, { min: 0 }, label + " " + name);
+      if (name && n != null) out[name] = n;
+    }
+  }
+  return out;
+}
+const sumItems = (o) => Object.values(o).reduce((a, v) => a + v, 0);
+
 function cleanMonth(b, month) {
   const variable = {};
   if (b.variable && typeof b.variable === "object") {
@@ -331,17 +344,24 @@ function cleanMonth(b, month) {
       if (name && n != null) variable[name] = n;
     }
   }
+  const otherItems = cleanItems(b.other_items, "indtægt");
+  const equipItems = cleanItems(b.equipment_items, "engangsudgift");
   return {
     month,
     members: num(b.members, { min: 0, max: 100000, int: true, optional: false }, "antal medlemmer"),
     payroll: num(b.payroll, { min: 0, optional: false }, "lønudgift"),
     hours: num(b.hours, { min: 0, max: 10000 }, "antal timer"),
     variable,
-    other_income: num(b.other_income, { min: 0 }, "øvrige indtægter"),
     contingent: num(b.contingent, { min: 0 }, "kontingent"),
-    equipment: num(b.equipment, { min: 0 }, "udstyrskøb"),
+    kiosk: num(b.kiosk, { min: 0 }, "kioskindtægter"),
+    other_items: otherItems,
+    // Samlede tal gemmes stadig, så ældre visninger og beregninger virker.
+    other_income: Object.keys(otherItems).length ? sumItems(otherItems) : num(b.other_income, { min: 0 }, "øvrige indtægter"),
+    equipment_items: equipItems,
+    equipment: Object.keys(equipItems).length ? sumItems(equipItems) : num(b.equipment, { min: 0 }, "engangsudgifter"),
+    fixed_items: b.fixed_items ? cleanItems(b.fixed_items, "fast udgift") : null,
     cash: num(b.cash, {}, "kassebeholdning"),
-    note: text(b.note, 200),
+    note: text(b.note, 300),
     fixed_income: num(b.fixed_income, { min: 0 }, "faste indtægter"),
     fixed_expenses: num(b.fixed_expenses, { min: 0 }, "faste udgifter"),
     sample: false,
