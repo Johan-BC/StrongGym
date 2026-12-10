@@ -699,6 +699,7 @@ function render() {
 
 const who = (email) => (email ? String(email).split('@')[0] : '—');
 function renderBreakdown(hist) {
+  S.bdOpen = S.bdOpen || new Set();
   const box = $('#bd'), sel = $('#bd-month'); box.replaceChildren();
   if (!hist.length) { sel.hidden = true; box.appendChild(el('p', 'muted', S.db ? 'Ingen måneder registreret endnu.' : 'Henter data …')); return; }
   sel.hidden = false;
@@ -710,7 +711,8 @@ function renderBreakdown(hist) {
   const items = (list) => { const ul = el('ul'); list.forEach(([n, v, tag]) => { const li = el('li'); const a = el('span', null, n); if (tag) a.appendChild(el('span', 'tag', tag)); li.append(a, el('span', null, typeof v === 'string' ? v : kr(v))); ul.appendChild(li); }); return ul; };
   const line = (name, total, list) => {
     if (!list || !list.length) { const d = el('div', 'bd-line'); d.append(el('span', null, name), amount(total)); return d; }
-    const det = el('details'); const sum = el('summary'); sum.append(el('span', null, name), amount(total)); det.append(sum, items(list)); return det;
+    const det = el('details'); det.open = S.bdOpen.has(name); det.addEventListener('toggle', () => { if (det.open) S.bdOpen.add(name); else S.bdOpen.delete(name); });
+    const sum = el('summary'); sum.append(el('span', null, name), amount(total)); det.append(sum, items(list)); return det;
   };
   // Indtægter
   const fastInd = [['Kontingent', r.contingent, r.contingentActual ? '' : 'forslag']];
@@ -1093,7 +1095,7 @@ document.querySelectorAll('[data-range]').forEach((b) => b.addEventListener('cli
   document.querySelectorAll('[data-range]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   render();
 }));
-let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(render, 120); }).observe(document.querySelector('.wrap'));
+let rt, lastWidth = 0; new ResizeObserver((en) => { const w = Math.round(en[0].contentRect.width); if (w === lastWidth) return; lastWidth = w; clearTimeout(rt); rt = setTimeout(render, 120); }).observe(document.querySelector('.wrap'));
 
 /* ---------- opstart ---------- */
 render();
