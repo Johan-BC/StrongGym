@@ -1,73 +1,5 @@
 [
  {
-  "date": "2027-01-01T00:00:00Z",
-  "slots": [
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2517743106713615054",
-    "attendanceMessage": "",
-    "paymentRules": 0,
-    "attendancePrivacy": 1,
-    "booked": 0,
-    "color": "9ccc65",
-    "description": "GODT NYTÅR! \nFørste WODi det nye år, fpr de morgenfriske",
-    "isSuperEvent": false,
-    "endTime": "2027-01-01T10:00:00",
-    "entityId": "Activity2517743106713615054-202701010815",
-    "eventId": "202701010815",
-    "hasPrice": false,
-    "hasWaitingList": true,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "locationName": "",
-    "maxAttendees": 12,
-    "maxGuestsPerMember": 0,
-    "meetTime": "2027-01-01T07:15:00Z",
-    "name": "Dagen derpå WOD",
-    "onlineSignup": true,
-    "price": 0.0,
-    "rules": "",
-    "responsible": [
-     {
-      "displayName": "Thomas Ronne"
-     }
-    ],
-    "signUpDeadline": "2027-01-01T08:00:00Z",
-    "signupOpen": false,
-    "startTime": "2027-01-01T09:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2027-01-01T08:00:00Z",
-    "endTimeUtc": "2027-01-01T09:00:00Z",
-    "meetTimeUtc": "2027-01-01T07:15:00Z",
-    "signUpDeadlineUtc": "2027-01-01T08:00:00Z",
-    "registerAttendance": false,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2517743106713615054",
-    "createdTs": "2026-11-03T11:48:39.5982754Z",
-    "modifiedTs": "2026-11-27T08:05:18.1907809Z",
-    "tagsAssigned": [
-     "Tag2",
-     "Tag2517986616979897335"
-    ]
-   }
-  ]
- },
- {
   "date": "2027-01-02T00:00:00Z",
   "slots": [
    {
@@ -235,8 +167,10 @@
     "isParent": false,
     "sequence": "Activity2516147394819805210",
     "createdTs": "2026-08-24T08:48:38.0507387Z",
-    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:37.7402549Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    }
   ]
  },
@@ -304,7 +238,7 @@
     "activityId": "Activity2516140240740267054",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 0,
+    "booked": 1,
     "color": "66bb6a",
     "description": "<p>Den lange søndags WOD </p>\n<p>selve workout er 60 min. </p>",
     "isSuperEvent": false,
@@ -407,8 +341,10 @@
     "isParent": false,
     "sequence": "Activity2516270957033362421",
     "createdTs": "2026-04-03T08:31:37.0926983Z",
-    "modifiedTs": "2026-04-03T08:31:37.0926983Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:24.3551257Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    },
    {
     "activityHasPrice": false,
@@ -584,7 +520,7 @@
     "activityId": "Activity2516363572535700946",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 0,
+    "booked": 1,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -1883,8 +1819,10 @@
     "isParent": false,
     "sequence": "Activity2516147394819805210",
     "createdTs": "2026-08-24T08:48:38.0507387Z",
-    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:37.7402549Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    }
   ]
  },
@@ -2055,8 +1993,10 @@
     "isParent": false,
     "sequence": "Activity2516270957033362421",
     "createdTs": "2026-04-03T08:31:37.0926983Z",
-    "modifiedTs": "2026-04-03T08:31:37.0926983Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:24.3551257Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    },
    {
     "activityHasPrice": false,
@@ -3531,8 +3471,10 @@
     "isParent": false,
     "sequence": "Activity2516147394819805210",
     "createdTs": "2026-08-24T08:48:38.0507387Z",
-    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:37.7402549Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    }
   ]
  },
@@ -3703,8 +3645,10 @@
     "isParent": false,
     "sequence": "Activity2516270957033362421",
     "createdTs": "2026-04-03T08:31:37.0926983Z",
-    "modifiedTs": "2026-04-03T08:31:37.0926983Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:24.3551257Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    },
    {
     "activityHasPrice": false,
@@ -5179,8 +5123,10 @@
     "isParent": false,
     "sequence": "Activity2516147394819805210",
     "createdTs": "2026-08-24T08:48:38.0507387Z",
-    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:37.7402549Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    }
   ]
  },
@@ -5351,8 +5297,10 @@
     "isParent": false,
     "sequence": "Activity2516270957033362421",
     "createdTs": "2026-04-03T08:31:37.0926983Z",
-    "modifiedTs": "2026-04-03T08:31:37.0926983Z",
-    "tagsAssigned": []
+    "modifiedTs": "2026-12-11T00:02:24.3551257Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
    },
    {
     "activityHasPrice": false,
@@ -6653,6 +6601,181 @@
     "sequence": "Activity2516244060202738431",
     "createdTs": "2026-05-04T11:39:40.1609705Z",
     "modifiedTs": "2026-05-07T17:06:40.3152218Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30T00:00:00Z",
+  "slots": [
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517743105127783782",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-01-30T09:00:00",
+    "entityId": "Activity2517743105127783782-202701300800",
+    "eventId": "202701300800",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Lørdag 0800",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-01-30T08:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-01-30T07:00:00Z",
+    "endTimeUtc": "2027-01-30T08:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517743105127783782",
+    "createdTs": "2026-11-03T11:48:57.074122Z",
+    "modifiedTs": "2026-11-03T11:48:57.074122Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986616820290849"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517743104814044562",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-01-30T10:00:00",
+    "entityId": "Activity2517743104814044562-202701300900",
+    "eventId": "202701300900",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Lørdag 0900",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-01-30T09:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-01-30T08:00:00Z",
+    "endTimeUtc": "2027-01-30T09:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517743104814044562",
+    "createdTs": "2026-11-03T11:49:14.3724804Z",
+    "modifiedTs": "2026-11-03T11:49:14.3724804Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986616820290849"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516147394819805210",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "039be5",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-01-30T11:00:00",
+    "entityId": "Activity2516147394819805210-202701301000",
+    "eventId": "202701301000",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "Hyrox",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     },
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-01-30T10:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-01-30T09:00:00Z",
+    "endTimeUtc": "2027-01-30T10:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516147394819805210",
+    "createdTs": "2026-08-24T08:48:38.0507387Z",
+    "modifiedTs": "2026-12-11T00:02:37.7402549Z",
     "tagsAssigned": [
      "Tag2"
     ]

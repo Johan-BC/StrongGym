@@ -784,5 +784,232 @@
     "tagsAssigned": []
    }
   ]
+ },
+ {
+  "date": "2027-02-04T00:00:00Z",
+  "slots": [
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516659546312284291",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-04T09:15:00",
+    "entityId": "Activity2516659546312284291-202702040815",
+    "eventId": "202702040815",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Torsdag 0815",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-04T08:15:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-04T07:15:00Z",
+    "endTimeUtc": "2027-02-04T08:15:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516659546312284291",
+    "createdTs": "2026-10-20T17:01:12.3331036Z",
+    "modifiedTs": "2026-10-20T17:01:12.3331036Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986617553880483"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517489994278558056",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-04T17:30:00",
+    "entityId": "Activity2517489994278558056-202702041630",
+    "eventId": "202702041630",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Torsdag 1630",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-04T16:30:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-04T15:30:00Z",
+    "endTimeUtc": "2027-02-04T16:30:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517489994278558056",
+    "createdTs": "2026-11-03T11:51:25.7376057Z",
+    "modifiedTs": "2026-11-03T11:51:25.7376057Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986617553880483"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516421299835599010",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "ffd54f",
+    "description": "<p><strong>Formålet med Basic/teknik holdet er:</strong><br />- Fokus på teknik frem for præstation.<br />- Give en god introduktion til basale løft og teknikker i funktionel fitness<br />- Mulighed for at forfine teknikker og gå mere i dybden med bevægelserne</p>",
+    "isSuperEvent": false,
+    "endTime": "2027-02-04T19:00:00",
+    "entityId": "Activity2516421299835599010-202702041800",
+    "eventId": "202702041800",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 8,
+    "maxGuestsPerMember": 0,
+    "name": "Basis/teknik hold",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-04T18:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-04T17:00:00Z",
+    "endTimeUtc": "2027-02-04T18:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": false,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516421299835599010",
+    "createdTs": "2026-11-03T11:47:11.8209776Z",
+    "modifiedTs": "2026-11-03T11:47:11.8209776Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517253147042177325",
+     "Tag2517869245434174618"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516066068117787031",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "8d6e63",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-04T20:00:00",
+    "entityId": "Activity2516066068117787031-202702041900",
+    "eventId": "202702041900",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "Vægtløftning/Barbell hold",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-04T19:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-04T18:00:00Z",
+    "endTimeUtc": "2027-02-04T19:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516066068117787031",
+    "createdTs": "2026-11-26T11:53:08.2994265Z",
+    "modifiedTs": "2026-11-26T11:53:08.3150484Z",
+    "tagsAssigned": []
+   }
+  ]
  }
 ]
