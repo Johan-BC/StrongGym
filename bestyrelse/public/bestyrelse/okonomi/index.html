@@ -652,7 +652,7 @@ function render() {
     setT('#k-left', signedKr(last.afterFixed), last.afterFixed < 0 ? 'neg' : null);
     const kont = last.contingent + last.fixedInc;
     setT('#k-left-s', 'Kontingent ' + kr(kont) + ' minus husleje, regninger og løn ' + kr(last.fixedTotal) + '. ' + (last.afterFixed < 0
-      ? 'Kontingentet dækkede ikke de faste udgifter - der manglede ' + kr(-last.afterFixed) + '. Det blev betalt af kiosk og diverse indtægter.'
+      ? 'Kontingentet dækkede ikke de faste udgifter - der manglede ' + kr(-last.afterFixed) + (last.kiosk + last.other >= -last.afterFixed ? '. Det blev betalt af kiosk og diverse indtægter.' : '. Det blev taget fra kassen.')
       : 'Det er det, kontingentet gav til alt andet end de faste udgifter.'));
     $('#k-cash-l').textContent = 'På kontoen ' + monEnd(last.month);
     $('#k-members-l').textContent = 'Aktive medlemmer, ' + monLong(last.month);
