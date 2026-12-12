@@ -664,7 +664,7 @@ function render() {
     setT('#k-cash', kr(last.cash));
     setT('#k-cash-s', (last.cashEst ? 'Beregnet' : 'Saldo i banken') + ' efter alle månedens betalinger. Ikke saldoen i dag.');
     setT('#k-free', kr(fc[0].free), fc[0].free < 0 ? 'neg' : null);
-    setT('#k-free-s', 'Efter buffer på ' + kr(fc[0].buffer));
+    setT('#k-free-s', 'Efter ønsket buffer på ' + kr(fc[0].buffer));
   } else {
     ['#k-left', '#k-members', '#k-net', '#k-cash', '#k-free'].forEach((id) => setT(id, '—'));
     ['#k-left-s', '#k-members-s', '#k-net-s', '#k-cash-s', '#k-free-s'].forEach((id) => setT(id, ' '));
