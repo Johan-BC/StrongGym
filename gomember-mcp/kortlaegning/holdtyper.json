@@ -1,17 +1,21 @@
 {
  "_meta": {
   "genereret_af": "analyse_holdtyper.py",
-  "kilde_snapshot": "2026-12-17T03:21:40",
+  "kilde_snapshot": "2026-12-18T03:21:31",
   "snapshot_kilde": "holdplan_meta.json",
   "ukendte_aktiviteter": [
    {
     "activityId": "Activity2516053719991569267",
     "navn": "Den tidlige Jule WOD"
+   },
+   {
+    "activityId": "Activity2516352168803695645",
+    "navn": "Rengøring "
    }
   ],
   "holdplan_vindue": [
-   "2026-10-22T08:15:00",
-   "2027-02-10T18:30:00"
+   "2026-10-23T08:15:00",
+   "2027-02-11T19:00:00"
   ],
   "grid_vindue": [
    "2026-11-02",
@@ -19,7 +23,7 @@
   ],
   "belastning_vindue": [
    "2026-11-01",
-   "2026-12-17T03:21:40"
+   "2026-12-18T03:21:31"
   ],
   "note": "Afledt af læsekald (kun GET). Trænernavne er offentlige. Ingen medlemsdata."
  },
@@ -215,16 +219,16 @@
    "beskrivelse": "Olympisk vægtløftning (snatch og clean & jerk) med fokus på teknik, for alle niveauer (12 pladser)",
    "farve": "8d6e63",
    "farver_set": {
-    "8d6e63": 8
+    "8d6e63": 9
    },
    "standard_kapacitet": 12,
    "kapaciteter_set": {
-    "12": 8
+    "12": 9
    },
    "tilmelding": true,
    "aktiviteter_i_alt": 1,
    "aktive_aktiviteter": 1,
-   "hold_i_vinduet": 8,
+   "hold_i_vinduet": 9,
    "slots_i_standarduge": [
     "Torsdag 19:00"
    ],
@@ -280,16 +284,16 @@
    "beskrivelse": "Lokaleudlån til Helsingør Kommunes Ungeenhed, ingen tilmelding",
    "farve": "ab47bc",
    "farver_set": {
-    "ab47bc": 13
+    "ab47bc": 12
    },
    "standard_kapacitet": 0,
    "kapaciteter_set": {
-    "0": 13
+    "0": 12
    },
    "tilmelding": false,
    "aktiviteter_i_alt": 1,
    "aktive_aktiviteter": 1,
-   "hold_i_vinduet": 13,
+   "hold_i_vinduet": 12,
    "slots_i_standarduge": [
     "Torsdag 09:30"
    ],
@@ -341,23 +345,26 @@
    "id": "ukendt",
    "navn": "Ukendt (ny aktivitet)",
    "beskrivelse": "Aktivitet som holdtype-mappingen ikke kender endnu - skal placeres manuelt i analyse_holdtyper.py",
-   "farve": "f4511e",
+   "farve": "ff5722",
    "farver_set": {
+    "ff5722": 3,
     "f4511e": 1
    },
    "standard_kapacitet": 0,
    "kapaciteter_set": {
-    "0": 1
+    "0": 4
    },
    "tilmelding": true,
-   "aktiviteter_i_alt": 1,
-   "aktive_aktiviteter": 1,
-   "hold_i_vinduet": 1,
+   "aktiviteter_i_alt": 2,
+   "aktive_aktiviteter": 2,
+   "hold_i_vinduet": 4,
    "slots_i_standarduge": [
-    "Torsdag 08:00"
+    "Torsdag 08:00",
+    "Fredag 18:00"
    ],
    "usikker_mapping": [
-    "Activity2516053719991569267"
+    "Activity2516053719991569267",
+    "Activity2516352168803695645"
    ]
   }
  ],
@@ -421,6 +428,11 @@
    "type": "hyrox",
    "sikkerhed": "sikker",
    "note": ""
+  },
+  "Activity2516352168803695645": {
+   "type": "ukendt",
+   "sikkerhed": "usikker",
+   "note": "Ny/ukendt aktivitet (Rengøring ) - ikke mappet endnu"
   },
   "Activity2516363571799491831": {
    "type": "wod",
@@ -854,8 +866,8 @@
    "aktivitetsnavne": [
     "WOD Torsdag 0815"
    ],
-   "foerste_dato": "2026-10-22",
-   "sidste_dato": "2027-02-04"
+   "foerste_dato": "2026-10-29",
+   "sidste_dato": "2027-02-11"
   },
   {
    "ugedag": "Torsdag",
@@ -890,7 +902,7 @@
    "aktivitetsnavne": [
     "Ungeenheden Helsingør Kommune"
    ],
-   "foerste_dato": "2026-10-22",
+   "foerste_dato": "2026-10-29",
    "sidste_dato": "2027-01-28"
   },
   {
@@ -908,8 +920,8 @@
    "aktivitetsnavne": [
     "WOD Torsdag 1630"
    ],
-   "foerste_dato": "2026-10-22",
-   "sidste_dato": "2027-02-04"
+   "foerste_dato": "2026-10-29",
+   "sidste_dato": "2027-02-11"
   },
   {
    "ugedag": "Torsdag",
@@ -918,16 +930,18 @@
    "slut": "19:00",
    "type": "basis",
    "type_navn": "Basis/teknik",
-   "uger_med_hold": 12,
+   "uger_med_hold": 13,
    "uger_i_alt": 14,
    "activityIds": [
+    "Activity2516352168803695645",
     "Activity2516421299835599010"
    ],
    "aktivitetsnavne": [
+    "Rengøring ",
     "Basis/teknik hold"
    ],
-   "foerste_dato": "2026-10-22",
-   "sidste_dato": "2027-02-04"
+   "foerste_dato": "2026-10-29",
+   "sidste_dato": "2027-02-11"
   },
   {
    "ugedag": "Torsdag",
@@ -945,7 +959,7 @@
     "Vægtløftning/Barbell hold"
    ],
    "foerste_dato": "2026-12-03",
-   "sidste_dato": "2027-02-04"
+   "sidste_dato": "2027-02-11"
   },
   {
    "ugedag": "Fredag",
@@ -1036,6 +1050,24 @@
    ],
    "foerste_dato": "2026-10-23",
    "sidste_dato": "2027-02-05"
+  },
+  {
+   "ugedag": "Fredag",
+   "ugedag_nr": 4,
+   "start": "18:00",
+   "slut": "19:00",
+   "type": "ukendt",
+   "type_navn": "Ukendt (ny aktivitet)",
+   "uger_med_hold": 2,
+   "uger_i_alt": 14,
+   "activityIds": [
+    "Activity2516352168803695645"
+   ],
+   "aktivitetsnavne": [
+    "Rengøring "
+   ],
+   "foerste_dato": "2026-12-18",
+   "sidste_dato": "2026-12-18"
   },
   {
    "ugedag": "Lørdag",
@@ -1345,7 +1377,7 @@
    "Tirsdag": null,
    "Onsdag": null,
    "Torsdag": "Basis/teknik",
-   "Fredag": null,
+   "Fredag": "Ukendt (ny aktivitet)",
    "Lørdag": null,
    "Søndag": null
   },
@@ -1631,14 +1663,28 @@
     "type": "WOD",
     "besked": "Hej I to. Jeg er simpelthen nødt til at aflyse i dag, da jeg ikke er på toppen. Jeg har sumpet på sofaen i håb om at blive friskere, men uden held. workouten er herunder, hvis I vil køre den. \n\nBeklager den sene udmelding! \n\n—-\n\n5 Runder\n30 DU \n3 Squat Cleans @60/45\n\n30/24 Cal\n\n4 Runder \n20 Box Jumps \n3 Squat Cleans @70/55\n\n30/24 Cal\n\n3 Runder\n10 Devils Press @ 22,5/15\n3 Squat Cleans @80/60\n\n30/24 Cal\n",
     "booked": 0
+   },
+   {
+    "dato": "2026-12-18T18:00:00",
+    "navn": "mathias klient",
+    "type": "Ukendt (ny aktivitet)",
+    "besked": ".\n",
+    "booked": 0
+   },
+   {
+    "dato": "2026-12-18T18:00:00",
+    "navn": "mathias klient",
+    "type": "Ukendt (ny aktivitet)",
+    "besked": "s",
+    "booked": 0
    }
   ],
   "hold_uden_for_standard_slots": []
  },
  "statusser": {
-  "scheduled": 390,
-  "booked": 36,
-  "cancelled": 11
+  "scheduled": 392,
+  "booked": 35,
+  "cancelled": 13
  },
  "tags": [
   {
@@ -1967,11 +2013,11 @@
   },
   {
    "navn": "Mathias Wachenschwanz",
-   "hold": 22,
+   "hold": 25,
    "pr_type": {
     "WOD": 15,
     "Lang WOD": 6,
-    "Ukendt (ny aktivitet)": 1
+    "Ukendt (ny aktivitet)": 4
    }
   },
   {
@@ -1984,14 +2030,6 @@
    }
   },
   {
-   "navn": "Silja Andersen",
-   "hold": 16,
-   "pr_type": {
-    "Basis/teknik": 9,
-    "WOD": 7
-   }
-  },
-  {
    "navn": "Mick Nielsen",
    "hold": 16,
    "pr_type": {
@@ -2001,18 +2039,27 @@
    }
   },
   {
+   "navn": "Silja Andersen",
+   "hold": 15,
+   "pr_type": {
+    "WOD": 7,
+    "Basis/teknik": 8
+   }
+  },
+  {
    "navn": "Christian Gøtzsche",
-   "hold": 13,
+   "hold": 14,
    "pr_type": {
     "WOD": 12,
-    "Lang WOD": 1
+    "Lang WOD": 1,
+    "Vægtløftning/Barbell": 1
    }
   },
   {
    "navn": "Sebastian Meier",
-   "hold": 12,
+   "hold": 11,
    "pr_type": {
-    "WOD": 12
+    "WOD": 11
    }
   },
   {
@@ -2037,17 +2084,17 @@
    }
   },
   {
-   "navn": "Mia Foldager",
+   "navn": "Helena Levin Erting",
    "hold": 6,
    "pr_type": {
     "WOD": 6
    }
   },
   {
-   "navn": "Helena Levin Erting",
-   "hold": 6,
+   "navn": "Mia Foldager",
+   "hold": 5,
    "pr_type": {
-    "WOD": 6
+    "WOD": 5
    }
   },
   {
@@ -2089,8 +2136,8 @@
  ],
  "traener_daekning_pr_type": {
   "WOD": {
-   "med_navn": 127,
-   "uden_navn": 122
+   "med_navn": 125,
+   "uden_navn": 124
   },
   "WOD uden træner": {
    "med_navn": 18,
@@ -2113,11 +2160,11 @@
    "uden_navn": 8
   },
   "Basis/teknik": {
-   "med_navn": 13,
-   "uden_navn": 1
+   "med_navn": 12,
+   "uden_navn": 2
   },
   "Vægtløftning/Barbell": {
-   "med_navn": 0,
+   "med_navn": 1,
    "uden_navn": 8
   },
   "Børnehold 5-12 år": {
@@ -2130,28 +2177,28 @@
   },
   "Ungeenheden (ekstern)": {
    "med_navn": 0,
-   "uden_navn": 13
+   "uden_navn": 12
   },
   "Ukendt engangs-aktivitet": {
    "med_navn": 1,
    "uden_navn": 0
   },
   "Ukendt (ny aktivitet)": {
-   "med_navn": 1,
+   "med_navn": 4,
    "uden_navn": 0
   }
  },
  "belastning": {
   "pr_type": {
    "WOD": {
-    "hold": 102,
-    "kapacitet": 1265,
-    "tilmeldt": 890,
-    "fyldning_pct": 70.4,
+    "hold": 104,
+    "kapacitet": 1293,
+    "tilmeldt": 916,
+    "fyldning_pct": 70.8,
     "venteliste_i_alt": 10,
     "hold_med_venteliste": 5,
-    "fuldt_booket": 20,
-    "snit_tilmeldt": 8.7
+    "fuldt_booket": 21,
+    "snit_tilmeldt": 8.8
    },
    "WOD uden træner": {
     "hold": 14,
@@ -2204,24 +2251,24 @@
     "snit_tilmeldt": 4.0
    },
    "Basis/teknik": {
-    "hold": 6,
-    "kapacitet": 48,
-    "tilmeldt": 39,
-    "fyldning_pct": 81.2,
+    "hold": 7,
+    "kapacitet": 56,
+    "tilmeldt": 42,
+    "fyldning_pct": 75.0,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 3,
-    "snit_tilmeldt": 6.5
+    "snit_tilmeldt": 6.0
    },
    "Vægtløftning/Barbell": {
-    "hold": 1,
-    "kapacitet": 12,
-    "tilmeldt": 8,
-    "fyldning_pct": 66.7,
+    "hold": 2,
+    "kapacitet": 24,
+    "tilmeldt": 13,
+    "fyldning_pct": 54.2,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 8.0
+    "snit_tilmeldt": 6.5
    },
    "Børnehold 5-12 år": {
     "hold": 2,
@@ -2235,13 +2282,13 @@
    }
   },
   "i_alt": {
-   "hold": 155,
-   "kapacitet": 1892,
-   "tilmeldt": 1238,
-   "fyldning_pct": 65.4,
+   "hold": 159,
+   "kapacitet": 1940,
+   "tilmeldt": 1272,
+   "fyldning_pct": 65.6,
    "venteliste_i_alt": 10,
    "hold_med_venteliste": 5,
-   "fuldt_booket": 25,
+   "fuldt_booket": 26,
    "snit_tilmeldt": 8.0
   },
   "pr_slot": [
@@ -2529,14 +2576,14 @@
     ]
    },
    {
-    "hold": 6,
-    "kapacitet": 72,
-    "tilmeldt": 44,
-    "fyldning_pct": 61.1,
+    "hold": 7,
+    "kapacitet": 84,
+    "tilmeldt": 54,
+    "fyldning_pct": 64.3,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 7.3,
+    "snit_tilmeldt": 7.7,
     "ugedag": "Torsdag",
     "start": "08:15",
     "type": "WOD",
@@ -2546,18 +2593,19 @@
      "2026-11-19: 8/12",
      "2026-11-26: 4/12",
      "2026-12-03: 9/12",
-     "2026-12-10: 11/12"
+     "2026-12-10: 11/12",
+     "2026-12-17: 10/12"
     ]
    },
    {
-    "hold": 6,
-    "kapacitet": 83,
-    "tilmeldt": 82,
-    "fyldning_pct": 98.8,
+    "hold": 7,
+    "kapacitet": 99,
+    "tilmeldt": 98,
+    "fyldning_pct": 99.0,
     "venteliste_i_alt": 6,
     "hold_med_venteliste": 2,
-    "fuldt_booket": 5,
-    "snit_tilmeldt": 13.7,
+    "fuldt_booket": 6,
+    "snit_tilmeldt": 14.0,
     "ugedag": "Torsdag",
     "start": "16:30",
     "type": "WOD",
@@ -2567,18 +2615,19 @@
      "2026-11-19: 13/14",
      "2026-11-26: 18/18 (+1 vl)",
      "2026-12-03: 15/15",
-     "2026-12-10: 12/12 (+5 vl)"
+     "2026-12-10: 12/12 (+5 vl)",
+     "2026-12-17: 16/16"
     ]
    },
    {
-    "hold": 6,
-    "kapacitet": 48,
-    "tilmeldt": 39,
-    "fyldning_pct": 81.2,
+    "hold": 7,
+    "kapacitet": 56,
+    "tilmeldt": 42,
+    "fyldning_pct": 75.0,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 3,
-    "snit_tilmeldt": 6.5,
+    "snit_tilmeldt": 6.0,
     "ugedag": "Torsdag",
     "start": "18:00",
     "type": "Basis/teknik",
@@ -2588,23 +2637,25 @@
      "2026-11-19: 5/8",
      "2026-11-26: 8/8",
      "2026-12-03: 8/8",
-     "2026-12-10: 4/8"
+     "2026-12-10: 4/8",
+     "2026-12-17: 3/8"
     ]
    },
    {
-    "hold": 1,
-    "kapacitet": 12,
-    "tilmeldt": 8,
-    "fyldning_pct": 66.7,
+    "hold": 2,
+    "kapacitet": 24,
+    "tilmeldt": 13,
+    "fyldning_pct": 54.2,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 8.0,
+    "snit_tilmeldt": 6.5,
     "ugedag": "Torsdag",
     "start": "19:00",
     "type": "Vægtløftning/Barbell",
     "detaljer": [
-     "2026-12-10: 8/12"
+     "2026-12-10: 8/12",
+     "2026-12-17: 5/12"
     ]
    },
    {
@@ -2838,14 +2889,14 @@
     "snit_tilmeldt": 8.4
    },
    "Torsdag": {
-    "hold": 19,
-    "kapacitet": 215,
-    "tilmeldt": 173,
-    "fyldning_pct": 80.5,
+    "hold": 23,
+    "kapacitet": 263,
+    "tilmeldt": 207,
+    "fyldning_pct": 78.7,
     "venteliste_i_alt": 6,
     "hold_med_venteliste": 2,
-    "fuldt_booket": 8,
-    "snit_tilmeldt": 9.1
+    "fuldt_booket": 9,
+    "snit_tilmeldt": 9.0
    },
    "Fredag": {
     "hold": 16,
@@ -2880,23 +2931,23 @@
   },
   "pr_tid_paa_dagen": {
    "morgen (<10)": {
-    "hold": 73,
-    "kapacitet": 911,
-    "tilmeldt": 621,
-    "fyldning_pct": 68.2,
+    "hold": 74,
+    "kapacitet": 923,
+    "tilmeldt": 631,
+    "fyldning_pct": 68.4,
     "venteliste_i_alt": 4,
     "hold_med_venteliste": 3,
     "fuldt_booket": 10,
     "snit_tilmeldt": 8.5
    },
    "eftermiddag/aften (≥15)": {
-    "hold": 76,
-    "kapacitet": 909,
-    "tilmeldt": 593,
-    "fyldning_pct": 65.2,
+    "hold": 79,
+    "kapacitet": 945,
+    "tilmeldt": 617,
+    "fyldning_pct": 65.3,
     "venteliste_i_alt": 6,
     "hold_med_venteliste": 2,
-    "fuldt_booket": 15,
+    "fuldt_booket": 16,
     "snit_tilmeldt": 7.8
    },
    "formiddag (10-15)": {
@@ -2912,37 +2963,27 @@
   },
   "fyldning_efter_afstand": {
    "afholdt": {
-    "hold": 155,
+    "hold": 159,
     "snit_fyldning_pct": 65.1
    },
    "0-7 dage frem": {
-    "hold": 26,
-    "snit_fyldning_pct": 49.7
+    "hold": 22,
+    "snit_fyldning_pct": 47.0
    },
    "8-14": {
     "hold": 20,
-    "snit_fyldning_pct": 25.4
+    "snit_fyldning_pct": 27.9
    },
    "15-28": {
-    "hold": 45,
-    "snit_fyldning_pct": 1.0
+    "hold": 49,
+    "snit_fyldning_pct": 2.7
    },
    "29+": {
     "hold": 101,
-    "snit_fyldning_pct": 0.3
+    "snit_fyldning_pct": 0.2
    }
   },
   "forhaandsbooking_7_dage": {
-   "Basis/teknik": {
-    "hold": 1,
-    "kapacitet": 8,
-    "tilmeldt": 6,
-    "fyldning_pct": 75.0,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 0,
-    "snit_tilmeldt": 6.0
-   },
    "Børnehold 5-12 år": {
     "hold": 1,
     "kapacitet": 12,
@@ -2956,32 +2997,32 @@
    "HYROX": {
     "hold": 2,
     "kapacitet": 24,
-    "tilmeldt": 2,
-    "fyldning_pct": 8.3,
+    "tilmeldt": 3,
+    "fyldning_pct": 12.5,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 1.0
+    "snit_tilmeldt": 1.5
    },
    "Lang WOD": {
     "hold": 1,
     "kapacitet": 12,
-    "tilmeldt": 6,
-    "fyldning_pct": 50.0,
+    "tilmeldt": 7,
+    "fyldning_pct": 58.3,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 6.0
+    "snit_tilmeldt": 7.0
    },
    "MASH": {
     "hold": 1,
     "kapacitet": 12,
-    "tilmeldt": 0,
-    "fyldning_pct": 0.0,
+    "tilmeldt": 2,
+    "fyldning_pct": 16.7,
     "venteliste_i_alt": 0,
     "hold_med_venteliste": 0,
     "fuldt_booket": 0,
-    "snit_tilmeldt": 0.0
+    "snit_tilmeldt": 2.0
    },
    "TONS": {
     "hold": 1,
@@ -2993,25 +3034,15 @@
     "fuldt_booket": 0,
     "snit_tilmeldt": 2.0
    },
-   "Vægtløftning/Barbell": {
-    "hold": 1,
-    "kapacitet": 12,
-    "tilmeldt": 5,
-    "fyldning_pct": 41.7,
-    "venteliste_i_alt": 0,
-    "hold_med_venteliste": 0,
-    "fuldt_booket": 0,
-    "snit_tilmeldt": 5.0
-   },
    "WOD": {
-    "hold": 16,
-    "kapacitet": 196,
-    "tilmeldt": 127,
-    "fyldning_pct": 64.8,
+    "hold": 14,
+    "kapacitet": 168,
+    "tilmeldt": 102,
+    "fyldning_pct": 60.7,
     "venteliste_i_alt": 10,
     "hold_med_venteliste": 4,
-    "fuldt_booket": 5,
-    "snit_tilmeldt": 7.9
+    "fuldt_booket": 4,
+    "snit_tilmeldt": 7.3
    },
    "WOD uden træner": {
     "hold": 2,
@@ -3025,10 +3056,10 @@
    }
   },
   "udeladt": {
-   "før 1/11 (ufuldstændig holdplan)": 37,
+   "før 1/11 (ufuldstændig holdplan)": 33,
    "aflyst": 10,
-   "intet pladsloft (rengøring/ungeenhed)": 20,
-   "fremtidige (tilmelding ikke afsluttet)": 215
+   "intet pladsloft (rengøring/ungeenhed)": 22,
+   "fremtidige (tilmelding ikke afsluttet)": 216
   }
  },
  "datamodel": {
@@ -3104,16 +3135,16 @@
    "waitingList"
   ],
   "felter_der_varierer_pr_hold": {
-   "attendanceMessage": 25,
-   "rules": 26,
    "registerAttendance": 24,
-   "hasWaitingList": 16,
-   "locationName": 26,
    "maxAttendees": 13,
-   "name": 9,
-   "responsible": 26,
-   "description": 5,
+   "locationName": 28,
+   "hasWaitingList": 16,
+   "responsible": 27,
+   "rules": 27,
+   "attendanceMessage": 26,
+   "name": 10,
    "color": 10,
+   "description": 6,
    "tagsAssigned": 2
   },
   "felter_der_aldrig_varierer": [
@@ -3147,97 +3178,97 @@
   "afvigelse_fra_aktivitet": {
    "name": {
     "genereret_afviger": 48,
-    "genereret_i_alt": 243,
-    "egen_record_afviger": 39,
-    "egen_record_i_alt": 193
+    "genereret_i_alt": 245,
+    "egen_record_afviger": 42,
+    "egen_record_i_alt": 194
    },
    "color": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "maxAttendees": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 22,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "hasWaitingList": {
     "genereret_afviger": 106,
-    "genereret_i_alt": 243,
-    "egen_record_afviger": 48,
-    "egen_record_i_alt": 193
+    "genereret_i_alt": 245,
+    "egen_record_afviger": 47,
+    "egen_record_i_alt": 194
    },
    "registerAttendance": {
     "genereret_afviger": 93,
-    "genereret_i_alt": 243,
-    "egen_record_afviger": 53,
-    "egen_record_i_alt": 193
+    "genereret_i_alt": 245,
+    "egen_record_afviger": 50,
+    "egen_record_i_alt": 194
    },
    "onlineSignup": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
-    "egen_record_afviger": 1,
-    "egen_record_i_alt": 193
+    "genereret_i_alt": 245,
+    "egen_record_afviger": 4,
+    "egen_record_i_alt": 194
    },
    "description": {
     "genereret_afviger": 37,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 13,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "tagsAssigned": {
     "genereret_afviger": 7,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 6,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "onlyLoggedIn": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "allowNonMember": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "attendancePrivacy": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "maxGuestsPerMember": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "hideFromOverview": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "allowPartner": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    },
    "allowInvite": {
     "genereret_afviger": 0,
-    "genereret_i_alt": 243,
+    "genereret_i_alt": 245,
     "egen_record_afviger": 0,
-    "egen_record_i_alt": 193
+    "egen_record_i_alt": 194
    }
   },
-  "hold_med_egen_record": 194,
-  "hold_genereret": 243
+  "hold_med_egen_record": 195,
+  "hold_genereret": 245
  },
  "aktiviteter": [
   {
@@ -3298,18 +3329,18 @@
    "navn": "Vægtløftning/Barbell hold",
    "i_activity_listen": true,
    "holdnavne_i_planen": {
-    "Vægtløftning/Barbell hold": 8
+    "Vægtløftning/Barbell hold": 9
    },
    "type": "vaegtloeftning",
    "type_sikkerhed": "sikker",
    "note": "'Vægtløftning/Barbell hold', torsdag 19:00 - egen holdtype (besluttet af klubben 5. dec. 2026)",
    "farve": "8d6e63",
    "farver_i_planen": {
-    "8d6e63": 8
+    "8d6e63": 9
    },
    "kapacitet": 12,
    "kapaciteter_i_planen": {
-    "12": 8
+    "12": 9
    },
    "venteliste": true,
    "onlineSignup": true,
@@ -3319,27 +3350,31 @@
    "activityMode": "event",
    "tags": [],
    "tags_i_planen": {
-    "(ingen)": 8
+    "(ingen)": 9
    },
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
-   "antal_hold": 8,
+   "antal_hold": 9,
    "foerste_hold": "2026-12-03T19:00:00",
-   "sidste_hold": "2027-02-04T19:00:00",
+   "sidste_hold": "2027-02-11T19:00:00",
    "ugedag_tid": [
-    "Torsdag 19:00-20:00 (8)"
+    "Torsdag 19:00-20:00 (9)"
    ],
-   "traenere_navngivne": {},
+   "traenere_navngivne": {
+    "Christian Gøtzsche": 1
+   },
    "hold_uden_navngiven_traener": 8,
    "statusser": {
     "cancelled": 1,
-    "scheduled": 7
+    "scheduled": 8
    },
    "oprettet": "2026-11-26",
-   "sidst_aendret": "2026-11-28",
+   "sidst_aendret": "2026-12-17",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
-   "tilmeldingsfrist": {}
+   "tilmeldingsfrist": {
+    "ved holdets slut": 1
+   }
   },
   {
    "activityId": "Activity2516088149026514920",
@@ -3500,18 +3535,18 @@
    "navn": "Ungeenheden Helsingør Kommune",
    "i_activity_listen": true,
    "holdnavne_i_planen": {
-    "Ungeenheden Helsingør Kommune": 13
+    "Ungeenheden Helsingør Kommune": 12
    },
    "type": "ungeenhed",
    "type_sikkerhed": "sikker",
    "note": "",
    "farve": "ab47bc",
    "farver_i_planen": {
-    "ab47bc": 13
+    "ab47bc": 12
    },
    "kapacitet": 0,
    "kapaciteter_i_planen": {
-    "None": 13
+    "None": 12
    },
    "venteliste": false,
    "onlineSignup": false,
@@ -3521,20 +3556,20 @@
    "activityMode": "event",
    "tags": [],
    "tags_i_planen": {
-    "(ingen)": 13
+    "(ingen)": 12
    },
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
-   "antal_hold": 13,
-   "foerste_hold": "2026-10-22T09:30:00",
+   "antal_hold": 12,
+   "foerste_hold": "2026-10-29T09:30:00",
    "sidste_hold": "2027-01-28T09:30:00",
    "ugedag_tid": [
-    "Torsdag 09:30-11:00 (13)"
+    "Torsdag 09:30-11:00 (12)"
    ],
    "traenere_navngivne": {},
-   "hold_uden_navngiven_traener": 13,
+   "hold_uden_navngiven_traener": 12,
    "statusser": {
-    "scheduled": 13
+    "scheduled": 12
    },
    "oprettet": "2026-10-15",
    "sidst_aendret": "2026-10-14",
@@ -3886,6 +3921,60 @@
    }
   },
   {
+   "activityId": "Activity2516352168803695645",
+   "navn": "Rengøring ",
+   "i_activity_listen": true,
+   "holdnavne_i_planen": {
+    "mathias personlig træning ": 1,
+    "mathias klient": 2
+   },
+   "type": "ukendt",
+   "type_sikkerhed": "usikker",
+   "note": "Ny/ukendt aktivitet (Rengøring ) - ikke mappet endnu",
+   "farve": "ff5722",
+   "farver_i_planen": {
+    "ff5722": 3
+   },
+   "kapacitet": 0,
+   "kapaciteter_i_planen": {
+    "0": 3
+   },
+   "venteliste": false,
+   "onlineSignup": false,
+   "onlyLoggedIn": false,
+   "allowNonMember": false,
+   "registerAttendance": false,
+   "activityMode": "event",
+   "tags": [],
+   "tags_i_planen": {
+    "(ingen)": 3
+   },
+   "antal_standard_ansvarlige": 1,
+   "status": "aktiv",
+   "antal_hold": 3,
+   "foerste_hold": "2026-12-17T18:00:42",
+   "sidste_hold": "2026-12-18T18:00:00",
+   "ugedag_tid": [
+    "Torsdag 18:00-19:00 (1)",
+    "Fredag 18:00-19:00 (2)"
+   ],
+   "traenere_navngivne": {
+    "Mathias Wachenschwanz": 3
+   },
+   "hold_uden_navngiven_traener": 0,
+   "statusser": {
+    "scheduled": 1,
+    "cancelled": 2
+   },
+   "oprettet": "2025-12-30",
+   "sidst_aendret": "2026-12-17",
+   "pris_klip": null,
+   "udeblivelsesgebyr": null,
+   "tilmeldingsfrist": {
+    "ved holdets start": 3
+   }
+  },
+  {
    "activityId": "Activity2516363571799491831",
    "navn": "WOD",
    "i_activity_listen": true,
@@ -4034,26 +4123,26 @@
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
    "antal_hold": 14,
-   "foerste_hold": "2026-10-22T18:00:00",
-   "sidste_hold": "2027-02-04T18:00:00",
+   "foerste_hold": "2026-10-29T18:00:00",
+   "sidste_hold": "2027-02-11T18:00:00",
    "ugedag_tid": [
     "Torsdag 18:00-19:00 (14)"
    ],
    "traenere_navngivne": {
-    "Silja Andersen": 9,
+    "Silja Andersen": 8,
     "Thomas Ronne": 4
    },
-   "hold_uden_navngiven_traener": 1,
+   "hold_uden_navngiven_traener": 2,
    "statusser": {
-    "booked": 4,
-    "scheduled": 10
+    "scheduled": 11,
+    "booked": 3
    },
    "oprettet": "2025-10-11",
    "sidst_aendret": "2026-11-12",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets slut": 13
+    "ved holdets slut": 12
    }
   },
   {
@@ -4262,18 +4351,18 @@
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
    "antal_hold": 16,
-   "foerste_hold": "2026-10-22T08:15:00",
-   "sidste_hold": "2027-02-04T08:15:00",
+   "foerste_hold": "2026-10-29T08:15:00",
+   "sidste_hold": "2027-02-11T08:15:00",
    "ugedag_tid": [
     "Torsdag 08:15-09:15 (14)",
     "Torsdag 09:00-10:30 (2)"
    ],
    "traenere_navngivne": {
-    "Mia Foldager": 3,
+    "Mia Foldager": 2,
     "Mathias Wachenschwanz": 1,
     "Thomas Ronne": 1
    },
-   "hold_uden_navngiven_traener": 11,
+   "hold_uden_navngiven_traener": 12,
    "statusser": {
     "scheduled": 16
    },
@@ -4282,7 +4371,7 @@
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets slut": 3,
+    "ved holdets slut": 2,
     "ved holdets start": 2
    }
   },
@@ -4494,8 +4583,8 @@
    },
    "kapacitet": 12,
    "kapaciteter_i_planen": {
-    "12": 9,
     "16": 2,
+    "12": 9,
     "14": 1,
     "18": 1,
     "15": 1
@@ -4516,27 +4605,27 @@
    "antal_standard_ansvarlige": 1,
    "status": "aktiv",
    "antal_hold": 14,
-   "foerste_hold": "2026-10-22T16:30:00",
-   "sidste_hold": "2027-02-04T16:30:00",
+   "foerste_hold": "2026-10-29T16:30:00",
+   "sidste_hold": "2027-02-11T16:30:00",
    "ugedag_tid": [
     "Torsdag 16:30-17:30 (14)"
    ],
    "traenere_navngivne": {
-    "Sebastian Meier": 8,
+    "Sebastian Meier": 7,
     "Thomas Ronne": 4,
     "Jeppe Rasmussen": 1
    },
-   "hold_uden_navngiven_traener": 1,
+   "hold_uden_navngiven_traener": 2,
    "statusser": {
     "scheduled": 8,
     "booked": 6
    },
    "oprettet": "2022-05-23",
-   "sidst_aendret": "2026-12-10",
+   "sidst_aendret": "2026-12-17",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
-    "ved holdets slut": 13
+    "ved holdets slut": 12
    }
   },
   {
@@ -5022,7 +5111,7 @@
     "booked": 1
    },
    "oprettet": "2021-08-03",
-   "sidst_aendret": "2026-12-13",
+   "sidst_aendret": "2026-12-17",
    "pris_klip": null,
    "udeblivelsesgebyr": null,
    "tilmeldingsfrist": {
@@ -5415,7 +5504,7 @@
    "kategori": "farve",
    "tekst": "Farvekoder i blandet format (med '#', store bogstaver)",
    "eksempler": {
-    "#9ccc65": 24,
+    "#9ccc65": 23,
     "#ffd54f": 6,
     "#aed581": 8,
     "#8bc34a": 9,
@@ -5485,6 +5574,8 @@
     "WOD -> WOD hold": 1,
     "WOD Onsdag 0600 -> WOD med gæste træner": 1,
     "Rengøring - begrænset mulighed for selvtræning -> Rengøring - træning kun muligt i begrænset omfang. ": 1,
+    "Rengøring  -> mathias personlig træning ": 1,
+    "Rengøring  -> mathias klient": 2,
     "WOD Torsdag 0815 -> JULEWOD": 1,
     "WOD Fredag 0815 -> 1. Juledags WOD": 1,
     "WOD Fredag 1530 -> 1. juledags WOD": 1,
@@ -5646,12 +5737,12 @@
   {
    "kategori": "indstilling",
    "tekst": "Aktive aktiviteter hvor hasWaitingList skifter fra hold til hold",
-   "eksempler": "16 af 30: ['Lang WOD', 'Hyrox', 'Børne hold 5-12 år', 'HYROX'] ..."
+   "eksempler": "16 af 31: ['Lang WOD', 'Hyrox', 'Børne hold 5-12 år', 'HYROX'] ..."
   },
   {
    "kategori": "indstilling",
    "tekst": "Aktive aktiviteter hvor registerAttendance skifter fra hold til hold",
-   "eksempler": "24 af 30: ['WOD', 'Lang WOD', 'Hyrox', 'TONS'] ..."
+   "eksempler": "24 af 31: ['WOD', 'Lang WOD', 'Hyrox', 'TONS'] ..."
   },
   {
    "kategori": "indstilling",
@@ -5689,7 +5780,9 @@
     "TONS",
     "Vægtløftning/Barbell hold",
     "WOD",
-    "WOD hold"
+    "WOD hold",
+    "mathias klient",
+    "mathias personlig træning "
    ]
   },
   {
@@ -5697,7 +5790,7 @@
    "tekst": "Ugedags-tags bruges ikke konsekvent",
    "eksempler": {
     "passer": 234,
-    "ingen ugedags-tag": 203
+    "ingen ugedags-tag": 206
    }
   },
   {
@@ -5733,7 +5826,7 @@
   {
    "kategori": "trænere",
    "tekst": "Trænernavn ikke synligt på genererede hold (kun aktivitetens standard-ansvarlig, uden navn)",
-   "eksempler": "185 af 215 kommende hold"
+   "eksempler": "186 af 216 kommende hold"
   },
   {
    "kategori": "oprydning",
@@ -5761,7 +5854,7 @@
   {
    "kategori": "tidsstempler",
    "tekst": "createdTs på aktiviteter mangler 'Z' (lokal tid), modifiedTs har 'Z'",
-   "eksempler": 40
+   "eksempler": 41
   },
   {
    "kategori": "id",
@@ -5770,6 +5863,9 @@
     "TONS: eventId +60 min fra starttid": 16,
     "Børne hold 5-12 år: eventId -10 min fra starttid": 1,
     "(ukendt aktivitet): eventId med bogstav-suffiks, fx 202611291030LU": 1,
+    "Rengøring : eventId med bogstav-suffiks, fx 202612171752WE": 1,
+    "Rengøring : eventId med bogstav-suffiks, fx 202612181700GT": 1,
+    "Rengøring : eventId med bogstav-suffiks, fx 202612181700QG": 1,
     "Den tidlige Jule WOD: eventId med bogstav-suffiks, fx 202612240700FB": 1,
     "WOD Torsdag 0815: eventId +45 min fra starttid": 2,
     "WOD Fredag 0815: eventId +45 min fra starttid": 1,
