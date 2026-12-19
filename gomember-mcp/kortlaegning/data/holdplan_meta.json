@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-18T03:21:31",
+ "generated": "2026-12-19T03:21:37",
  "genereret_af": "holdplan.py",
  "mode": "login",
  "requests_made": 8,
  "schedule_window": {
-  "from": "2026-10-23T00:00:00",
-  "to": "2027-02-12T00:00:00",
+  "from": "2026-10-24T00:00:00",
+  "to": "2027-02-13T00:00:00",
   "chunks": [
    {
-    "from": "2026-10-23T00:00:00",
+    "from": "2026-10-24T00:00:00",
     "to": "2026-11-01T00:00:00",
-    "days": 9,
-    "events": 33
+    "days": 8,
+    "events": 30
    },
    {
     "from": "2026-11-01T00:00:00",
@@ -33,14 +33,14 @@
    },
    {
     "from": "2027-02-01T00:00:00",
-    "to": "2027-02-12T00:00:00",
-    "days": 11,
-    "events": 46
+    "to": "2027-02-13T00:00:00",
+    "days": 12,
+    "events": 49
    }
   ],
   "events_total": 440
  },
- "events_with_named_trainer": 195,
+ "events_with_named_trainer": 194,
  "activities": 41,
  "tags": 27,
  "products": 4
