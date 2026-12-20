@@ -11,6 +11,11 @@
    "sidst": "2026-12-05",
    "emne": "Ukendt engangs-aktivitet: WOD"
   },
+  "forsvundet:Activity2516352168803695645": {
+   "foerst": "2026-12-20",
+   "sidst": "2026-12-20",
+   "emne": "Ukendt (ny aktivitet): mathias klient"
+  },
   "ubrugt:Activity2516450766430710625": {
    "foerst": "2026-12-05",
    "sidst": "2026-12-05",
@@ -69,7 +74,7 @@
   "ukendt:Activity2516352168803695645": {
    "foerst": "2026-12-18",
    "sidst": "2026-12-18",
-   "emne": "Uden holdtype: Rengøring "
+   "emne": "Uden holdtype: mathias personlig træning "
   }
  }
 }
