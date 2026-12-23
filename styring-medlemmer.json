@@ -1,6 +1,6 @@
 {
  "_om": "Anonyme optællinger fra goMember (kun GET via GoMemberClient). Ingen navne, numre eller id'er på medlemmer. Tal for kombinationer vises som \"<3\", når de er 1 eller 2. Samlede tal er godkendt til offentliggørelse; filen må aldrig indeholde data om enkeltpersoner.",
- "hentet": "2026-12-22T03:21",
+ "hentet": "2026-12-23T03:21",
  "tidszone": "Europe/Copenhagen",
  "kilde": {
   "kald": [
@@ -9,7 +9,7 @@
    "GET /api/members?filter.isActive=true&filter.pageSize=1000",
    "GET /api/members?filter.isActive=false&filter.pageSize=1000",
    "GET /api/tag",
-   "GET /api/memberdata/{id} x 30"
+   "GET /api/memberdata/{id} x 31"
   ],
   "etiketnavne": "live (GET /api/tag)"
  },
@@ -103,7 +103,7 @@
    },
    {
     "maaned": "2026-12",
-    "dato": "2026-12-22",
+    "dato": "2026-12-23",
     "antal": 118
    }
   ],
@@ -279,6 +279,11 @@
    "dato": "2026-12-22",
    "betalende": 118,
    "aktive": 164
+  },
+  {
+   "dato": "2026-12-23",
+   "betalende": 118,
+   "aktive": 164
   }
  ],
  "noegletal": {
@@ -296,9 +301,9 @@
    ],
    "personerMedMindstEn": null
   },
-  "oenskerUdmelding": 1,
+  "oenskerUdmelding": 2,
   "pause": 3,
-  "nyeSeneste30Dage": 4
+  "nyeSeneste30Dage": 3
  },
  "medlemskaber": [
   {
@@ -395,7 +400,7 @@
   {
    "tagId": "Tag2517016445257204779",
    "navn": "Ønsker udmelding",
-   "antal": 1
+   "antal": 2
   },
   {
    "tagId": "Tag2517895173267893064",
@@ -473,15 +478,15 @@
  "udmeldinger": {
   "grundlag": "ikke aktive medlemmer + aktive med etiketten Ønsker udmelding",
   "etiket": "Ønsker udmelding",
-  "opslag": 30,
+  "opslag": 31,
   "ikkeAktive": 29,
-  "aktiveMedEtiket": 1,
-  "hentet": 30,
+  "aktiveMedEtiket": 2,
+  "hentet": 31,
   "kunneIkkeHentes": 0,
-  "medDato": 29,
+  "medDato": 30,
   "udenDato": 1,
   "passeret": 29,
-  "kommende": 0,
+  "kommende": 1,
   "denneMaaned": "2026-12",
   "prMaaned": [
    {
@@ -555,6 +560,18 @@
     "antal": 6,
     "passeret": 6,
     "kommende": 0
+   },
+   {
+    "maaned": "2026-12",
+    "antal": 0,
+    "passeret": 0,
+    "kommende": 0
+   },
+   {
+    "maaned": "2027-01",
+    "antal": 1,
+    "passeret": 0,
+    "kommende": 1
    }
   ],
   "medlemstid": [
@@ -564,7 +581,7 @@
    },
    {
     "gruppe": "6-12 mdr",
-    "antal": 10
+    "antal": 11
    },
    {
     "gruppe": "1-2 år",
@@ -581,7 +598,7 @@
   ]
  },
  "opfoelgning": {
-  "oenskerUdmelding": 1,
+  "oenskerUdmelding": 2,
   "pause": 3,
   "rykker": 0,
   "manglendeFremmoede": 0,
