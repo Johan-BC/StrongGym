@@ -1,6 +1,6 @@
 {
  "_om": "Anonyme optællinger fra goMember (kun GET via GoMemberClient). Ingen navne, numre eller id'er på medlemmer. Tal for kombinationer vises som \"<3\", når de er 1 eller 2. Samlede tal er godkendt til offentliggørelse; filen må aldrig indeholde data om enkeltpersoner.",
- "hentet": "2026-12-24T03:21",
+ "hentet": "2026-12-25T03:21",
  "tidszone": "Europe/Copenhagen",
  "kilde": {
   "kald": [
@@ -9,7 +9,7 @@
    "GET /api/members?filter.isActive=true&filter.pageSize=1000",
    "GET /api/members?filter.isActive=false&filter.pageSize=1000",
    "GET /api/tag",
-   "GET /api/memberdata/{id} x 31"
+   "GET /api/memberdata/{id} x 32"
   ],
   "etiketnavne": "live (GET /api/tag)"
  },
@@ -103,7 +103,7 @@
    },
    {
     "maaned": "2026-12",
-    "dato": "2026-12-24",
+    "dato": "2026-12-25",
     "antal": 118
    }
   ],
@@ -289,6 +289,11 @@
    "dato": "2026-12-24",
    "betalende": 118,
    "aktive": 164
+  },
+  {
+   "dato": "2026-12-25",
+   "betalende": 118,
+   "aktive": 164
   }
  ],
  "noegletal": {
@@ -306,7 +311,7 @@
    ],
    "personerMedMindstEn": null
   },
-  "oenskerUdmelding": 2,
+  "oenskerUdmelding": 3,
   "pause": 3,
   "nyeSeneste30Dage": "<3"
  },
@@ -378,7 +383,7 @@
   {
    "tagId": "Tag2518007450850497760",
    "navn": "Oprettelse",
-   "antal": 39
+   "antal": 38
   },
   {
    "tagId": "Tag2516128188990002511",
@@ -405,7 +410,7 @@
   {
    "tagId": "Tag2517016445257204779",
    "navn": "Ønsker udmelding",
-   "antal": 2
+   "antal": 3
   },
   {
    "tagId": "Tag2517895173267893064",
@@ -483,13 +488,13 @@
  "udmeldinger": {
   "grundlag": "ikke aktive medlemmer + aktive med etiketten Ønsker udmelding",
   "etiket": "Ønsker udmelding",
-  "opslag": 31,
+  "opslag": 32,
   "ikkeAktive": 29,
-  "aktiveMedEtiket": 2,
-  "hentet": 31,
+  "aktiveMedEtiket": 3,
+  "hentet": 32,
   "kunneIkkeHentes": 0,
   "medDato": 30,
-  "udenDato": 1,
+  "udenDato": 2,
   "passeret": 29,
   "kommende": 1,
   "denneMaaned": "2026-12",
@@ -598,12 +603,12 @@
    },
    {
     "gruppe": "ukendt",
-    "antal": 4
+    "antal": 5
    }
   ]
  },
  "opfoelgning": {
-  "oenskerUdmelding": 2,
+  "oenskerUdmelding": 3,
   "pause": 3,
   "rykker": 0,
   "manglendeFremmoede": 0,
