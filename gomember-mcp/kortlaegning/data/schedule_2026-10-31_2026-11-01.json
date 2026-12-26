@@ -1,0 +1,189 @@
+[
+ {
+  "date": "2026-10-31T00:00:00Z",
+  "slots": [
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517743105127783782",
+    "attendanceMessage": "",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 12,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2026-10-31T09:00:00",
+    "entityId": "Activity2517743105127783782-202610310800",
+    "eventId": "202610310800",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "locationName": "",
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "meetTime": "2026-10-31T07:00:00Z",
+    "name": "WOD Lørdag 0800",
+    "onlineSignup": true,
+    "price": 0.0,
+    "rules": "",
+    "responsible": [
+     {
+      "displayName": "Jeppe Rasmussen"
+     }
+    ],
+    "signUpDeadline": "2026-10-31T08:00:00Z",
+    "signupOpen": false,
+    "startTime": "2026-10-31T08:00:00",
+    "formDefinition": [],
+    "status": "booked",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2026-10-31T07:00:00Z",
+    "endTimeUtc": "2026-10-31T08:00:00Z",
+    "meetTimeUtc": "2026-10-31T07:00:00Z",
+    "signUpDeadlineUtc": "2026-10-31T08:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517743105127783782",
+    "createdTs": "2025-12-17T03:47:54.2971022Z",
+    "modifiedTs": "2026-10-30T17:40:21.7292Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986616820290849"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517743104814044562",
+    "attendanceMessage": "",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 10,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2026-10-31T10:00:00",
+    "entityId": "Activity2517743104814044562-202610310900",
+    "eventId": "202610310900",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "locationName": "",
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "meetTime": "2026-10-31T08:00:00Z",
+    "name": "WOD Lørdag 0900",
+    "onlineSignup": true,
+    "price": 0.0,
+    "rules": "",
+    "responsible": [
+     {
+      "displayName": "Jeppe Rasmussen"
+     }
+    ],
+    "signUpDeadline": "2026-10-31T09:00:00Z",
+    "signupOpen": false,
+    "startTime": "2026-10-31T09:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2026-10-31T08:00:00Z",
+    "endTimeUtc": "2026-10-31T09:00:00Z",
+    "meetTimeUtc": "2026-10-31T08:00:00Z",
+    "signUpDeadlineUtc": "2026-10-31T09:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517743104814044562",
+    "createdTs": "2025-12-17T03:48:06.0875533Z",
+    "modifiedTs": "2026-10-30T17:40:54.1273951Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986616820290849"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516147394819805210",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 3,
+    "color": "039be5",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2026-10-31T11:00:00",
+    "entityId": "Activity2516147394819805210-202610311000",
+    "eventId": "202610311000",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "Hyrox",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     },
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2026-10-31T10:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2026-10-31T09:00:00Z",
+    "endTimeUtc": "2026-10-31T10:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516147394819805210",
+    "createdTs": "2026-08-24T08:48:38.0507387Z",
+    "modifiedTs": "2026-08-24T08:48:38.0507387Z",
+    "tagsAssigned": []
+   }
+  ]
+ }
+]
