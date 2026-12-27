@@ -1,6 +1,11 @@
 {
  "_forklaring": "Skrives af opdater.py - ret ikke i hånden. Pr. opmærksomhedspunkt: hvornår det første gang blev nævnt (foerst) og sidst nævnt (sidst). Nye punkter nævnes én gang; uløste punkter højst hver 30. dag. Et punkt, der er løst, fjernes herfra.",
  "punkter": {
+  "forsvundet:Activity2516053719991569267": {
+   "foerst": "2026-12-27",
+   "sidst": "2026-12-27",
+   "emne": "Ukendt (ny aktivitet): Den tidlige Jule WOD"
+  },
   "forsvundet:Activity2516147395982174455": {
    "foerst": "2026-12-05",
    "sidst": "2026-12-05",
