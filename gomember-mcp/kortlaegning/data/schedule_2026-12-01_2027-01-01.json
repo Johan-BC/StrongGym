@@ -6350,7 +6350,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 4,
+    "waitingList": 1,
     "reservations": 0,
     "startTimeUtc": "2026-12-27T07:00:00Z",
     "endTimeUtc": "2026-12-27T08:00:00Z",
@@ -6556,7 +6556,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 5,
+    "booked": 4,
     "color": "#aed581",
     "description": "<p>For de morgenfriske - god start på ugen // Mandag</p>",
     "isSuperEvent": false,
@@ -6628,16 +6628,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2026-12-28T07:15:00Z",
     "name": "WOD Mandag 0815",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Jeppe Rasmussen"
      }
     ],
+    "signUpDeadline": "2026-12-28T08:15:00Z",
     "signupOpen": false,
     "startTime": "2026-12-28T08:15:00",
     "formDefinition": [],
@@ -6651,6 +6655,8 @@
     "reservations": 0,
     "startTimeUtc": "2026-12-28T07:15:00Z",
     "endTimeUtc": "2026-12-28T08:15:00Z",
+    "meetTimeUtc": "2026-12-28T07:15:00Z",
+    "signUpDeadlineUtc": "2026-12-28T08:15:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -6661,7 +6667,7 @@
     "isParent": false,
     "sequence": "Activity2517743126576154536",
     "createdTs": "2026-11-03T11:49:35.3141851Z",
-    "modifiedTs": "2026-11-03T11:49:35.3141851Z",
+    "modifiedTs": "2026-12-27T16:40:18.0063711Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617920749834"
@@ -6782,7 +6788,7 @@
     "activityId": "Activity2516968090948176157",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 3,
+    "booked": 4,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -6855,16 +6861,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2026-12-29T07:15:00Z",
     "name": "WOD",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Jeppe Rasmussen"
      }
     ],
+    "signUpDeadline": "2026-12-29T08:15:00Z",
     "signupOpen": false,
     "startTime": "2026-12-29T08:15:00",
     "formDefinition": [],
@@ -6874,10 +6884,12 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 2,
+    "waitingList": 5,
     "reservations": 0,
     "startTimeUtc": "2026-12-29T07:15:00Z",
     "endTimeUtc": "2026-12-29T08:15:00Z",
+    "meetTimeUtc": "2026-12-29T07:15:00Z",
+    "signUpDeadlineUtc": "2026-12-29T08:15:00Z",
     "registerAttendance": true,
     "allowPartner": false,
     "allowInvite": false,
@@ -6888,7 +6900,7 @@
     "isParent": false,
     "sequence": "Activity2516088149026514920",
     "createdTs": "2026-10-31T22:31:37.3797352Z",
-    "modifiedTs": "2026-10-31T22:31:37.3797352Z",
+    "modifiedTs": "2026-12-27T16:40:38.8806009Z",
     "tagsAssigned": []
    },
    {
@@ -6896,7 +6908,7 @@
     "activityId": "Activity2517743116293951096",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 4,
+    "booked": 5,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -7158,7 +7170,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 9,
+    "waitingList": 11,
     "reservations": 0,
     "startTimeUtc": "2026-12-30T07:15:00Z",
     "endTimeUtc": "2026-12-30T08:15:00Z",
@@ -7183,7 +7195,7 @@
     "activityId": "Activity2517682293521157937",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 7,
+    "booked": 8,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -7239,7 +7251,7 @@
     "activityId": "Activity2516277445812201999",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 6,
+    "booked": 7,
     "color": "039be5",
     "description": "<p>HYROX inspireret træning med krævende og udfordrende øvelser som ikke er teknisk svære eller tunge. </p>\n<p>Træningen er 40 min. </p>",
     "isSuperEvent": false,
@@ -7352,7 +7364,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 31,
+    "booked": 34,
     "color": "9ccc65",
     "description": "Den store finale på året, hvor vi alle kommer tæt på hinanden i et inferno af lækre bodyøvelser. alle hepper på hinanden.\nEfterfølgende bobler og kransekage, og vi ønsker hinanden et godt nytår!",
     "isSuperEvent": false,

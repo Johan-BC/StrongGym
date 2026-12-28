@@ -22,7 +22,7 @@
 "activityMode": "event",
 "createdTs": "2026-10-31T23:31:37.3485079",
 "maxAttendees": 12,
-"modifiedTs": "2026-12-18T04:46:42.1649935Z",
+"modifiedTs": "2026-12-27T16:40:38.8806009Z",
 "name": "WOD",
 "registerAttendance": false,
 "weekdayTags": []
@@ -428,7 +428,7 @@
 "activityMode": "event",
 "createdTs": "2021-08-03T12:55:42.3845463",
 "maxAttendees": 12,
-"modifiedTs": "2026-12-19T11:34:42.3949014Z",
+"modifiedTs": "2026-12-27T16:40:17.9907445Z",
 "name": "WOD Mandag 0815",
 "registerAttendance": false,
 "weekdayTags": [
@@ -450,7 +450,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 13,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 13,
 "rows": 13,
 "truncated": false,
@@ -470,7 +470,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 5,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 5,
 "rows": 5,
 "truncated": false,
@@ -539,7 +539,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 11,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 11,
 "rows": 11,
 "truncated": false,
@@ -549,7 +549,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 7,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 7,
 "rows": 7,
 "truncated": false,
@@ -673,9 +673,19 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 9,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 9,
 "rows": 9,
+"truncated": false,
+"waiting": 0
+},
+"Activity2516140240740267054|202612270900": {
+"attended": 0,
+"attended_participants": 0,
+"confirmed": 6,
+"h": "2026-12-28T03:21:38",
+"participants": 6,
+"rows": 6,
 "truncated": false,
 "waiting": 0
 },
@@ -1154,7 +1164,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 5,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 5,
 "rows": 5,
 "truncated": false,
@@ -1164,7 +1174,7 @@
 "attended": 6,
 "attended_participants": 6,
 "confirmed": 6,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 6,
 "rows": 6,
 "truncated": false,
@@ -1725,7 +1735,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 9,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 9,
 "rows": 9,
 "truncated": false,
@@ -1735,7 +1745,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 4,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 4,
 "rows": 4,
 "truncated": false,
@@ -2101,7 +2111,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 8,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 8,
 "rows": 8,
 "truncated": false,
@@ -2111,7 +2121,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 8,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 8,
 "rows": 8,
 "truncated": false,
@@ -2387,7 +2397,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 12,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 12,
 "rows": 12,
 "truncated": false,
@@ -2397,7 +2407,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 11,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 11,
 "rows": 11,
 "truncated": false,
@@ -2647,7 +2657,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 3,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 3,
 "rows": 3,
 "truncated": false,
@@ -2959,7 +2969,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 6,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 6,
 "rows": 6,
 "truncated": false,
@@ -2969,7 +2979,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 6,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 6,
 "rows": 6,
 "truncated": false,
@@ -3201,7 +3211,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 10,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 10,
 "rows": 10,
 "truncated": false,
@@ -3211,7 +3221,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 21,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 21,
 "rows": 21,
 "truncated": false,
@@ -3433,7 +3443,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 2,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 2,
 "rows": 2,
 "truncated": false,
@@ -3700,7 +3710,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 7,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 7,
 "rows": 7,
 "truncated": false,
@@ -3710,7 +3720,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 6,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 6,
 "rows": 6,
 "truncated": false,
@@ -4005,7 +4015,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 16,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 16,
 "rows": 16,
 "truncated": false,
@@ -4281,7 +4291,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 3,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 3,
 "rows": 3,
 "truncated": false,
@@ -4291,7 +4301,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 4,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 4,
 "rows": 4,
 "truncated": false,
@@ -4712,11 +4722,21 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 13,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 13,
 "rows": 13,
 "truncated": false,
 "waiting": 0
+},
+"Activity2517743103297333604|202612270800": {
+"attended": 0,
+"attended_participants": 0,
+"confirmed": 12,
+"h": "2026-12-28T03:21:38",
+"participants": 12,
+"rows": 13,
+"truncated": false,
+"waiting": 1
 },
 "Activity2517743104814044562|202605160900": {
 "attended": 5,
@@ -4971,7 +4991,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 4,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 4,
 "rows": 4,
 "truncated": false,
@@ -4981,7 +5001,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 14,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 14,
 "rows": 14,
 "truncated": false,
@@ -5249,7 +5269,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 12,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 12,
 "rows": 12,
 "truncated": false,
@@ -5259,7 +5279,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 22,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 22,
 "rows": 22,
 "truncated": false,
@@ -5517,7 +5537,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 9,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 9,
 "rows": 9,
 "truncated": false,
@@ -5527,7 +5547,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 9,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 9,
 "rows": 9,
 "truncated": false,
@@ -5822,7 +5842,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 8,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 8,
 "rows": 8,
 "truncated": false,
@@ -5832,7 +5852,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 4,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 4,
 "rows": 4,
 "truncated": false,
@@ -6108,7 +6128,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 12,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 12,
 "rows": 12,
 "truncated": false,
@@ -6118,7 +6138,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 13,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 13,
 "rows": 13,
 "truncated": false,
@@ -6357,7 +6377,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 5,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 5,
 "rows": 5,
 "truncated": false,
@@ -6624,7 +6644,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 8,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 8,
 "rows": 8,
 "truncated": false,
@@ -6634,7 +6654,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 7,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 7,
 "rows": 7,
 "truncated": false,
@@ -6901,7 +6921,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 7,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 7,
 "rows": 7,
 "truncated": false,
@@ -6911,7 +6931,7 @@
 "attended": 0,
 "attended_participants": 0,
 "confirmed": 8,
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "participants": 8,
 "rows": 8,
 "truncated": false,
@@ -13871,7 +13891,7 @@
 "sequence": "Activity2517743103297333604",
 "startTime": "2026-12-27T08:00:00",
 "status": "booked",
-"waitingList": 4
+"waitingList": 1
 },
 {
 "activityId": "Activity2516140240740267054",
@@ -13929,7 +13949,7 @@
 },
 {
 "activityId": "Activity2516524686452660410",
-"booked": 5,
+"booked": 4,
 "cancelReason": null,
 "createdTs": "2026-08-18T01:53:48.4545079Z",
 "endTime": "2026-12-28T07:00:00",
@@ -13954,7 +13974,7 @@
 "eventId": "202612280815",
 "hasWaitingList": true,
 "maxAttendees": 12,
-"modifiedTs": "2026-11-03T11:49:35.3141851Z",
+"modifiedTs": "2026-12-27T16:40:18.0063711Z",
 "name": "WOD Mandag 0815",
 "registerAttendance": false,
 "reservations": 0,
@@ -14001,7 +14021,7 @@
 },
 {
 "activityId": "Activity2516968090948176157",
-"booked": 3,
+"booked": 4,
 "cancelReason": null,
 "createdTs": "2026-04-13T04:54:03.5817715Z",
 "endTime": "2026-12-28T20:45:00",
@@ -14026,18 +14046,18 @@
 "eventId": "202612290815",
 "hasWaitingList": true,
 "maxAttendees": 12,
-"modifiedTs": "2026-10-31T22:31:37.3797352Z",
+"modifiedTs": "2026-12-27T16:40:38.8806009Z",
 "name": "WOD",
 "registerAttendance": true,
 "reservations": 0,
 "sequence": "Activity2516088149026514920",
 "startTime": "2026-12-29T08:15:00",
 "status": "booked",
-"waitingList": 2
+"waitingList": 5
 },
 {
 "activityId": "Activity2517743116293951096",
-"booked": 4,
+"booked": 5,
 "cancelReason": null,
 "createdTs": "2026-11-03T11:50:36.382899Z",
 "endTime": "2026-12-29T17:30:00",
@@ -14123,11 +14143,11 @@
 "sequence": "Activity2517743114820337813",
 "startTime": "2026-12-30T08:15:00",
 "status": "booked",
-"waitingList": 9
+"waitingList": 11
 },
 {
 "activityId": "Activity2517682293521157937",
-"booked": 7,
+"booked": 8,
 "cancelReason": null,
 "createdTs": "2026-11-06T20:04:41.3945353Z",
 "endTime": "2026-12-30T17:00:00",
@@ -14145,7 +14165,7 @@
 },
 {
 "activityId": "Activity2516277445812201999",
-"booked": 6,
+"booked": 7,
 "cancelReason": null,
 "createdTs": "2026-03-26T20:16:59.3892108Z",
 "endTime": "2026-12-30T18:00:00",
@@ -14181,7 +14201,7 @@
 },
 {
 "activityId": "Activity2516659546312284291",
-"booked": 31,
+"booked": 34,
 "cancelReason": null,
 "createdTs": "2026-10-20T17:01:12.3331036Z",
 "endTime": "2026-12-31T10:30:00",
@@ -14198,7 +14218,7 @@
 "waitingList": 0
 }
 ],
-"h": "2026-12-27T03:21:40"
+"h": "2026-12-28T03:21:38"
 }
 },
 "events": {
@@ -14360,7 +14380,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-11-26T11:53:08.2994265Z",
 "endTime": "2026-12-24T20:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-11-26T11:53:08.3150484Z",
@@ -14676,7 +14696,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-10-14T23:20:58.2980871Z",
 "endTime": "2026-12-24T11:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": false,
 "maxAttendees": 0,
 "modifiedTs": "2026-10-14T23:20:58.2980871Z",
@@ -15062,7 +15082,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-08-24T08:48:38.0507387Z",
 "endTime": "2026-12-26T11:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": false,
 "maxAttendees": 12,
 "modifiedTs": "2026-12-11T00:02:37.7402549Z",
@@ -16265,7 +16285,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-05-04T11:39:40.1609705Z",
 "endTime": "2026-12-25T18:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": false,
 "maxAttendees": 12,
 "modifiedTs": "2026-05-07T17:06:40.3152218Z",
@@ -16870,7 +16890,7 @@
 "cancelReason": "for få tilmeldte",
 "createdTs": "2026-04-03T08:31:37.0926983Z",
 "endTime": "2026-12-20T11:45:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": false,
 "maxAttendees": 12,
 "modifiedTs": "2026-12-11T00:02:24.3551257Z",
@@ -16879,6 +16899,26 @@
 "reservations": 0,
 "sequence": null,
 "startTime": "2026-12-20T10:45:00",
+"status": "cancelled",
+"waitingList": 0
+},
+"Activity2516270957033362421|202612271035": {
+"nf": 1
+},
+"Activity2516270957033362421|202612271045": {
+"booked": 0,
+"cancelReason": "andet/ukendt",
+"createdTs": "2026-04-03T08:31:37.0926983Z",
+"endTime": "2026-12-27T11:45:00",
+"h": "2026-12-28T03:21:38",
+"hasWaitingList": false,
+"maxAttendees": 12,
+"modifiedTs": "2026-12-11T00:02:24.3551257Z",
+"name": "Børne hold 5-12 år",
+"registerAttendance": true,
+"reservations": 0,
+"sequence": null,
+"startTime": "2026-12-27T10:45:00",
 "status": "cancelled",
 "waitingList": 0
 },
@@ -18089,6 +18129,9 @@
 "nf": 1
 },
 "Activity2516351285377140362|202612201130": {
+"nf": 1
+},
+"Activity2516351285377140362|202612271130": {
 "nf": 1
 },
 "Activity2516352168803695645|202606181800": {
@@ -20031,7 +20074,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-11-03T11:47:11.8209776Z",
 "endTime": "2026-12-24T19:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 8,
 "modifiedTs": "2026-11-03T16:35:54.824176Z",
@@ -20746,6 +20789,9 @@
 "nf": 1
 },
 "Activity2516450767014171449|202612201300": {
+"nf": 1
+},
+"Activity2516450767014171449|202612271300": {
 "nf": 1
 },
 "Activity2516464197876025217|202605190815": {
@@ -22099,7 +22145,7 @@
 "cancelReason": null,
 "createdTs": "2025-12-17T03:49:25.5757226Z",
 "endTime": "2026-12-17T09:15:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": false,
 "maxAttendees": 12,
 "modifiedTs": "2026-05-04T11:48:02.2537387Z",
@@ -22119,7 +22165,7 @@
 "cancelReason": null,
 "createdTs": "2026-10-20T17:01:12.3331036Z",
 "endTime": "2026-12-24T10:30:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 0,
 "modifiedTs": "2026-12-15T13:04:28.0030518Z",
@@ -22669,6 +22715,45 @@
 "nf": 1
 },
 "Activity2516936776804134130|202612141945": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210400": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210500": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210600": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210615": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210715": {
+"nf": 1
+},
+"Activity2516936776804134130|202612210815": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211400": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211500": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211600": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211700": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211745": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211845": {
+"nf": 1
+},
+"Activity2516936776804134130|202612211945": {
 "nf": 1
 },
 "Activity2516968090948176157|202605181945": {
@@ -24471,7 +24556,7 @@
 "cancelReason": "andet/ukendt",
 "createdTs": "2026-11-03T11:51:25.7376057Z",
 "endTime": "2026-12-24T17:30:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-11-03T11:51:25.7376057Z",
@@ -26259,6 +26344,9 @@
 "Activity2517743102480462084|202612200900": {
 "nf": 1
 },
+"Activity2517743102480462084|202612270900": {
+"nf": 1
+},
 "Activity2517743103297333604|202605170800": {
 "booked": 11,
 "cancelReason": null,
@@ -27265,7 +27353,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:49:14.3724804Z",
 "endTime": "2026-12-19T10:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-11-29T08:38:45.9065157Z",
@@ -27285,7 +27373,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:49:14.3724804Z",
 "endTime": "2026-12-26T11:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 24,
 "modifiedTs": "2026-12-19T12:04:18.3411287Z",
@@ -27887,7 +27975,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:57.074122Z",
 "endTime": "2026-12-19T09:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-11-29T08:38:23.5219542Z",
@@ -27907,7 +27995,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:57.074122Z",
 "endTime": "2026-12-26T10:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 24,
 "modifiedTs": "2026-12-19T12:04:02.493106Z",
@@ -28582,7 +28670,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:46.8258392Z",
 "endTime": "2026-12-18T16:30:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-12-11T17:29:30.0543503Z",
@@ -28599,7 +28687,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:46.8258392Z",
 "endTime": "2026-12-25T11:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 16,
 "modifiedTs": "2026-12-18T08:06:48.0025865Z",
@@ -29203,7 +29291,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:39.5982754Z",
 "endTime": "2026-12-18T09:15:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 12,
 "modifiedTs": "2026-12-17T06:45:55.9072547Z",
@@ -29223,7 +29311,7 @@
 "cancelReason": null,
 "createdTs": "2026-11-03T11:48:39.5982754Z",
 "endTime": "2026-12-25T10:00:00",
-"h": "2026-12-27T03:21:40",
+"h": "2026-12-28T03:21:38",
 "hasWaitingList": true,
 "maxAttendees": 16,
 "modifiedTs": "2026-12-18T08:06:35.2342432Z",
@@ -31023,6 +31111,45 @@
 "Activity2517743119206731663|202612141945": {
 "nf": 1
 },
+"Activity2517743119206731663|202612210400": {
+"nf": 1
+},
+"Activity2517743119206731663|202612210500": {
+"nf": 1
+},
+"Activity2517743119206731663|202612210600": {
+"nf": 1
+},
+"Activity2517743119206731663|202612210615": {
+"nf": 1
+},
+"Activity2517743119206731663|202612210715": {
+"nf": 1
+},
+"Activity2517743119206731663|202612210815": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211400": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211500": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211600": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211700": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211745": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211845": {
+"nf": 1
+},
+"Activity2517743119206731663|202612211945": {
+"nf": 1
+},
 "Activity2517743126576154536|202605180815": {
 "booked": 6,
 "cancelReason": null,
@@ -31834,6 +31961,14 @@
 "run": "2026-12-27T03:21:40",
 "status": {
 "200": 62
+}
+},
+{
+"kald": 92,
+"run": "2026-12-28T03:21:38",
+"status": {
+"200": 62,
+"404": 30
 }
 }
 ]
