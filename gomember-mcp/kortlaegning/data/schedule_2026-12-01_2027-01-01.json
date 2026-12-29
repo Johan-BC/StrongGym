@@ -6552,67 +6552,6 @@
   "slots": [
    {
     "activityHasPrice": false,
-    "activityId": "Activity2516524686452660410",
-    "attendanceMessage": "",
-    "paymentRules": 0,
-    "attendancePrivacy": 1,
-    "booked": 4,
-    "color": "#aed581",
-    "description": "<p>For de morgenfriske - god start på ugen // Mandag</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-12-28T07:00:00",
-    "entityId": "Activity2516524686452660410-202612280600",
-    "eventId": "202612280600",
-    "hasPrice": false,
-    "hasWaitingList": true,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "locationName": "",
-    "maxAttendees": 12,
-    "maxGuestsPerMember": 0,
-    "meetTime": "2026-12-28T05:00:00Z",
-    "name": "WOD uden træner",
-    "onlineSignup": true,
-    "price": 0.0,
-    "rules": "",
-    "responsible": [
-     {
-      "displayName": "Johan Berlin Christophersen"
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-12-28T06:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-12-28T05:00:00Z",
-    "endTimeUtc": "2026-12-28T06:00:00Z",
-    "meetTimeUtc": "2026-12-28T05:00:00Z",
-    "registerAttendance": true,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": false,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2516524686452660410",
-    "createdTs": "2026-08-18T01:53:48.4545079Z",
-    "modifiedTs": "2026-11-06T20:02:28.9384858Z",
-    "tagsAssigned": [
-     "Tag2",
-     "Tag2517986617920749834"
-    ]
-   },
-   {
-    "activityHasPrice": false,
     "activityId": "Activity2517743126576154536",
     "paymentRules": 0,
     "attendancePrivacy": 1,
@@ -6690,16 +6629,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2026-12-28T15:00:00Z",
     "name": "WOD Mandag 1600",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Christian Gøtzsche"
      }
     ],
+    "signUpDeadline": "2026-12-28T16:00:00Z",
     "signupOpen": false,
     "startTime": "2026-12-28T16:00:00",
     "formDefinition": [],
@@ -6713,6 +6656,8 @@
     "reservations": 0,
     "startTimeUtc": "2026-12-28T15:00:00Z",
     "endTimeUtc": "2026-12-28T16:00:00Z",
+    "meetTimeUtc": "2026-12-28T15:00:00Z",
+    "signUpDeadlineUtc": "2026-12-28T16:00:00Z",
     "registerAttendance": true,
     "allowPartner": false,
     "allowInvite": false,
@@ -6723,7 +6668,7 @@
     "isParent": false,
     "sequence": "Activity2516363572535700946",
     "createdTs": "2025-12-17T03:52:26.4611356Z",
-    "modifiedTs": "2026-11-06T19:59:47.9291998Z",
+    "modifiedTs": "2026-12-28T14:40:55.4200759Z",
     "tagsAssigned": [
      "Tag2"
     ]
@@ -6733,8 +6678,9 @@
     "activityId": "Activity2516363571799491831",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 1,
+    "booked": 0,
     "color": "9ccc65",
+    "cancellationMessage": "aflyst pga manglende tilmelding",
     "description": "",
     "isSuperEvent": false,
     "endTime": "2026-12-28T18:00:00",
@@ -6745,20 +6691,23 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
     "name": "WOD Mandag 1700",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Christian Gøtzsche"
      }
     ],
+    "signUpDeadline": "2026-12-28T15:41:17Z",
     "signupOpen": false,
     "startTime": "2026-12-28T17:00:00",
     "formDefinition": [],
-    "status": "scheduled",
+    "status": "cancelled",
     "invitationMedia": "sms",
     "inviteMembers": {
      "_count": 0
@@ -6768,6 +6717,7 @@
     "reservations": 0,
     "startTimeUtc": "2026-12-28T16:00:00Z",
     "endTimeUtc": "2026-12-28T17:00:00Z",
+    "signUpDeadlineUtc": "2026-12-28T15:41:17Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -6778,7 +6728,7 @@
     "isParent": false,
     "sequence": "Activity2516363571799491831",
     "createdTs": "2025-12-17T03:53:40.4570595Z",
-    "modifiedTs": "2026-11-06T19:59:22.1716155Z",
+    "modifiedTs": "2026-12-28T14:41:25.8348221Z",
     "tagsAssigned": [
      "Tag2"
     ]
@@ -6788,7 +6738,7 @@
     "activityId": "Activity2516968090948176157",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 4,
+    "booked": 7,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -6884,7 +6834,7 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 5,
+    "waitingList": 1,
     "reservations": 0,
     "startTimeUtc": "2026-12-29T07:15:00Z",
     "endTimeUtc": "2026-12-29T08:15:00Z",
@@ -6908,7 +6858,7 @@
     "activityId": "Activity2517743116293951096",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 5,
+    "booked": 8,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -6964,7 +6914,7 @@
     "activityId": "Activity2516233711301680950",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 3,
+    "booked": 4,
     "color": "bdbdbd",
     "description": "<p>Holdet er for folk som ser crossfit som en sport og ikke som en motionsform. Deltagelse kræver at du har et tilpas højt niveau, da der forekommer skills og træningsvolumen er høj. Skaleringer vil kun være muligt i meget begrænset omfang. Det forventes at du kan tage 100% ansvar for egen træning da der ikke er en træner tilrådighed.<br /><br />Ved holdstart har man varmet op, så kun træningsspecifikt opvarmningen foregår i den angivne træningstid.</p>",
     "isSuperEvent": false,
@@ -7019,6 +6969,7 @@
     "attendancePrivacy": 1,
     "booked": 0,
     "color": "9ccc65",
+    "cancellationMessage": "ingen tilmeldte",
     "description": "",
     "isSuperEvent": false,
     "endTime": "2026-12-29T20:00:00",
@@ -7042,7 +6993,7 @@
     "signupOpen": false,
     "startTime": "2026-12-29T19:00:00",
     "formDefinition": [],
-    "status": "scheduled",
+    "status": "cancelled",
     "invitationMedia": "sms",
     "inviteMembers": {
      "_count": 0
@@ -7073,67 +7024,6 @@
  {
   "date": "2026-12-30T00:00:00Z",
   "slots": [
-   {
-    "activityHasPrice": false,
-    "activityId": "Activity2517091423358347887",
-    "attendanceMessage": "",
-    "paymentRules": 0,
-    "attendancePrivacy": 1,
-    "booked": 3,
-    "color": "#8bc34a",
-    "description": "<p>Træning for de morgen friske</p>",
-    "isSuperEvent": false,
-    "endTime": "2026-12-30T07:00:00",
-    "entityId": "Activity2517091423358347887-202612300600",
-    "eventId": "202612300600",
-    "hasPrice": false,
-    "hasWaitingList": true,
-    "hasSeating": false,
-    "hideFromOverview": false,
-    "onlyLoggedIn": false,
-    "locationName": "",
-    "maxAttendees": 12,
-    "maxGuestsPerMember": 0,
-    "meetTime": "2026-12-30T05:00:00Z",
-    "name": "WOD uden træner",
-    "onlineSignup": true,
-    "price": 0.0,
-    "rules": "",
-    "responsible": [
-     {
-      "displayName": "Mick Nielsen"
-     }
-    ],
-    "signupOpen": false,
-    "startTime": "2026-12-30T06:00:00",
-    "formDefinition": [],
-    "status": "scheduled",
-    "invitationMedia": "sms",
-    "inviteMembers": {
-     "_count": 0
-    },
-    "inviteTags": [],
-    "waitingList": 0,
-    "reservations": 0,
-    "startTimeUtc": "2026-12-30T05:00:00Z",
-    "endTimeUtc": "2026-12-30T06:00:00Z",
-    "meetTimeUtc": "2026-12-30T05:00:00Z",
-    "registerAttendance": true,
-    "allowPartner": false,
-    "allowInvite": false,
-    "disableComments": true,
-    "commentsAll": false,
-    "commentsNoSend": false,
-    "allowNonMember": false,
-    "isParent": false,
-    "sequence": "Activity2517091423358347887",
-    "createdTs": "2026-11-03T11:49:59.562693Z",
-    "modifiedTs": "2026-11-08T13:40:08.5658506Z",
-    "tagsAssigned": [
-     "Tag2",
-     "Tag2517986617667087038"
-    ]
-   },
    {
     "activityHasPrice": false,
     "activityId": "Activity2517743114820337813",
@@ -7195,7 +7085,7 @@
     "activityId": "Activity2517682293521157937",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 8,
+    "booked": 9,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -7251,7 +7141,7 @@
     "activityId": "Activity2516277445812201999",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 7,
+    "booked": 6,
     "color": "039be5",
     "description": "<p>HYROX inspireret træning med krævende og udfordrende øvelser som ikke er teknisk svære eller tunge. </p>\n<p>Træningen er 40 min. </p>",
     "isSuperEvent": false,

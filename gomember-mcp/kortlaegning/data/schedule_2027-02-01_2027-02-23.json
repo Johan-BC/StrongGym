@@ -861,16 +861,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2027-02-04T15:30:00Z",
     "name": "WOD Torsdag 1630",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Thomas Ronne"
      }
     ],
+    "signUpDeadline": "2027-02-04T16:30:00Z",
     "signupOpen": false,
     "startTime": "2027-02-04T16:30:00",
     "formDefinition": [],
@@ -884,6 +888,8 @@
     "reservations": 0,
     "startTimeUtc": "2027-02-04T15:30:00Z",
     "endTimeUtc": "2027-02-04T16:30:00Z",
+    "meetTimeUtc": "2027-02-04T15:30:00Z",
+    "signUpDeadlineUtc": "2027-02-04T16:30:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -894,7 +900,7 @@
     "isParent": false,
     "sequence": "Activity2517489994278558056",
     "createdTs": "2026-11-03T11:51:25.7376057Z",
-    "modifiedTs": "2026-11-03T11:51:25.7376057Z",
+    "modifiedTs": "2026-12-28T17:54:01.5056415Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617553880483"
@@ -917,16 +923,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 8,
     "maxGuestsPerMember": 0,
+    "meetTime": "2027-02-04T17:00:00Z",
     "name": "Basis/teknik hold",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Thomas Ronne"
      }
     ],
+    "signUpDeadline": "2027-02-04T18:00:00Z",
     "signupOpen": false,
     "startTime": "2027-02-04T18:00:00",
     "formDefinition": [],
@@ -940,6 +950,8 @@
     "reservations": 0,
     "startTimeUtc": "2027-02-04T17:00:00Z",
     "endTimeUtc": "2027-02-04T18:00:00Z",
+    "meetTimeUtc": "2027-02-04T17:00:00Z",
+    "signUpDeadlineUtc": "2027-02-04T18:00:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -950,7 +962,7 @@
     "isParent": false,
     "sequence": "Activity2516421299835599010",
     "createdTs": "2026-11-03T11:47:11.8209776Z",
-    "modifiedTs": "2026-11-03T11:47:11.8209776Z",
+    "modifiedTs": "2026-12-28T17:53:21.5404138Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517253147042177325",
@@ -2447,16 +2459,19 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
     "name": "WOD Torsdag 1630",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Thomas Ronne"
      }
     ],
+    "signUpDeadline": "2027-02-11T16:30:00Z",
     "signupOpen": false,
     "startTime": "2027-02-11T16:30:00",
     "formDefinition": [],
@@ -2470,6 +2485,7 @@
     "reservations": 0,
     "startTimeUtc": "2027-02-11T15:30:00Z",
     "endTimeUtc": "2027-02-11T16:30:00Z",
+    "signUpDeadlineUtc": "2027-02-11T16:30:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -2480,7 +2496,7 @@
     "isParent": false,
     "sequence": "Activity2517489994278558056",
     "createdTs": "2026-11-03T11:51:25.7376057Z",
-    "modifiedTs": "2026-11-03T11:51:25.7376057Z",
+    "modifiedTs": "2026-12-28T17:54:47.7328169Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617553880483"
@@ -2503,16 +2519,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 8,
     "maxGuestsPerMember": 0,
+    "meetTime": "2027-02-11T17:00:00Z",
     "name": "Basis/teknik hold",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Thomas Ronne"
      }
     ],
+    "signUpDeadline": "2027-02-11T18:00:00Z",
     "signupOpen": false,
     "startTime": "2027-02-11T18:00:00",
     "formDefinition": [],
@@ -2526,6 +2546,8 @@
     "reservations": 0,
     "startTimeUtc": "2027-02-11T17:00:00Z",
     "endTimeUtc": "2027-02-11T18:00:00Z",
+    "meetTimeUtc": "2027-02-11T17:00:00Z",
+    "signUpDeadlineUtc": "2027-02-11T18:00:00Z",
     "registerAttendance": false,
     "allowPartner": false,
     "allowInvite": false,
@@ -2536,7 +2558,7 @@
     "isParent": false,
     "sequence": "Activity2516421299835599010",
     "createdTs": "2026-11-03T11:47:11.8209776Z",
-    "modifiedTs": "2026-11-03T11:47:11.8209776Z",
+    "modifiedTs": "2026-12-28T17:54:32.7466231Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517253147042177325",
@@ -4754,6 +4776,289 @@
     "createdTs": "2026-10-19T20:03:14.6037648Z",
     "modifiedTs": "2026-12-09T19:48:07.1916532Z",
     "tagsAssigned": []
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22T00:00:00Z",
+  "slots": [
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516524686452660410",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "aed581",
+    "description": "<p>For de morgenfriske - god start på ugen // Mandag</p>",
+    "isSuperEvent": false,
+    "endTime": "2027-02-22T07:00:00",
+    "entityId": "Activity2516524686452660410-202702220600",
+    "eventId": "202702220600",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Mandag 0600",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-22T06:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-22T05:00:00Z",
+    "endTimeUtc": "2027-02-22T06:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": false,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516524686452660410",
+    "createdTs": "2026-08-18T01:53:48.4545079Z",
+    "modifiedTs": "2026-08-18T01:53:48.4701297Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986617920749834"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2517743126576154536",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-22T09:15:00",
+    "entityId": "Activity2517743126576154536-202702220815",
+    "eventId": "202702220815",
+    "hasPrice": false,
+    "hasWaitingList": true,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Mandag 0815",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-22T08:15:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-22T07:15:00Z",
+    "endTimeUtc": "2027-02-22T08:15:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2517743126576154536",
+    "createdTs": "2026-11-03T11:49:35.3141851Z",
+    "modifiedTs": "2026-11-03T11:49:35.3141851Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986617920749834"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516363572535700946",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-22T17:00:00",
+    "entityId": "Activity2516363572535700946-202702221600",
+    "eventId": "202702221600",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Mandag 1600",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-22T16:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-22T15:00:00Z",
+    "endTimeUtc": "2027-02-22T16:00:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": false,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516363572535700946",
+    "createdTs": "2025-12-17T03:52:26.4611356Z",
+    "modifiedTs": "2026-11-06T19:59:47.9291998Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516363571799491831",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-22T18:00:00",
+    "entityId": "Activity2516363571799491831-202702221700",
+    "eventId": "202702221700",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Mandag 1700",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-22T17:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-22T16:00:00Z",
+    "endTimeUtc": "2027-02-22T17:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": false,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516363571799491831",
+    "createdTs": "2025-12-17T03:53:40.4570595Z",
+    "modifiedTs": "2026-11-06T19:59:22.1716155Z",
+    "tagsAssigned": [
+     "Tag2"
+    ]
+   },
+   {
+    "activityHasPrice": false,
+    "activityId": "Activity2516968090948176157",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 0,
+    "color": "9ccc65",
+    "description": "",
+    "isSuperEvent": false,
+    "endTime": "2027-02-22T20:45:00",
+    "entityId": "Activity2516968090948176157-202702221945",
+    "eventId": "202702221945",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD Mandag 1945",
+    "onlineSignup": true,
+    "price": 0.0,
+    "responsible": [
+     {
+      "displayName": null
+     }
+    ],
+    "signupOpen": false,
+    "startTime": "2027-02-22T19:45:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2027-02-22T18:45:00Z",
+    "endTimeUtc": "2027-02-22T19:45:00Z",
+    "registerAttendance": true,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": true,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "sequence": "Activity2516968090948176157",
+    "createdTs": "2026-04-13T04:54:03.5817715Z",
+    "modifiedTs": "2026-05-04T11:47:58.7690263Z",
+    "tagsAssigned": [
+     "Tag2",
+     "Tag2517986617920749834"
+    ]
    }
   ]
  }
