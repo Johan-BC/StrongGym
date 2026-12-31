@@ -6799,7 +6799,7 @@
     "activityId": "Activity2516088149026514920",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 12,
+    "booked": 11,
     "color": "9ccc65",
     "description": "<p>Dagens WOD</p>",
     "isSuperEvent": false,
@@ -6828,13 +6828,13 @@
     "signupOpen": false,
     "startTime": "2026-12-29T08:15:00",
     "formDefinition": [],
-    "status": "booked",
+    "status": "scheduled",
     "invitationMedia": "sms",
     "inviteMembers": {
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 1,
+    "waitingList": 0,
     "reservations": 0,
     "startTimeUtc": "2026-12-29T07:15:00Z",
     "endTimeUtc": "2026-12-29T08:15:00Z",
@@ -6850,7 +6850,7 @@
     "isParent": false,
     "sequence": "Activity2516088149026514920",
     "createdTs": "2026-10-31T22:31:37.3797352Z",
-    "modifiedTs": "2026-12-27T16:40:38.8806009Z",
+    "modifiedTs": "2026-12-29T06:20:17.4731856Z",
     "tagsAssigned": []
    },
    {
@@ -6858,7 +6858,7 @@
     "activityId": "Activity2517743116293951096",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 8,
+    "booked": 7,
     "color": "9ccc65",
     "description": "",
     "isSuperEvent": false,
@@ -7026,6 +7026,62 @@
   "slots": [
    {
     "activityHasPrice": false,
+    "activityId": "Activity2516351285377140362",
+    "paymentRules": 0,
+    "attendancePrivacy": 1,
+    "booked": 2,
+    "color": "8bc34a",
+    "description": "kl 6 morgen træning ",
+    "isSuperEvent": false,
+    "endTime": "2026-12-30T07:00:00",
+    "entityId": "Activity2516351285377140362-202612300500TD",
+    "eventId": "202612300500TD",
+    "hasPrice": false,
+    "hasWaitingList": false,
+    "hasSeating": false,
+    "hideFromOverview": false,
+    "onlyLoggedIn": false,
+    "locationName": "",
+    "maxAttendees": 12,
+    "maxGuestsPerMember": 0,
+    "name": "WOD uden træner",
+    "onlineSignup": true,
+    "price": 0.0,
+    "rules": "",
+    "responsible": [
+     {
+      "displayName": "Mick Nielsen"
+     }
+    ],
+    "signUpDeadline": "2026-12-30T05:00:00Z",
+    "signupOpen": false,
+    "startTime": "2026-12-30T06:00:00",
+    "formDefinition": [],
+    "status": "scheduled",
+    "invitationMedia": "sms",
+    "inviteMembers": {
+     "_count": 0
+    },
+    "inviteTags": [],
+    "waitingList": 0,
+    "reservations": 0,
+    "startTimeUtc": "2026-12-30T05:00:00Z",
+    "endTimeUtc": "2026-12-30T06:00:00Z",
+    "signUpDeadlineUtc": "2026-12-30T05:00:00Z",
+    "registerAttendance": false,
+    "allowPartner": false,
+    "allowInvite": false,
+    "disableComments": false,
+    "commentsAll": false,
+    "commentsNoSend": false,
+    "allowNonMember": false,
+    "isParent": false,
+    "createdTs": "2026-12-29T14:18:02.6770696Z",
+    "modifiedTs": "2026-12-29T14:18:02.7395711Z",
+    "tagsAssigned": []
+   },
+   {
+    "activityHasPrice": false,
     "activityId": "Activity2517743114820337813",
     "paymentRules": 0,
     "attendancePrivacy": 1,
@@ -7041,16 +7097,20 @@
     "hasSeating": false,
     "hideFromOverview": false,
     "onlyLoggedIn": false,
+    "locationName": "",
     "maxAttendees": 12,
     "maxGuestsPerMember": 0,
+    "meetTime": "2026-12-30T07:15:00Z",
     "name": "WOD Onsdag 0815",
     "onlineSignup": true,
     "price": 0.0,
+    "rules": "",
     "responsible": [
      {
-      "displayName": null
+      "displayName": "Mick Nielsen"
      }
     ],
+    "signUpDeadline": "2026-12-30T08:15:00Z",
     "signupOpen": false,
     "startTime": "2026-12-30T08:15:00",
     "formDefinition": [],
@@ -7060,10 +7120,12 @@
      "_count": 0
     },
     "inviteTags": [],
-    "waitingList": 11,
+    "waitingList": 0,
     "reservations": 0,
     "startTimeUtc": "2026-12-30T07:15:00Z",
     "endTimeUtc": "2026-12-30T08:15:00Z",
+    "meetTimeUtc": "2026-12-30T07:15:00Z",
+    "signUpDeadlineUtc": "2026-12-30T08:15:00Z",
     "registerAttendance": true,
     "allowPartner": false,
     "allowInvite": false,
@@ -7074,7 +7136,7 @@
     "isParent": false,
     "sequence": "Activity2517743114820337813",
     "createdTs": "2026-10-20T17:02:49.8672714Z",
-    "modifiedTs": "2026-10-20T17:02:49.8672714Z",
+    "modifiedTs": "2026-12-29T10:34:54.9366067Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617667087038"
@@ -7141,7 +7203,7 @@
     "activityId": "Activity2516277445812201999",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 6,
+    "booked": 4,
     "color": "039be5",
     "description": "<p>HYROX inspireret træning med krævende og udfordrende øvelser som ikke er teknisk svære eller tunge. </p>\n<p>Træningen er 40 min. </p>",
     "isSuperEvent": false,
@@ -7254,7 +7316,7 @@
     "attendanceMessage": "",
     "paymentRules": 0,
     "attendancePrivacy": 1,
-    "booked": 34,
+    "booked": 36,
     "color": "9ccc65",
     "description": "Den store finale på året, hvor vi alle kommer tæt på hinanden i et inferno af lækre bodyøvelser. alle hepper på hinanden.\nEfterfølgende bobler og kransekage, og vi ønsker hinanden et godt nytår!",
     "isSuperEvent": false,
@@ -7276,7 +7338,7 @@
     "rules": "",
     "responsible": [
      {
-      "displayName": "Thomas Ronne"
+      "displayName": "Christian Gøtzsche"
      }
     ],
     "signUpDeadline": "2026-12-31T08:00:00Z",
@@ -7305,7 +7367,7 @@
     "isParent": false,
     "sequence": "Activity2516659546312284291",
     "createdTs": "2026-10-20T17:01:12.3331036Z",
-    "modifiedTs": "2026-11-27T08:03:40.8960006Z",
+    "modifiedTs": "2026-12-30T06:26:27.8011455Z",
     "tagsAssigned": [
      "Tag2",
      "Tag2517986617553880483"

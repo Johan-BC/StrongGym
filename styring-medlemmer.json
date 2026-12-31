@@ -1,6 +1,6 @@
 {
  "_om": "Anonyme optællinger fra goMember (kun GET via GoMemberClient). Ingen navne, numre eller id'er på medlemmer. Tal for kombinationer vises som \"<3\", når de er 1 eller 2. Samlede tal er godkendt til offentliggørelse; filen må aldrig indeholde data om enkeltpersoner.",
- "hentet": "2026-12-29T03:21",
+ "hentet": "2026-12-31T03:21",
  "tidszone": "Europe/Copenhagen",
  "kilde": {
   "kald": [
@@ -9,20 +9,20 @@
    "GET /api/members?filter.isActive=true&filter.pageSize=1000",
    "GET /api/members?filter.isActive=false&filter.pageSize=1000",
    "GET /api/tag",
-   "GET /api/memberdata/{id} x 33"
+   "GET /api/memberdata/{id} x 35"
   ],
   "etiketnavne": "live (GET /api/tag)"
  },
- "total": 193,
+ "total": 194,
  "totalFraGoMember": null,
- "aktive": 164,
- "ikkeAktive": 29,
+ "aktive": 163,
+ "ikkeAktive": 31,
  "udelukket": {
   "testkonti": 6,
   "laesekonto": 1
  },
  "datakvalitet": {
-  "aktiveUdenMedlemskab": 47,
+  "aktiveUdenMedlemskab": 45,
   "aktiveMedFlereMedlemskaber": "<3",
   "udmeldteMedMedlemskab": 15,
   "udmeldteMedOenskerUdmelding": 15,
@@ -103,8 +103,8 @@
    },
    {
     "maaned": "2026-12",
-    "dato": "2026-12-29",
-    "antal": 118
+    "dato": "2026-12-31",
+    "antal": 119
    }
   ],
   "udmeldteUdenDato": 0
@@ -314,14 +314,19 @@
    "dato": "2026-12-29",
    "betalende": 118,
    "aktive": 164
+  },
+  {
+   "dato": "2026-12-31",
+   "betalende": 119,
+   "aktive": 163
   }
  ],
  "noegletal": {
-  "medlemmerIAlt": 193,
-  "aktiveMedlemmer": 164,
-  "ikkeAktive": 29,
+  "medlemmerIAlt": 194,
+  "aktiveMedlemmer": 163,
+  "ikkeAktive": 31,
   "betalendeMedlemskaber": {
-   "antal": 118,
+   "antal": 119,
    "summeret": [
     "Premium medlemskab",
     "Ung 15-24 år medlemskab",
@@ -344,7 +349,7 @@
   {
    "tagId": "Tag2517869245434174618",
    "navn": "Klippekort (10 klip)",
-   "antal": 24
+   "antal": 25
   },
   {
    "tagId": "Tag2518007440748131293",
@@ -381,7 +386,7 @@
   {
    "tagId": "Tag2",
    "navn": "Alle medlemmer",
-   "antal": 154
+   "antal": 152
   },
   {
    "tagId": "Tag2518007428832244134",
@@ -500,23 +505,23 @@
   },
   {
    "maaned": "2026-12",
-   "antal": 0
+   "antal": "<3"
   }
  ],
- "nyeFoerPerioden": 139,
+ "nyeFoerPerioden": null,
  "udenOprettelsesdato": 0,
  "udmeldinger": {
   "grundlag": "ikke aktive medlemmer + aktive med etiketten Ønsker udmelding",
   "etiket": "Ønsker udmelding",
-  "opslag": 33,
-  "ikkeAktive": 29,
+  "opslag": 35,
+  "ikkeAktive": 31,
   "aktiveMedEtiket": 4,
-  "hentet": 33,
+  "hentet": 35,
   "kunneIkkeHentes": 0,
-  "medDato": 31,
+  "medDato": 33,
   "udenDato": 2,
   "passeret": 29,
-  "kommende": 2,
+  "kommende": 4,
   "denneMaaned": "2026-12",
   "prMaaned": [
    {
@@ -593,9 +598,9 @@
    },
    {
     "maaned": "2026-12",
-    "antal": 0,
+    "antal": 2,
     "passeret": 0,
-    "kommende": 0
+    "kommende": 2
    },
    {
     "maaned": "2027-01",
@@ -607,11 +612,11 @@
   "medlemstid": [
    {
     "gruppe": "under 6 mdr",
-    "antal": 8
+    "antal": 9
    },
    {
     "gruppe": "6-12 mdr",
-    "antal": 12
+    "antal": 13
    },
    {
     "gruppe": "1-2 år",
